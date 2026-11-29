@@ -1,6 +1,4 @@
-• Advent: een nieuw leesplan van 29 november tot Kerst, met de mensen die op Jezus wachtten en hem verwelkomden. Elke dag heeft studienotities en een reflectievraag (in het Engels), en het nachtlandschap van het plan schuift tijdens het lezen op naar de dageraad. Te vinden onder Een Bijbelleesplan starten.
-• Verbeterde leesplannen: dagen kunnen nu een titel, studienotities en reflectievragen hebben, als tabbladen na de lezingen van de dag. Studienotities kunnen linken naar Griekse en Hebreeuwse woorden, belijdenissen, commentaren en video's van BibleProject. Antwoorden op reflectievragen worden alleen op je apparaat bewaard, en je kunt een vraag overslaan of ze allemaal uitzetten via het menu van het plan. Je eigen planbestanden, ook die je met Maken met AI maakt, kunnen dit allemaal gebruiken. Meer op luxbible.app/resources/lxbp
-• Soepelere Bijbelaudio, studiepanelen en leesplannen. Audio gaat verder precies waar je pauzeerde en scrolt terug naar het vers dat wordt voorgelezen, en studiepanelen maken plaats op de tabbladen voor studienotities en reflectie.
-• Sommige vertalingen, zoals Hoffnung für alle, voegen naburige verzen samen. Lux toont ze nu één keer met een bereik zoals 3-4, en selecteren, markeren of openen van een van die verzen geldt voor het hele bereik.
-• Hele markering selecteren, voorheen Uitbreiden tot annotatie, negeert nu transparante stijlen die alleen een pictogram tonen.
-• Ook nieuw: Terjemahan Sederhana Indonesia (TSI), een Indonesische vertaling die online beschikbaar is. Deze bevat geen 1 en 2 Kronieken, Jeremia of Ezechiël, dus Lux toont daar je Studiebijbel.
+• Spoelen in Bijbelaudio begint nu bij het begin van het vers waar je uitkomt, of bij het begin van de inleiding van het hoofdstuk, in plaats van halverwege.
+• Gerelateerde artikelen leiden je niet meer in een rondje terug naar artikelen die al open zijn.
+• Een herziene lezing voor Kerstdag in het leesplan Advent.
+• Betere weergave op het buitenscherm van de iPhone Duo, zodat tabbladen, filters en knoppen vrij blijven van de statusbalk.

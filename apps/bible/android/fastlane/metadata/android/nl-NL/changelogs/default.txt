@@ -1,5 +1,4 @@
-• Nieuw leesplan Advent, van 29 nov. tot Kerst, met dagelijkse studienotities en een reflectievraag (in het Engels).
-• Verbeterde leesplannen: dagen kunnen nu studienotities en reflectievragen hebben, ook in je eigen planbestanden. Meer op luxbible.app/resources/lxbp
-• Soepelere Bijbelaudio, studiepanelen en plannen. Audio hervat nu precies waar je pauzeerde.
-• Samengevoegde verzen, zoals 3-4 in Hoffnung für alle, worden als één getoond en geselecteerd.
-• Ook nieuw: de Indonesische TSI, online.
+• Laat de widget Vers van de dag bij je beginscherm passen: kies een automatische, lichte of donkere achtergrond en stel de dekking in, tot helemaal transparant. Je ziet de opties bij het toevoegen van de widget of in de widgetinstellingen.
+• Spoelen in Bijbelaudio begint nu bij het begin van het vers waar je uitkomt.
+• Gerelateerde artikelen leiden je niet meer terug naar artikelen die al open zijn.
+• Een herziene lezing voor Kerstdag in het leesplan Advent.

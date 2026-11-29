@@ -1,5 +1,4 @@
-• Neuer Plan Advent, 29. Nov. bis Weihnachten, mit täglichen Studiennotizen und einer Reflexionsfrage (auf Englisch).
-• Bessere Pläne: Tage können jetzt Studiennotizen und Reflexionsfragen haben, auch in eigenen Plandateien. Mehr unter luxbible.app/resources/lxbp
-• Flüssigere Hörbibel, Studienpanels und Pläne. Audio macht genau dort weiter, wo du pausiert hast.
-• Zusammengefasste Verse wie 3-4 in Hoffnung für alle werden als einer angezeigt und ausgewählt.
-• Neu: die indonesische TSI, online.
+• Pass das Widget „Vers des Tages“ an deinen Startbildschirm an: Wähle einen automatischen, hellen oder dunklen Hintergrund und stelle die Deckkraft ein, bis ganz durchsichtig. Die Optionen findest du beim Hinzufügen oder in den Widget-Einstellungen.
+• Beim Spulen in der Hörbibel geht es jetzt am Anfang des Verses los, bei dem du landest.
+• Verwandte Artikel führen nicht mehr zu Artikeln zurück, die schon geöffnet sind.
+• Eine überarbeitete Lesung für den Weihnachtstag im Plan Advent.

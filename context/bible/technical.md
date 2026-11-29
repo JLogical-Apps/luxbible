@@ -12,6 +12,7 @@ This file records architectural constraints, data boundaries, and external servi
 - Supported targets: iPhone, iPad, and Android
 - Both mobile targets ship one Verse of the Day home screen widget; see [Home Screen Widgets](#home-screen-widgets)
 - Responsive study layout changes at 700 logical pixels of available width
+- iPhone Duo's outer display keeps the status bar down the trailing edge, so horizontal safe-area insets matter as much as vertical ones; horizontally scrolling rows, tab bars, and dock buttons sit inside them while their backgrounds and dividers span the full width
 - No intentionally supported macOS, Apple Vision, desktop, or web build
 - Web remains exploratory and is not currently configured
 
