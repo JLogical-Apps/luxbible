@@ -78,6 +78,12 @@ export const getAdventStatus = (
   return { kind: 'ended' };
 };
 
+const seasonLeadDays = 30;
+
+export const isAdventSeason = (status: AdventStatus) =>
+  status.kind === 'active' ||
+  (status.kind === 'upcoming' && status.daysUntil <= seasonLeadDays);
+
 export const formatAdventDate = (
   date: Date | number,
   options: Intl.DateTimeFormatOptions = { month: 'long', day: 'numeric' },

@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 
 import ArticleGrid from '@/components/blocks/ArticleGrid';
+import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import Page from '@/components/layout/Page';
 import { Article } from '@/lib/articles';
 
@@ -27,6 +28,7 @@ export default function ArticleIndexPage({
           <ArticleGrid articles={articles} />
         </div>
       </div>
+      <StickyDownloadBar />
     </Page>
   );
 }

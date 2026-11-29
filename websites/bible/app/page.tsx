@@ -2,17 +2,23 @@ import { IconBrandDiscordFilled } from '@tabler/icons-react';
 import { Metadata } from 'next';
 import Image from 'next/image';
 
-import AppStoreButtons from '@/components/blocks/AppStoreButtons';
+import AdventFeature from '@/components/blocks/AdventFeature';
+import AdventSeasonGate from '@/components/blocks/AdventSeasonGate';
 import AppStoreScreenshots from '@/components/blocks/AppStoreScreenshots';
 import CtaButton from '@/components/blocks/CtaButton';
 import DownloadCtaButton from '@/components/blocks/DownloadCtaButton';
 import DownloadSection from '@/components/blocks/DownloadSection';
 import FeatureShowcase from '@/components/blocks/FeatureShowcase';
+import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import Testimonials from '@/components/blocks/Testimonials';
+import UpcomingAdventProvider from '@/components/blocks/UpcomingAdventProvider';
 import Page from '@/components/layout/Page';
 import Section from '@/components/layout/Section';
 import { lightButtonVars } from '@/lib/palettes';
 import { site } from '@/lib/site';
+
+// Keeps the seasonal Advent feature current without a redeploy.
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -59,7 +65,7 @@ export default function HomePage() {
           </>
         }
       >
-        <div className="flex flex-center gap-4">
+        <div id="hero-download" className="flex flex-center gap-4">
           <CtaButton
             text="Learn More"
             href="#built-for-readers"
@@ -72,6 +78,12 @@ export default function HomePage() {
           />
         </div>
       </Section>
+
+      <UpcomingAdventProvider>
+        <AdventSeasonGate>
+          <AdventFeature />
+        </AdventSeasonGate>
+      </UpcomingAdventProvider>
 
       <Section
         id="built-for-readers"
@@ -187,8 +199,30 @@ export default function HomePage() {
         title="What Readers Are Saying"
         subtitle="Reviews from people reading and studying with Lux, straight from the App Store and Google Play."
       >
+        {/* The first card has usually scrolled off by the time this is in view, so the strongest come right after it. */}
         <Testimonials
           testimonials={[
+            {
+              quote:
+                'The app is extensible and fits so many uses. My favourite part being the Bible plan and making them and sharing them.',
+              name: 'YoshiOSTAC',
+              store: 'appStore',
+              rating: 5,
+            },
+            {
+              quote:
+                'I was searching for bible apps with some good translations, works offline, with audio and interlinear, and ended up finding Lux and have enjoyed using all of its many features and love how easy it is to use.',
+              name: 'Josiah',
+              store: 'googlePlay',
+              rating: 5,
+            },
+            {
+              quote:
+                'This app is so much easier for concentrating on studying the Bible than other Bible apps I’ve used. Some are too busy and packed with social type distractions. Others are too simple, without the ability to study across different versions or take usable notes.',
+              name: 'MKitt5',
+              store: 'appStore',
+              rating: 5,
+            },
             {
               quote:
                 "I like this app because it: 1. Has tools that aid the reader (partial verse highlighting is a game changer). 2. Is easy-to-use and pleasant to look at. 3. Doesn't have distracting social or engagement farming features.",
@@ -198,14 +232,29 @@ export default function HomePage() {
             },
             {
               quote:
-                'This Bible app is a great combination of simplicity and depth. It is easy to use and has a lot of valuable tools, which allows me to dive into Scripture without being overwhelmed. Highly recommend using it!',
-              name: 'TeeZeeb',
+                'This app is amazing. Great layout & navigation in utilizing all the study resources. Bible translations, cross references, commentaries, bible plans. This app has it all. Get it now !!!!!',
+              name: 'Offical Business',
+              store: 'googlePlay',
+              rating: 5,
+            },
+            {
+              quote:
+                'This app is what I use for searching up passages everyday and studying. The annotating, highlighting, and original language translations are the features I use most often. Highly recommend!!!',
+              name: 'valkyrie&8',
               store: 'appStore',
               rating: 5,
             },
             {
-              quote: 'Love the app! Thank you for making this available to us!',
-              name: 'John Shedd',
+              quote:
+                'Really enjoying this app. It is clean and easy to use. Excellent reading experience. Free to use and ad free! Many of the Bibles are usable offline. The Bible comparison feature is handy.',
+              name: 'Ricky Freeman',
+              store: 'googlePlay',
+              rating: 5,
+            },
+            {
+              quote:
+                'Great app for studying the Bible! It’s visually appealing, versatile, and very easy to use for both casual reading and in-depth study.',
+              name: 'K D',
               store: 'googlePlay',
               rating: 5,
             },
@@ -218,14 +267,22 @@ export default function HomePage() {
             },
             {
               quote:
-                'Great app for studying the Bible! It’s visually appealing, versatile, and very easy to use for both casual reading and in-depth study.',
-              name: 'K D',
+                'This Bible app is a great combination of simplicity and depth. It is easy to use and has a lot of valuable tools, which allows me to dive into Scripture without being overwhelmed. Highly recommend using it!',
+              name: 'TeeZeeb',
+              store: 'appStore',
+              rating: 5,
+            },
+            {
+              quote:
+                'very well thought out and designed app for reading the Bible. I found the walk through on how to use it very helpful, dont skip it. it shows you just how much this app can do!',
+              name: 'Hamms 17',
               store: 'googlePlay',
               rating: 5,
             },
             {
-              quote: 'Amazing tool. perfect!',
-              name: 'Edward Bondaruk',
+              quote:
+                'One of the best Bible apps. Lots of resources without having to change apps. Highly recommended.',
+              name: 'JD Kittles',
               store: 'googlePlay',
               rating: 5,
             },
@@ -233,6 +290,26 @@ export default function HomePage() {
               quote:
                 'I Honestly with a whole heart love it, its has all the features I need for studying scriptures.',
               name: 'Maurice Small',
+              store: 'googlePlay',
+              rating: 5,
+            },
+            {
+              quote:
+                'I love this bible app It is very useful for studying and teaching. Thank you!',
+              name: 'Diocelito Jimenez',
+              store: 'googlePlay',
+              rating: 5,
+            },
+            {
+              quote:
+                'Love the app! Thank you for this amazing resource to read the BSB!',
+              name: 'John Shedd',
+              store: 'googlePlay',
+              rating: 5,
+            },
+            {
+              quote: 'Amazing tool. perfect!',
+              name: 'Edward Bondaruk',
               store: 'googlePlay',
               rating: 5,
             },
@@ -271,6 +348,7 @@ export default function HomePage() {
           />
         </div>
       </Section>
+      <StickyDownloadBar showAfterId="hero-download" />
     </Page>
   );
 }

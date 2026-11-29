@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 
+import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import Page from '@/components/layout/Page';
 import Prose from '@/components/layout/Prose';
 import { site } from '@/lib/site';
@@ -402,6 +403,7 @@ export default function LxbpFormatPage() {
           </Prose>
         </div>
       </div>
+      <StickyDownloadBar />
     </Page>
   );
 }

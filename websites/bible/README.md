@@ -45,6 +45,8 @@ Direct messages use `direct_message` as the campaign.
 - `lib/site.ts` — central config (URLs, social, store links).
 - `data/advent.json` — the Advent plan's day titles, for the day shown on `/plans/advent`, taken
   from `content/sources/lux_plans/advent.md`. Refresh it when a day's title changes.
+  From 30 days before Advent through Christmas, `AdventSeasonGate` shows `AdventFeature` below the
+  home hero and an Advent link in the header. The footer's Plans column links it year-round.
 - `public/media/advent/` — the Advent page's phone recordings, made with the app's
   [recording tool](../../apps/bible/tool/screenshots/README.md#demo-recordings-for-reels) and
   encoded to 540px-wide WebM (plus MP4 for the hero loop). `PhoneFrame` lays the bezel over them.

@@ -2,25 +2,22 @@ import { IconBrandDiscordFilled } from '@tabler/icons-react';
 import { Metadata } from 'next';
 import { ReactNode } from 'react';
 
+import AdventNightScene from '@/components/backgrounds/AdventNightScene';
 import AdventHeroSubtitle from '@/components/blocks/AdventHeroSubtitle';
-import AdventProvider from '@/components/blocks/AdventProvider';
 import AdventStatusLabel from '@/components/blocks/AdventStatusLabel';
+import AdventStatusPill from '@/components/blocks/AdventStatusPill';
 import AndroidAppRedirect from '@/components/blocks/AndroidAppRedirect';
 import CtaButton from '@/components/blocks/CtaButton';
 import DownloadCtaButton from '@/components/blocks/DownloadCtaButton';
 import DownloadSection from '@/components/blocks/DownloadSection';
 import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
+import UpcomingAdventProvider from '@/components/blocks/UpcomingAdventProvider';
 import Page from '@/components/layout/Page';
 import Section from '@/components/layout/Section';
 import LoopingVideo from '@/components/media/LoopingVideo';
 import PhoneFrame from '@/components/media/PhoneFrame';
 import Video from '@/components/media/Video';
-import {
-  adventDayCount,
-  adventWeeks,
-  getAdventStatus,
-  getUpcomingAdvent,
-} from '@/lib/advent';
+import { adventDayCount, adventWeeks } from '@/lib/advent';
 import { adventCampaign } from '@/lib/campaign';
 import { lightButtonVars } from '@/lib/palettes';
 import { site } from '@/lib/site';
@@ -75,64 +72,56 @@ function SideBySide({
 }
 
 export default function AdventPage() {
-  const { year, start, days } = getUpcomingAdvent(new Date());
-
   return (
-    <AdventProvider
-      year={year}
-      start={start.getTime()}
-      days={days}
-      initialStatus={getAdventStatus(new Date(), start, days.length)}
-    >
+    <UpcomingAdventProvider>
       <Page>
-        <Section
-          id="hero"
-          background="dots"
-          align="center"
-          titleSize="lg"
-          useH1
-          tagline={
-            <span className="inline-flex items-center gap-2 rounded-full bg-background-soft px-3 py-1 text-sm">
-              <span className="h-2 w-2 rounded-full bg-emphasis" />
-              <AdventStatusLabel />
-            </span>
-          }
-          title={
-            <>
-              Don&apos;t just read the Christmas story.{' '}
-              <span className="gradient-heading">Study it.</span>
-            </>
-          }
-          subtitle={<AdventHeroSubtitle />}
-          mediaBelow={
-            <PhoneFrame className="mx-auto w-72 sm:w-80">
-              <LoopingVideo
-                webm="/media/advent/advent-hero.webm"
-                mp4="/media/advent/advent-hero.mp4"
-                poster="/media/advent/advent-hero.webp"
-                aspectRatio={recordingAspectRatio}
-                ariaLabel="The Advent plan in Lux Bible, with stars twinkling and clouds drifting over its night scene"
-                className="h-full object-cover"
+        <AdventNightScene hillsClassName="h-56 sm:h-80">
+          <Section
+            id="hero"
+            align="center"
+            titleSize="lg"
+            useH1
+            tagline={<AdventStatusPill />}
+            title={
+              <>
+                Don&apos;t just read the Christmas story.{' '}
+                <span className="gradient-heading">Study it.</span>
+              </>
+            }
+            subtitle={<AdventHeroSubtitle />}
+            mediaBelow={
+              <PhoneFrame className="mx-auto w-72 sm:w-80">
+                <LoopingVideo
+                  webm="/media/advent/advent-hero.webm"
+                  mp4="/media/advent/advent-hero.mp4"
+                  poster="/media/advent/advent-hero.webp"
+                  aspectRatio={recordingAspectRatio}
+                  ariaLabel="The Advent plan in Lux Bible, with stars twinkling and clouds drifting over its night scene"
+                  className="h-full object-cover"
+                />
+              </PhoneFrame>
+            }
+          >
+            <div
+              id="hero-download"
+              className="flex flex-col items-center gap-4"
+            >
+              <DownloadCtaButton
+                appStoreUrl={site.appStoreUrl}
+                appStoreProviderToken={site.appStoreProviderToken}
+                googlePlayUrl={site.googlePlayUrl}
+                defaultCampaign={adventCampaign}
               />
-            </PhoneFrame>
-          }
-        >
-          <div id="hero-download" className="flex flex-col items-center gap-4">
-            <DownloadCtaButton
-              appStoreUrl={site.appStoreUrl}
-              appStoreProviderToken={site.appStoreProviderToken}
+              <p className="text-sm text-foreground-soft/70">
+                Free · No ads · No account
+              </p>
+            </div>
+            <AndroidAppRedirect
               googlePlayUrl={site.googlePlayUrl}
               defaultCampaign={adventCampaign}
             />
-            <p className="text-sm text-foreground-soft/70">
-              Free · No ads · No account
-            </p>
-          </div>
-          <AndroidAppRedirect
-            googlePlayUrl={site.googlePlayUrl}
-            defaultCampaign={adventCampaign}
-          />
-        </Section>
+          </Section>
+        </AdventNightScene>
 
         <Section
           id="start"
@@ -152,13 +141,13 @@ export default function AdventPage() {
               </PhoneFrame>
             }
           >
-            <ol className="flex flex-col gap-4">
+            <ol className="flex flex-col">
               {startSteps.map((step, index) => (
                 <li
                   key={step.title}
-                  className="flex gap-4 rounded-2xl bg-background-soft p-6"
+                  className="flex gap-6 border-t border-foreground-soft/15 py-6 first:border-t-0 first:pt-0"
                 >
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emphasis text-sm font-semibold text-on-emphasis">
+                  <span className="w-8 shrink-0 font-serif text-5xl font-bold leading-none text-foreground-soft/30">
                     {index + 1}
                   </span>
                   <div>
@@ -249,6 +238,6 @@ export default function AdventPage() {
         showAfterId="hero-download"
         defaultCampaign={adventCampaign}
       />
-    </AdventProvider>
+    </UpcomingAdventProvider>
   );
 }

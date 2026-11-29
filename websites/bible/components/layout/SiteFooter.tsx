@@ -23,6 +23,11 @@ const footerColumns = [
     ],
   },
   {
+    title: 'Plans',
+    href: undefined,
+    links: [{ name: 'Advent', href: '/plans/advent' }],
+  },
+  {
     title: 'Articles',
     href: '/articles',
     links: articles.map((article) => ({
@@ -110,7 +115,7 @@ export default function SiteFooter() {
 
           <nav
             aria-label="Footer"
-            className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3"
+            className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4"
           >
             {footerColumns.map(({ title, href, links }) => (
               <div key={title}>

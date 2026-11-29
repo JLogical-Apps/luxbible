@@ -1,5 +1,7 @@
 import Link from 'next/link';
 
+import AdventSeasonGate from '@/components/blocks/AdventSeasonGate';
+import UpcomingAdventProvider from '@/components/blocks/UpcomingAdventProvider';
 import { site } from '@/lib/site';
 
 export default function SiteHeader() {
@@ -15,7 +17,14 @@ export default function SiteHeader() {
             style={{ width: 'auto', height: '40px' }}
           />
         </Link>
-        <nav aria-label="Main navigation">
+        <nav aria-label="Main navigation" className="flex items-center gap-6">
+          <UpcomingAdventProvider>
+            <AdventSeasonGate>
+              <Link href="/plans/advent" className="text-sm font-semibold">
+                Advent
+              </Link>
+            </AdventSeasonGate>
+          </UpcomingAdventProvider>
           <Link href="/articles" className="text-sm font-semibold">
             Articles
           </Link>

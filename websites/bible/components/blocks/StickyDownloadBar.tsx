@@ -7,29 +7,31 @@ import { Campaign } from '@/lib/campaign';
 import { site } from '@/lib/site';
 import { cn } from '@/lib/utils';
 
-// Shows on phones once the element with `showAfterId` scrolls away, and hides again at the download section.
+// Shows on phones once `showAfterId` (or the page title) scrolls away, and hides at the download section or footer.
 export default function StickyDownloadBar({
-  title,
-  subtitle,
+  title = site.name,
+  subtitle = 'Free · No ads · No account',
   showAfterId,
   defaultCampaign,
 }: {
-  title: ReactNode;
+  title?: ReactNode;
   subtitle?: ReactNode;
-  showAfterId: string;
+  showAfterId?: string;
   defaultCampaign?: Campaign;
 }) {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
     const update = () => {
-      const start = document.getElementById(showAfterId);
-      const download = document.getElementById('download');
+      const start = showAfterId
+        ? document.getElementById(showAfterId)
+        : document.querySelector('h1');
+      const end =
+        document.getElementById('download') ?? document.querySelector('footer');
       setIsVisible(
         !!start &&
           start.getBoundingClientRect().bottom < 0 &&
-          (!download ||
-            download.getBoundingClientRect().top > window.innerHeight),
+          (!end || end.getBoundingClientRect().top > window.innerHeight),
       );
     };
     update();
