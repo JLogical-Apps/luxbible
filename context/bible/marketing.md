@@ -126,7 +126,8 @@ significant one and the most useful to admit openly.
 - **Marketing site.** See [`websites/bible`](../../websites/bible).
 - **Discord.** The community home, not an acquisition channel. It skews toward younger and more
   technical users, so much of the churchgoer audience will not join. There is currently no
-  lower-friction way to stay in touch with an interested visitor.
+  lower-friction way to stay in touch with an interested visitor. See [Discord](#discord) for how
+  the server is organized.
 
 ### Not working
 
@@ -199,6 +200,41 @@ Ordered roughly by expected return.
   Product Hunt, and an AlternativeTo listing, where people search for alternatives to YouVersion. The Flutter
   community (r/FlutterDev, Flutter's showcase) is a similar audience for a polished app built by one
   developer.
+
+## Discord
+
+The app and the website link to the server through a single permanent invite,
+`discord.gg/C4zfZDpZMB`. Changing it in the app takes a release, so it must never expire, and
+anything that changes where new members land, such as onboarding, belongs in the server's settings.
+
+| Category | Channel | Purpose |
+| --- | --- | --- |
+| Welcome | `start-here` | Read-only welcome, channel guide, and rules |
+| | `announcements` | Updates, new features, and news |
+| Reading Together | `general` | Introductions and anything that doesn't fit elsewhere |
+| | `advent` | Forum for the season's plan, one post per day |
+| Lux Bible | `study-workflows` | How people use Lux to study |
+| | `feature-requests` | Ideas and translation requests |
+| | `bug-reports` | Problems with the app |
+| | `tech` | Programming, Bible software, and how Lux is built |
+
+Channel names carry an emoji prefix in Discord, such as `👋-start-here`. Reading Together is for
+talking about Scripture and Lux Bible is for talking about the app, so a future Lux Memory category
+can sit beside it.
+
+- **Rules.** New members accept the rules before they can post, and `start-here` repeats them: be
+  kind across church traditions, no theological debate, keep it appropriate for younger members,
+  and no spam, self-promotion, or unsolicited DMs. The no-debate rule matches Lux's theological
+  neutrality in [`product.md`](product.md). Members are not told their posts may be featured, so
+  ask before quoting anyone.
+- **Help.** Members DM `jaboyc`. Email support is listed in the app, not the server.
+- **Notifications.** The server default is Only @mentions. Opt-in roles come from an onboarding
+  question that members can revisit in Channels & Roles (`<id:customize>` links there), and only
+  those roles are pinged for recurring posts. `@everyone` is for one-off announcements.
+- **Seasonal plans** get a forum in Reading Together. Only Lux creates posts, one per plan day with
+  its passages and reflection question, and members reply. Per-day posts let late starters, who
+  are on a different day than the calendar, answer the day they're reading. After the season, lock
+  the forum rather than deleting it, since recaps link to it.
 
 ## Seasonal Campaigns
 

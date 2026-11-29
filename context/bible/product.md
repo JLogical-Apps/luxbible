@@ -96,7 +96,7 @@ Mac and Apple Vision availability inherited from Apple's compatibility system is
 
 ## Community
 
-- Discord is the primary discussion and feedback channel.
+- Discord is the primary discussion and feedback channel. Its structure is in [`marketing.md`](marketing.md#discord).
 - Instagram, TikTok, Facebook, and YouTube are used for tips, videos, and product updates.
 
 Lux does not currently have structured in-app feedback collection, a public roadmap, or a public changelog. The in-app What's New shows highlights of the latest notable release only.
