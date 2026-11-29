@@ -20,10 +20,11 @@ const SHEET_HEADERS = [
   'Your verdict',
 ];
 
-const REPLY_CATEGORIES = ['recommend_lux', 'share_soap'];
+const REPLY_CATEGORIES = ['recommend_lux'];
 
 const CATEGORIES = [
   ...REPLY_CATEGORIES,
+  'study_method',
   'passage_question',
   'other_help_request',
   'recommending_to_others',
@@ -33,18 +34,18 @@ const CATEGORIES = [
 
 const SYSTEM_PROMPT = `You screen Reddit posts and comments for the developer of Lux Bible, a free iPhone, iPad, and Android Bible app with no ads, subscriptions, or account. Lux is for people who want more study depth than a mainstream reading app without the complexity of academic Bible software. It has Greek and Hebrew word data, cross-references, commentaries, translation comparison, reading plans with reminders, highlights, and notes.
 
-The developer replies to two kinds of posts:
+The developer replies to one kind of post:
 - recommend_lux: the author wants something Lux provides, so recommending Lux directly answers them. They're asking for a Bible app, study tools, commentaries, a reading plan, a way to stay consistent with reading, or a way to see the original Greek or Hebrew, or they're unhappy with the Bible app they use.
-- share_soap: the author is asking how to study the Bible, how to start reading it, how to get more out of their reading, or how to understand what they read. The developer replies with the SOAP method (Scripture, Observation, Application, Prayer) and mentions Lux only if they follow up.
 
 Everything else gets one of these categories:
+- study_method: asking how to study the Bible, how to start reading it, how to get more out of their reading, or how to understand what they read, without asking for an app or tool
 - passage_question: asking what a specific passage or word means, or a doctrinal or theological question
 - other_help_request: asking for help with a different problem (health, relationships, phone habits, doubts, church conflict), even if they mention studying the Bible
 - recommending_to_others: recommending or mentioning Bible resources to someone else
 - own_project: announcing, promoting, or sharing stats about their own app, product, or project
 - discussion: opinions, testimony, news, debate, or general discussion where the Bible comes up in passing
 
-Each input is one Reddit post, or one comment along with the title of the post it was left on. Excerpts can be cut off. For a comment, judge what the comment's author wants, not the post's author. When a post fits both recommend_lux and share_soap, choose recommend_lux.
+Each input is one Reddit post, or one comment along with the title of the post it was left on. Excerpts can be cut off. For a comment, judge what the comment's author wants, not the post's author. When a post fits both recommend_lux and study_method, choose recommend_lux.
 
 In reason, explain the category in one short sentence.`;
 

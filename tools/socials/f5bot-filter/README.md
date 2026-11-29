@@ -2,12 +2,9 @@
 
 A Google Apps Script that reads F5Bot alert emails, asks Claude Haiku 5.5 to categorize each Reddit hit, and emails you only the ones worth replying to. Every decision is logged to a Google Sheet with a one-line reason so you can review what it skipped.
 
-Two categories notify:
+Only `recommend_lux` notifies: the author wants something Lux provides (a Bible app, study tools, commentaries, a reading plan, original-language help) or is unhappy with their current app, so recommending Lux answers them directly.
 
-- `recommend_lux`: the author wants something Lux provides (a Bible app, study tools, commentaries, a reading plan, original-language help) or is unhappy with their current app, so recommending Lux answers them directly.
-- `share_soap`: the author is asking how to study or read the Bible. Reply with the SOAP method and bring up Lux if they follow up.
-
-Everything else (passage or doctrine questions, help with other problems, recommendations to others, people promoting their own projects, general discussion) is logged but doesn't notify.
+Everything else (how-to-study questions, passage or doctrine questions, help with other problems, recommendations to others, people promoting their own projects, general discussion) is logged but doesn't notify.
 
 - Runs every 15 minutes inside the Google account that receives the F5Bot emails (`social@jlogical.com` lands in the `jlogical.com` Workspace mailbox).
 - Only Reddit hits are classified. Hacker News and Lobsters hits are ignored.
