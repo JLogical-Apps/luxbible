@@ -13,6 +13,7 @@ enum Source {
   socials,
   appStore,
   googlePlay,
+  reviews,
   analytics,
   crashlytics;
 
@@ -20,6 +21,7 @@ enum Source {
     socials => 'socials.json',
     appStore => 'app-store.json',
     googlePlay => 'google-play.json',
+    reviews => 'reviews.json',
     analytics => 'analytics.json',
     crashlytics => 'crashlytics.json',
   };
@@ -45,6 +47,7 @@ enum Source {
       '--android',
       '--json',
     ]),
+    reviews => runJsonScript(p.join(repository.path, 'apps', 'bible'), ['tool/release/store_reviews.dart']),
     analytics => useGoogle((google) => getAnalyticsReports(google, days: days)),
     crashlytics => useGoogle((google) => getCrashlyticsReports(google, days: days)),
   };

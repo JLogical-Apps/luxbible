@@ -30,6 +30,7 @@ rest.
 | `socials.json` | `tools/socials/bin/stats.dart --json` | Followers and every post with lifetime views, reach, likes, comments, shares, saves, and average watch time, for TikTok, YouTube, Instagram and Facebook |
 | `app-store.json` | `apps/bible/tool/release/store_stats.dart --ios --json` | Apple's daily Discovery and Engagement and Download report rows, standard and detailed (by campaign) |
 | `google-play.json` | `apps/bible/tool/release/store_stats.dart --android --json` | Play Console traffic source, country, and install rows |
+| `reviews.json` | `apps/bible/tool/release/store_reviews.dart` | Every App Store and Google Play review, newest first |
 | `analytics.json` | GA4 Data API | Fixed reports for the Lux App and Lux Website properties, listed in `AnalyticsReport` in [`lib/analytics.dart`](lib/analytics.dart) |
 | `crashlytics.json` | Crashlytics API | Top issues and top versions per app and error type |
 
@@ -38,6 +39,10 @@ Notes for reading them:
 - App Store rows count impressions and page views as `unique counts` with `event` of `Impression` or `Page view`, and
   downloads as `counts` with `download type` of `First-time download`. Apple hides detailed rows from fewer than 5
   devices.
+- `reviews.json` ignores `--days` and keeps all reviews. App Store reviews have `rating`, `title`, `body`,
+  `reviewerNickname`, `createdDate`, and `territory`. Google Play reviews come from Play's monthly bulk export, which has
+  no reviewer names, so they only have `date`, `rating`, `language`, `title`, `text`, `reply`, and `link`. Star-only Play ratings have
+  empty `text` and `link`. Play's export starts in July 2026.
 - GA rows are flat objects keyed by dimension and metric name, covering `90daysAgo` to `yesterday`. Daily rows can't be
   summed into distinct users; use the `*Totals` and `appEventUsers` reports for those. `appCohorts` gives active users by
   first session date and date, which is enough to compute day-N retention. `userEngagementDuration` is in seconds.

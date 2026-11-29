@@ -106,7 +106,18 @@ enum AppStoreReport {
   bool matches(String name) => name.contains(nameFragment) && name.endsWith(isDetailed ? 'Detailed' : 'Standard');
 }
 
-Future<Map<AppStoreReport, List<Row>>> getAppStoreReports(Map<String, String> env, {required String since}) async {
+Future<Map<AppStoreReport, List<Row>>> getAppStoreReports(Map<String, String> env, {required String since}) =>
+    useAppStoreConnect(env, (api, appId) async {
+      final requests = await getReportRequests(api, appId);
+      return await AppStoreReport.values
+          .map((report) async => MapEntry(report, await getAppStoreRows(api, requests, report, since: since)))
+          .waitToMap;
+    });
+
+Future<T> useAppStoreConnect<T>(
+  Map<String, String> env,
+  Future<T> Function(AppStoreConnect api, String appId) run,
+) async {
   final api = AppStoreConnect(
     keyId: getReportsSetting(env, 'ASC_REPORTS_KEY_ID', fallback: 'ASC_KEY_ID'),
     issuerId: env.require('ASC_ISSUER_ID'),
@@ -116,10 +127,7 @@ Future<Map<AppStoreReport, List<Row>>> getAppStoreReports(Map<String, String> en
   try {
     final apps = await api.getAll('/v1/apps?filter[bundleId]=$iosBundleId');
     final appId = apps.firstOrNull?['id'] as String? ?? fail('No App Store app found for $iosBundleId.');
-    final requests = await getReportRequests(api, appId);
-    return await AppStoreReport.values
-        .map((report) async => MapEntry(report, await getAppStoreRows(api, requests, report, since: since)))
-        .waitToMap;
+    return await run(api, appId);
   } finally {
     api.client.close();
   }
@@ -379,31 +387,35 @@ extension on PlayReports {
   Map<String, List<Row>> toJson() => {'traffic': traffic, 'countries': countries, 'installs': installs};
 }
 
-Future<PlayReports> getPlayReports(Map<String, String> env, {required String since}) async {
-  final packageName = env.require('ANDROID_PACKAGE_NAME');
+Future<PlayReports> getPlayReports(Map<String, String> env, {required String since}) =>
+    usePlayStorage(env, (storage, bucket) async {
+      final packageName = env.require('ANDROID_PACKAGE_NAME');
+      final months = getMonths(since);
+      Future<List<Row>> getRows(String Function(String month) getPath, List<String> columns) =>
+          getPlayRows(storage, bucket, months.map(getPath), columns, since: since);
+
+      final traffic = await getRows(
+        (month) => 'stats/store_performance/store_performance_${packageName}_${month}_traffic_source.csv',
+        playTrafficColumns,
+      );
+      final countries = await getRows(
+        (month) => 'stats/store_performance/store_performance_${packageName}_${month}_country.csv',
+        playCountryColumns,
+      );
+      final installs = await getRows(
+        (month) => 'stats/installs/installs_${packageName}_${month}_overview.csv',
+        playInstallColumns,
+      );
+      return (traffic: traffic, countries: countries, installs: installs);
+    });
+
+Future<T> usePlayStorage<T>(Map<String, String> env, Future<T> Function(StorageApi storage, String bucket) run) async {
   final bucket = env.require('PLAY_REPORTS_BUCKET').replaceFirst('gs://', '').split('/').first;
   final credentials = ServiceAccountCredentials.fromJson(readFile(env.require('PLAY_SERVICE_ACCOUNT_JSON')));
   final client = await clientViaServiceAccount(credentials, [StorageApi.devstorageReadOnlyScope]);
 
   try {
-    final storage = StorageApi(client);
-    final months = getMonths(since);
-    Future<List<Row>> getRows(String Function(String month) getPath, List<String> columns) =>
-        getPlayRows(storage, bucket, months.map(getPath), columns, since: since);
-
-    final traffic = await getRows(
-      (month) => 'stats/store_performance/store_performance_${packageName}_${month}_traffic_source.csv',
-      playTrafficColumns,
-    );
-    final countries = await getRows(
-      (month) => 'stats/store_performance/store_performance_${packageName}_${month}_country.csv',
-      playCountryColumns,
-    );
-    final installs = await getRows(
-      (month) => 'stats/installs/installs_${packageName}_${month}_overview.csv',
-      playInstallColumns,
-    );
-    return (traffic: traffic, countries: countries, installs: installs);
+    return await run(StorageApi(client), bucket);
   } finally {
     client.close();
   }
@@ -522,7 +534,7 @@ void printPlayTable(String title, Map<String, PlayFunnel> funnels, {int? limit})
 // ---------------------------------------------------------------------------
 
 List<Row> parseTable(String text, {required String separator}) {
-  final lines = LineSplitter.split(text.replaceFirst('﻿', '')).where((line) => line.trim().isNotEmpty).toList();
+  final lines = getRecords(text.replaceFirst('﻿', '')).where((line) => line.trim().isNotEmpty).toList();
   if (lines.isEmpty) return [];
 
   final headers = splitRow(lines.first, separator).map((header) => header.trim().toLowerCase()).toList();
@@ -535,6 +547,20 @@ List<Row> parseTable(String text, {required String separator}) {
         ),
       )
       .toList();
+}
+
+// A quoted field can span lines, so a line joins the record before it while that record has an unclosed quote.
+List<String> getRecords(String text) {
+  var isQuoteOpen = false;
+  return LineSplitter.split(text).fold(<String>[], (records, line) {
+    if (isQuoteOpen) {
+      records.last = '${records.last}\n$line';
+    } else {
+      records.add(line);
+    }
+    isQuoteOpen = '"'.allMatches(records.last).length.isOdd;
+    return records;
+  });
 }
 
 List<String> splitRow(String line, String separator) {
