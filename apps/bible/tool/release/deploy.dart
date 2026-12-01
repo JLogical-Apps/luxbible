@@ -52,11 +52,13 @@ Future<void> _deployAndroid(Map<String, String> env, {required bool isBuilding})
     fail('Play service account JSON not found at ${serviceAccountFile.path}');
   }
 
+  final aab = File('build/app/outputs/bundle/release/app-release.aab');
   if (isBuilding) {
+    // A failed build must not leave the previous release's bundle behind to be uploaded.
+    if (aab.existsSync()) aab.deleteSync();
     runCommand('flutter', ['build', 'appbundle', '--release']);
   }
 
-  final aab = File('build/app/outputs/bundle/release/app-release.aab');
   if (!aab.existsSync()) {
     fail('Expected app bundle not found at ${aab.path}');
   }
@@ -121,7 +123,10 @@ Future<void> _deployIos(Map<String, String> env, {required bool isBuilding}) asy
   final destKey = File('${keyDir.path}/AuthKey_$keyId.p8');
   destKey.writeAsBytesSync(apiKey.readAsBytesSync());
 
+  final ipaDir = Directory('build/ios/ipa');
   if (isBuilding) {
+    // flutter build ipa exits successfully when only the export fails, so clear the old IPA to make that fail here.
+    if (ipaDir.existsSync()) ipaDir.deleteSync(recursive: true);
     runCommand(
       'flutter',
       ['build', 'ipa', '--release', '--export-method', 'app-store'],
@@ -129,7 +134,6 @@ Future<void> _deployIos(Map<String, String> env, {required bool isBuilding}) asy
     );
   }
 
-  final ipaDir = Directory('build/ios/ipa');
   final ipa = ipaDir.existsSync()
       ? ipaDir.listSync().whereType<File>().firstWhere(
           (f) => f.path.endsWith('.ipa'),
