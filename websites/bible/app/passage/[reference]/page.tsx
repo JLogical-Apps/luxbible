@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 
 import AppStoreButtons from '@/components/blocks/AppStoreButtons';
+import DownloadQrCode from '@/components/blocks/DownloadQrCode';
 import AndroidAppRedirect from '@/components/blocks/AndroidAppRedirect';
 import Page from '@/components/layout/Page';
 import { getPassageText } from '@/lib/bible';
@@ -53,6 +54,7 @@ export default function PassagePage({ params }: Props) {
           appStoreProviderToken={site.appStoreProviderToken}
           googlePlayUrl={site.googlePlayUrl}
           defaultCampaign={passageShareCampaign}
+          qrCode={<DownloadQrCode />}
         />
         <AndroidAppRedirect
           googlePlayUrl={site.googlePlayUrl}

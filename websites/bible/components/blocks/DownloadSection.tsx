@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 
 import AppStoreButtons from '@/components/blocks/AppStoreButtons';
+import DownloadQrCode from '@/components/blocks/DownloadQrCode';
 import Section from '@/components/layout/Section';
 import { Campaign } from '@/lib/campaign';
 import { site } from '@/lib/site';
@@ -32,6 +33,7 @@ export default function DownloadSection({
           appStoreProviderToken={site.appStoreProviderToken}
           googlePlayUrl={site.googlePlayUrl}
           defaultCampaign={defaultCampaign}
+          qrCode={<DownloadQrCode />}
         />
         {children}
       </div>

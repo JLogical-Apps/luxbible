@@ -1,7 +1,7 @@
 'use client';
 
 import { IconBrandAppleFilled, IconBrandGooglePlay } from '@tabler/icons-react';
-import { ReactElement, useEffect, useState } from 'react';
+import { ReactElement, ReactNode, useEffect, useState } from 'react';
 
 import { Button } from '@/components/ui/Button';
 import { trackStoreNavigation } from '@/lib/analytics';
@@ -44,11 +44,13 @@ export default function AppStoreButtons({
   appStoreProviderToken,
   googlePlayUrl,
   defaultCampaign,
+  qrCode,
 }: {
   appStoreUrl?: string;
   appStoreProviderToken?: string;
   googlePlayUrl?: string;
   defaultCampaign?: Campaign;
+  qrCode?: ReactNode;
 }) {
   const [preferredStore, setPreferredStore] = useState<StoreName>();
   const campaign = useCampaign() ?? defaultCampaign;
@@ -116,5 +118,13 @@ export default function AppStoreButtons({
     }
   }
 
-  return <div className="flex flex-wrap flex-center gap-4">{buttons}</div>;
+  return (
+    <div className="flex flex-col items-center gap-6">
+      <div className="flex flex-wrap flex-center gap-4">{buttons}</div>
+      {/* Phones and tablets render the desktop branch before mount, so CSS keeps the code off them meanwhile. */}
+      {!preferredStore && qrCode && (
+        <div className="hidden md:block">{qrCode}</div>
+      )}
+    </div>
+  );
 }

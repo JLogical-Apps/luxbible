@@ -48,6 +48,12 @@ export const campaignsBySourceCode = {
     name: 'social_profile',
     appleToken: 'youtube-profile',
   },
+  qr: {
+    source: 'lux_bible',
+    medium: 'qr_code',
+    name: 'desktop_qr',
+    appleToken: 'desktop-qr',
+  },
 } satisfies Record<string, Campaign>;
 
 export const passageShareCampaign: Campaign = {
