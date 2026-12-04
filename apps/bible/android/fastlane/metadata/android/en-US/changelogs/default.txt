@@ -1,4 +1,2 @@
-• Make the Verse of the Day widget fit your home screen: choose an Auto, Light, or Dark background and set its opacity, all the way to transparent. You'll see the options when adding the widget, or in its widget settings.
-• Scrubbing the Audio Bible now starts from the beginning of the verse you land on.
-• Related articles no longer lead you back to ones you already have open.
-• A revised Christmas Day reading in the Advent plan.
+• New in Dutch: the OpenVertaling (OV), the Statenvertaling in modern Dutch. It works offline, with section headings and the words of Jesus in red in the Gospels.
+• Bug fixes and minor improvements.

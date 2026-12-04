@@ -1,4 +1,2 @@
-• Beim Spulen in der Hörbibel geht es jetzt am Anfang des Verses los, bei dem du landest, oder am Anfang der Kapiteleinleitung, statt mittendrin.
-• Verwandte Artikel führen dich nicht mehr im Kreis zu Artikeln zurück, die schon geöffnet sind.
-• Eine überarbeitete Lesung für den Weihnachtstag im Plan Advent.
-• Bessere Darstellung auf dem Außendisplay des iPhone Duo, damit Tabs, Filter und Tasten nicht unter der Statusleiste liegen.
+• Neu auf Niederländisch: die OpenVertaling (OV), die Statenvertaling in heutigem Niederländisch. Sie funktioniert offline, mit Abschnittsüberschriften und den Worten Jesu in Rot in den Evangelien.
+• Fehlerbehebungen und kleine Verbesserungen.

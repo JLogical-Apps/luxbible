@@ -1,4 +1,2 @@
-• Scrubbing the Audio Bible now starts from the beginning of the verse you land on, or from the start of the chapter introduction, instead of partway through.
-• Related articles no longer lead you in circles back to articles you already have open.
-• A revised Christmas Day reading in the Advent plan.
-• Better fit on iPhone Duo's outer display, so tabs, filters, and buttons stay clear of the status bar.
+• New in Dutch: the OpenVertaling (OV), the Statenvertaling in modern Dutch. It works offline, with section headings and the words of Jesus in red in the Gospels.
+• Bug fixes and minor improvements.

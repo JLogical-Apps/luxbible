@@ -1,4 +1,2 @@
-• Pass das Widget „Vers des Tages“ an deinen Startbildschirm an: Wähle einen automatischen, hellen oder dunklen Hintergrund und stelle die Deckkraft ein, bis ganz durchsichtig. Die Optionen findest du beim Hinzufügen oder in den Widget-Einstellungen.
-• Beim Spulen in der Hörbibel geht es jetzt am Anfang des Verses los, bei dem du landest.
-• Verwandte Artikel führen nicht mehr zu Artikeln zurück, die schon geöffnet sind.
-• Eine überarbeitete Lesung für den Weihnachtstag im Plan Advent.
+• Neu auf Niederländisch: die OpenVertaling (OV), die Statenvertaling in heutigem Niederländisch. Sie funktioniert offline, mit Abschnittsüberschriften und den Worten Jesu in Rot in den Evangelien.
+• Fehlerbehebungen und kleine Verbesserungen.

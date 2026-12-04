@@ -1,4 +1,2 @@
-• Spoelen in Bijbelaudio begint nu bij het begin van het vers waar je uitkomt, of bij het begin van de inleiding van het hoofdstuk, in plaats van halverwege.
-• Gerelateerde artikelen leiden je niet meer in een rondje terug naar artikelen die al open zijn.
-• Een herziene lezing voor Kerstdag in het leesplan Advent.
-• Betere weergave op het buitenscherm van de iPhone Duo, zodat tabbladen, filters en knoppen vrij blijven van de statusbalk.
+• Nieuw in het Nederlands: de OpenVertaling (OV), de Statenvertaling in hedendaags Nederlands. Werkt offline, met kopjes en de woorden van Jezus in rood in de evangeliën.
+• Bugfixes en kleine verbeteringen.
