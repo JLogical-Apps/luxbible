@@ -87,7 +87,7 @@ The interface takes inspiration from modern systems such as Uber Base while main
 
 ## Distribution
 
-Lux is publicly distributed on:
+Lux was officially released on June 1, 2026, and is publicly distributed on:
 
 - Apple App Store for iPhone and iPad
 - Google Play for Android
