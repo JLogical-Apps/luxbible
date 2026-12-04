@@ -449,6 +449,7 @@ class BiblePlanReadPage extends HookConsumerWidget implements StyledRoute<VerseS
                                 (user) => user.withPlanReflectionAnswer(
                                   planId: planId,
                                   dayIndex: dayIndex,
+                                  day: day,
                                   questionIndex: questionIndex,
                                   answer: answer,
                                 ),

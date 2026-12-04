@@ -525,15 +525,22 @@ sealed class User with _$User {
     ),
   );
 
+  // Clearing an answer leaves the reflection complete so editing it doesn't keep re-completing the day.
   User withPlanReflectionAnswer({
     required String planId,
     required int dayIndex,
+    required BiblePlanDay day,
     required int questionIndex,
     required String answer,
-  }) => withUpdatePlanProgress(
-    planId,
-    (progress) => progress.withReflectionAnswer(dayIndex: dayIndex, questionIndex: questionIndex, answer: answer),
-  );
+  }) {
+    final user = withUpdatePlanProgress(
+      planId,
+      (progress) => progress.withReflectionAnswer(dayIndex: dayIndex, questionIndex: questionIndex, answer: answer),
+    );
+    return answer.isBlank
+        ? user
+        : user.withPlanItemCompleted(planId: planId, dayIndex: dayIndex, day: day, item: BiblePlanDayStep.reflection);
+  }
 
   User withPlanReflectionsSkipped({required String planId, required BiblePlan plan, required bool isSkipped}) =>
       withUpdatePlanProgress(planId, (progress) => progress.withReflectionsSkipped(plan, isSkipped: isSkipped));
