@@ -8,8 +8,8 @@ part of 'copy_configuration.dart';
 
 _CopyConfiguration _$CopyConfigurationFromJson(Map<String, dynamic> json) =>
     _CopyConfiguration(
-      includesReference: json['includesReference'] as bool? ?? false,
-      includesTranslation: json['includesTranslation'] as bool? ?? false,
+      includesReference: json['includesReference'] as bool? ?? true,
+      includesTranslation: json['includesTranslation'] as bool? ?? true,
     );
 
 Map<String, dynamic> _$CopyConfigurationToJson(_CopyConfiguration instance) =>

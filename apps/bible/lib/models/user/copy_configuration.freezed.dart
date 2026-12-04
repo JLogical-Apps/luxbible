@@ -205,7 +205,7 @@ return $default(_that.includesReference,_that.includesTranslation);case _:
 @JsonSerializable()
 
 class _CopyConfiguration extends CopyConfiguration {
-  const _CopyConfiguration({this.includesReference = false, this.includesTranslation = false}): super._();
+  const _CopyConfiguration({this.includesReference = true, this.includesTranslation = true}): super._();
   factory _CopyConfiguration.fromJson(Map<String, dynamic> json) => _$CopyConfigurationFromJson(json);
 
 @override@JsonKey() final  bool includesReference;

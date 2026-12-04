@@ -8,7 +8,7 @@ part 'copy_configuration.g.dart';
 sealed class CopyConfiguration with _$CopyConfiguration {
   const CopyConfiguration._();
 
-  const factory CopyConfiguration({@Default(false) bool includesReference, @Default(false) bool includesTranslation}) =
+  const factory CopyConfiguration({@Default(true) bool includesReference, @Default(true) bool includesTranslation}) =
       _CopyConfiguration;
 
   factory CopyConfiguration.fromJson(Map<String, dynamic> json) => _$CopyConfigurationFromJson(json);
