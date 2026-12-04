@@ -9,6 +9,7 @@ enum BibleTranslation {
   // Dutch
   htb,
   nld1939,
+  ov,
   sv,
 
   // English
@@ -63,6 +64,7 @@ enum BibleTranslation {
   String multilineTitle() => switch (this) {
     htb => 'HTB',
     nld1939 => 'NLD\n1939',
+    ov => 'OV',
     sv => 'SV',
     amp => 'AMP',
     asv => 'ASV',
@@ -96,6 +98,7 @@ enum BibleTranslation {
   String fullName() => switch (this) {
     htb => 'Het Boek 2007',
     nld1939 => 'De Heilige Schrift, Petrus Canisiusvertaling, 1939',
+    ov => 'OpenVertaling',
     sv => 'Statenvertaling',
     amp => 'Amplified Bible',
     asv => 'American Standard Version',
@@ -129,6 +132,7 @@ enum BibleTranslation {
   String get publisher => switch (this) {
     htb || niv11 || hfa || ntr || nrt => 'Biblica',
     nld1939 => 'Het Spectrum',
+    ov => 'William Carey Missions',
     sv => 'Staten-Generaal',
     amp || nasb95 => 'The Lockman Foundation',
     asv => 'Thomas Nelson & Sons',
@@ -155,6 +159,7 @@ enum BibleTranslation {
 
   BibleTranslationSource get source => switch (this) {
     sv ||
+    ov ||
     nld1939 ||
     bsb ||
     msb ||
@@ -186,7 +191,7 @@ enum BibleTranslation {
   };
 
   BibleLanguage get bibleLanguage => switch (this) {
-    sv || nld1939 || htb => .dutch,
+    sv || ov || nld1939 || htb => .dutch,
     bsb || msb || csb || nasb95 || amp || niv11 || nlt || nkjv || kjv || asv || web => .english,
     fob || martin1744 => .french,
     hfa || elb1905 || lut1912 => .german,
@@ -274,12 +279,12 @@ enum BibleTranslation {
       : null;
 
   bool get hasRedLetters => switch (this) {
-    bsb || msb || kjv || web || nasb95 || amp || niv11 || csb || nlt || nkjv => true,
+    bsb || msb || kjv || web || nasb95 || amp || niv11 || csb || nlt || nkjv || ov => true,
     _ => false,
   };
 
   bool get hasNativeHeadings => switch (this) {
-    bsb || msb || nasb95 || amp || niv11 || csb || nlt || nkjv || nrt || martin1744 || hfa || ntr || tsi => true,
+    bsb || msb || nasb95 || amp || niv11 || csb || nlt || nkjv || nrt || martin1744 || hfa || ntr || tsi || ov => true,
     _ => false,
   };
 
@@ -294,7 +299,7 @@ enum BibleTranslation {
   };
 
   bool get hasParagraphs => switch (this) {
-    oshb || sv || nrt || martin1744 || elb1905 || lut1912 || nld1939 || fob || synodal || tglulb => false,
+    oshb || sv || ov || nrt || martin1744 || elb1905 || lut1912 || nld1939 || fob || synodal || tglulb => false,
     _ => true,
   };
 

@@ -100,15 +100,25 @@ https://www.dropbox.com/s/oil2m3la4vsnbpb/editions-rp2-ascii.zip?dl=0''',
     yield const LicenseEntryWithLineBreaks(
       ['Statenvertaling (SV)'],
       '''
-The Holy Bible, Statenvertaling, 1637.
+The Holy Bible, Statenvertaling, 1637, in the 1888 edition.
 
 The Statenvertaling is in the public domain.
 
-Text obtained from the DutSVV SWORD module distributed by the CrossWire Bible Society. CrossWire's module is based on the electronic edition from Statenvertaling online. Lux transforms the module into its bundled Bible data format.
+Text obtained from the 1888 Statenvertaling that OpenVertaling publishes beside its own text. Lux transforms it into its bundled Bible data format and keeps the Statenvertaling's verse references in `origin` where they differ from Lux's: Psalm titles are combined with the first verse, a few chapter breaks in Exodus, 1 Samuel, 1 Kings, Nehemiah, Job, Ecclesiastes, Isaiah, Daniel, Hosea, Micah, Haggai, and Revelation follow the KJV, and verses the Statenvertaling divides further are combined (John 1:38-39, Romans 7:25-26, 3 John 1:14-15). The Statenvertaling's Acts 19:40 and 2 Corinthians 13:12 each cover two KJV verses, so Acts 19:41 and 2 Corinthians 13:13 are empty.
 
-Sources:
-https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=DutSVV
-https://bijbel.coas.nl/''',
+Source: https://openvertaling.nl/views/download/download.view.html''',
+    );
+
+    yield const LicenseEntryWithLineBreaks(
+      ['OpenVertaling (OV)'],
+      '''
+De OpenVertaling, de Statenvertaling in hedendaags Nederlands. William Carey Missions and Uitgeverij Didache.
+
+The OpenVertaling is dedicated to the public domain under CC0 1.0 Universal.
+
+Text obtained from OpenVertaling's book downloads. Lux transforms it into its bundled Bible data format with the publisher's default display choices (HEERE, Heere, and the source's Jezus, Christus, and dodenrijk), without converting measures and without the marginal notes, cross-references, or added-word markings. Words of Jesus in the Gospels are shown in red. Verse references follow the same mapping to Lux's references as the Statenvertaling (SV) above.
+
+Source: https://openvertaling.nl''',
     );
 
     yield const LicenseEntryWithLineBreaks(

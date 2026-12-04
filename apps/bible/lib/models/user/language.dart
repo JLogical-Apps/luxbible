@@ -49,7 +49,10 @@ List<BibleTranslation> getDefaultBibleTranslations(Language language) => switch 
   ],
   .dutch => [
     .sv,
-    ...BibleTranslation.values.where((translation) => translation != .sv && translation.bibleLanguage == .dutch),
+    .ov,
+    ...BibleTranslation.values.where(
+      (translation) => !<BibleTranslation>[.sv, .ov].has(translation) && translation.bibleLanguage == .dutch,
+    ),
     .bsb,
   ],
   .german => [

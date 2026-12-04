@@ -52,7 +52,8 @@ Lux counts distinct active days locally. After three active days, it makes a nat
 - KJV: King James Version
 - ASV: American Standard Version
 - WEB: World English Bible Classic
-- SV: Statenvertaling in Dutch
+- SV: Statenvertaling in Dutch, in the 1888 edition
+- OV: OpenVertaling, the Statenvertaling in modern Dutch, with section headings and Jesus's words in red in the Gospels
 - NLD1939: Petrus Canisiusvertaling 1939 in Dutch
 - FOB: Ostervald 1744 in French
 - FMAR: Bible David Martin 1744 in French
@@ -105,7 +106,7 @@ At least one Bible must remain in Compare. Its order controls the temporary Comp
 shown when adding a Compare study panel. Both of those sheets link to Compare settings and update after changes.
 
 For a new or uncustomized Compare list, English includes BSB followed by the other English Bibles, matching the existing
-default order. Dutch includes SV, the other Dutch Bibles, and then BSB. German includes HFA, ELB1905, LUT1912, and then BSB. Russian includes NRT followed by BSB. Changing
+default order. Dutch includes SV, OV, the other Dutch Bibles, and then BSB. German includes HFA, ELB1905, LUT1912, and then BSB. Russian includes NRT followed by BSB. Changing
 the app language updates this language-based default list only while the user has not customized Compare. It does not
 change the currently selected translation.
 

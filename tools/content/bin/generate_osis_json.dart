@@ -13,6 +13,7 @@ void main() {
     .byz,
     .statresgnt,
     .sv,
+    .ov,
     .fob,
     .martin1744,
     .rvg,
@@ -29,7 +30,13 @@ void main() {
           .listSync()
           .whereType<File>()
           .where((file) => file.path.endsWith('.xml'))
-          .map((file) => parseOsisBook(file.readAsStringSync(), verseParagraphs: !translation.hasParagraphs))
+          .map(
+            (file) => parseOsisBook(
+              file.readAsStringSync(),
+              verseParagraphs: !translation.hasParagraphs,
+              redLetters: translation.hasRedLetters,
+            ),
+          )
           .sortedBy((book) => book.bookType.index),
     );
   }

@@ -23,6 +23,7 @@ Map<String, dynamic> _$BibleTextSelectionToJson(_BibleTextSelection instance) =>
 const _$BibleTranslationEnumMap = {
   BibleTranslation.htb: 'htb',
   BibleTranslation.nld1939: 'nld1939',
+  BibleTranslation.ov: 'ov',
   BibleTranslation.sv: 'sv',
   BibleTranslation.amp: 'amp',
   BibleTranslation.asv: 'asv',

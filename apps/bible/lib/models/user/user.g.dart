@@ -260,6 +260,7 @@ Map<String, dynamic> _$UserToJson(_User instance) => <String, dynamic>{
 const _$BibleTranslationEnumMap = {
   BibleTranslation.htb: 'htb',
   BibleTranslation.nld1939: 'nld1939',
+  BibleTranslation.ov: 'ov',
   BibleTranslation.sv: 'sv',
   BibleTranslation.amp: 'amp',
   BibleTranslation.asv: 'asv',

@@ -121,6 +121,7 @@ The following are bundled with the app and work offline:
 - ASV
 - WEB
 - SV
+- OV
 - NLD1939
 - ELB1905
 - LUT1912
@@ -151,8 +152,14 @@ The following are bundled with the app and work offline:
 
 Bundled sources with alternate versification use Lux's KJV-compatible references in their OSIS `osisID` values and
 retain the source translation's reference in `origin`. When multiple source verses correspond to one Lux verse, they
-share the normalized reference and are combined when the chapter is read. This is used by LXX, FOB, FMAR, NLD1939,
+share the normalized reference and are combined when the chapter is read. This is used by LXX, FOB, FMAR, SV, OV, NLD1939,
 LUT1912, SYNO, and ULB.
+
+SV and OV both come from OpenVertaling's per-book downloads, which carry the OV text and the 1888 Statenvertaling in the
+Statenvertaling's own numbering. `tools/content/python/openvertaling/extract_openvertaling.py` maps that numbering to
+Lux references, renders the OV with the publisher's default name choices, and writes OSIS for both. The OSIS parser
+turns `<q who="Jesus">` into red-letter words only for translations whose `hasRedLetters` is true, so other OSIS
+sources that carry the markup keep plain text.
 
 Verse bridges keep the bridge's first verse in `verseNum` and its last verse in the optional `endVerseNum` (`e` in JSON). The chapter's verse map is keyed by the first verse, and `Chapter.getVerseByReference` resolves any verse inside a bridge to the bridge, so passage verse lists deduplicate it. The renderer anchors the bridge at its first verse and checks all its verses for decorations, emphasis, underlines, and annotation markers. `PassageSelectionController.onReferencePressed` applies the configured press rules to each bridge as its first verse and then expands every bridge in the pressed chapter to all its verses. YouVersion marks bridges with `ev` on its verse markers; USX and API.Bible use a `3-4` style verse number. Online chapters cached before bridge support keep their old shape until the fourteen-day cache expires.
 
@@ -350,9 +357,9 @@ Capabilities vary by translation:
 - Audio: BSB, KJV
 - Synthetic BSB headings: KJV, ASV, WEB
 - Footnotes: BSB, MSB, KJV, ASV, WEB, AMP, NASB95, NIV, CSB, NLT, NKJV, HFA, NTR, TSI
-- Red letters: BSB, MSB, KJV, WEB, AMP, NASB95, NIV, CSB, NLT, NKJV
-- Native headings: BSB, MSB, FMAR, NRT, AMP, NASB95, NIV, CSB, NLT, NKJV, HFA, NTR, TSI
-- Paragraph formatting: all except OSHB, SV, FMAR, NRT, ELB1905, LUT1912, NLD1939, FOB, SYNO, and ULB
+- Red letters: BSB, MSB, KJV, WEB, AMP, NASB95, NIV, CSB, NLT, NKJV, OV (Gospels only)
+- Native headings: BSB, MSB, FMAR, NRT, AMP, NASB95, NIV, CSB, NLT, NKJV, HFA, NTR, TSI, OV
+- Paragraph formatting: all except OSHB, SV, OV, FMAR, NRT, ELB1905, LUT1912, NLD1939, FOB, SYNO, and ULB
 
 ## Study Data Sources
 
