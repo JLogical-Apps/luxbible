@@ -3,7 +3,6 @@ import 'dart:isolate';
 import 'package:collection/collection.dart';
 import 'package:lux/lux.dart';
 import 'package:lux/src/functions/api_bible.dart';
-import 'package:lux/src/functions/youversion.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 import 'package:utils_core/utils_core.dart';
 

@@ -52,4 +52,36 @@ class YouVersion {
       buildText: (text) => text,
     );
   }
+
+  static Future<AudioBibleChapter> fetchAudioChapter({
+    required String stableId,
+    required ChapterReference chapterReference,
+  }) async {
+    // The audio endpoints occasionally return a 500 that succeeds when requested again.
+    final recordings = await dio.getWithRetry('/v1/audio-bibles', queryParameters: {'stable_ids[]': stableId});
+    final recording = switch (recordings.data) {
+      {'data': [final Map<String, dynamic> recording, ...]} => recording,
+      _ => throw StateError('Audio recording $stableId is unavailable'),
+    };
+
+    final response = await dio.getWithRetry(
+      '/v1/audio-bibles/${recording['id']}/books/${chapterReference.book.usxCode()}/chapters/${chapterReference.chapterNum}',
+    );
+    final sources = (response.data['playback_sources'] as List).cast<Map<String, dynamic>>();
+    final timings = (response.data['timings'] as List? ?? []).cast<Map<String, dynamic>>();
+
+    return AudioBibleChapter(
+      uri: Uri.parse(sources.firstWhere((source) => source['format'] == 'mp3')['url']),
+      timings: timings.mapToMap(
+        (timing) => MapEntry(
+          chapterReference.getReference(int.parse((timing['passage_id'] as String).split('.').last)),
+          AudioBibleVerseTiming(
+            start: Duration(milliseconds: timing['start_ms']),
+            end: Duration(milliseconds: timing['end_ms']),
+          ),
+        ),
+      ),
+      expirationTime: DateTime.now().add(response.maxAge ?? .zero),
+    );
+  }
 }

@@ -1,4 +1,5 @@
 // Exports without dependencies on Flutter or dart:ui
+export 'src/models/audio_bible_chapter.dart';
 export 'src/models/audio_bible_source.dart';
 export 'src/models/audio_bible_verse_timing.dart';
 export 'src/models/bible/bible.dart';
@@ -27,6 +28,7 @@ export 'src/utils/comparable_operators.dart';
 export 'src/utils/extensions/bible_translation_extensions.dart';
 export 'src/utils/extensions/collection_extensions.dart';
 export 'src/utils/extensions/date_time_extensions.dart';
+export 'src/utils/extensions/dio_extensions.dart';
 export 'src/utils/extensions/duration_extensions.dart';
 export 'src/utils/extensions/enum_extensions.dart';
 export 'src/utils/extensions/num_extensions.dart';

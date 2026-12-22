@@ -1,5 +1,6 @@
 export 'lux_core.dart';
 // Exports with dependencies on Flutter or dart:ui
+export 'src/functions/youversion.dart';
 export 'src/providers/bibles_provider.dart';
 export 'src/providers/lux_reader_configuration_provider.dart';
 export 'src/providers/package_info_provider.dart';
