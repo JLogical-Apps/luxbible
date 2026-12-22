@@ -1,5 +1,5 @@
 import 'package:collection/collection.dart';
-import 'package:lux/lux.dart';
+import 'package:lux/lux_core.dart';
 
 class AudioBibleVerseTiming {
   final Duration start;

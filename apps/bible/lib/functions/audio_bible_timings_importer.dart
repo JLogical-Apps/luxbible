@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:bible/models/audio_bible_verse_timing.dart';
 import 'package:flutter/services.dart';
 import 'package:lux/lux.dart';
 
