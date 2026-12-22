@@ -6,7 +6,9 @@ import 'package:lux_content_tools/repository_paths.dart';
 import 'package:utils_core/utils_core.dart';
 
 void main() {
-  for (final translation in BibleTranslation.values.where((translation) => translation.hasAudioBible)) {
+  for (final translation in BibleTranslation.values.where(
+    (translation) => translation.audioSource is HostedAudioBibleSource,
+  )) {
     appAssetFile('audio_bible_timings/$translation.json', app: .bible)
       ..createSync(recursive: true)
       ..writeAsStringSync(

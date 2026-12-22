@@ -1,4 +1,5 @@
 import 'package:lux/i18n.dart';
+import 'package:lux/src/models/audio_bible_source.dart';
 import 'package:lux/src/models/bible/book_type.dart';
 import 'package:lux/src/models/reference/chapter_reference.dart';
 import 'package:lux/src/models/testament.dart';
@@ -269,7 +270,12 @@ enum BibleTranslation {
   };
 
   bool get isStudy => this == bsb || this == kjv;
-  bool get hasAudioBible => this == bsb || this == kjv;
+  AudioBibleSource? get audioSource => switch (this) {
+    bsb || kjv => .hosted(),
+    _ => null,
+  };
+
+  bool get hasAudioBible => audioSource != null;
 
   Uri? getAudioAssetUri(ChapterReference reference) => hasAudioBible
       ? Uri.https(

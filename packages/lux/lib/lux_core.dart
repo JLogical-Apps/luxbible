@@ -1,4 +1,5 @@
 // Exports without dependencies on Flutter or dart:ui
+export 'src/models/audio_bible_source.dart';
 export 'src/models/audio_bible_verse_timing.dart';
 export 'src/models/bible/bible.dart';
 export 'src/models/bible/bible_translation.dart';
