@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$AudioBibleContextState {
 
- BibleTranslation get translation; ChapterPassage get passage; Map<Reference, AudioBibleVerseTiming> get timings;
+ BibleTranslation get translation; ChapterPassage get passage; AudioBibleChapter? get chapter;
 /// Create a copy of AudioBibleContextState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -26,16 +26,16 @@ $AudioBibleContextStateCopyWith<AudioBibleContextState> get copyWith => _$AudioB
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AudioBibleContextState&&(identical(other.translation, translation) || other.translation == translation)&&(identical(other.passage, passage) || other.passage == passage)&&const DeepCollectionEquality().equals(other.timings, timings));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AudioBibleContextState&&(identical(other.translation, translation) || other.translation == translation)&&(identical(other.passage, passage) || other.passage == passage)&&(identical(other.chapter, chapter) || other.chapter == chapter));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,translation,passage,const DeepCollectionEquality().hash(timings));
+int get hashCode => Object.hash(runtimeType,translation,passage,chapter);
 
 @override
 String toString() {
-  return 'AudioBibleContextState(translation: $translation, passage: $passage, timings: $timings)';
+  return 'AudioBibleContextState(translation: $translation, passage: $passage, chapter: $chapter)';
 }
 
 
@@ -46,7 +46,7 @@ abstract mixin class $AudioBibleContextStateCopyWith<$Res>  {
   factory $AudioBibleContextStateCopyWith(AudioBibleContextState value, $Res Function(AudioBibleContextState) _then) = _$AudioBibleContextStateCopyWithImpl;
 @useResult
 $Res call({
- BibleTranslation translation, ChapterPassage passage, Map<Reference, AudioBibleVerseTiming> timings
+ BibleTranslation translation, ChapterPassage passage, AudioBibleChapter? chapter
 });
 
 
@@ -63,12 +63,12 @@ class _$AudioBibleContextStateCopyWithImpl<$Res>
 
 /// Create a copy of AudioBibleContextState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? translation = null,Object? passage = null,Object? timings = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? translation = null,Object? passage = null,Object? chapter = freezed,}) {
   return _then(AudioBibleContextState(
 translation: null == translation ? _self.translation : translation // ignore: cast_nullable_to_non_nullable
 as BibleTranslation,passage: null == passage ? _self.passage : passage // ignore: cast_nullable_to_non_nullable
-as ChapterPassage,timings: null == timings ? _self.timings : timings // ignore: cast_nullable_to_non_nullable
-as Map<Reference, AudioBibleVerseTiming>,
+as ChapterPassage,chapter: freezed == chapter ? _self.chapter : chapter // ignore: cast_nullable_to_non_nullable
+as AudioBibleChapter?,
   ));
 }
 
@@ -150,10 +150,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( BibleTranslation translation,  ChapterPassage passage,  Map<Reference, AudioBibleVerseTiming> timings)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( BibleTranslation translation,  ChapterPassage passage,  AudioBibleChapter? chapter)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _AudioBibleContextState() when $default != null:
-return $default(_that.translation,_that.passage,_that.timings);case _:
+return $default(_that.translation,_that.passage,_that.chapter);case _:
   return orElse();
 
 }
@@ -171,10 +171,10 @@ return $default(_that.translation,_that.passage,_that.timings);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( BibleTranslation translation,  ChapterPassage passage,  Map<Reference, AudioBibleVerseTiming> timings)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( BibleTranslation translation,  ChapterPassage passage,  AudioBibleChapter? chapter)  $default,) {final _that = this;
 switch (_that) {
 case _AudioBibleContextState():
-return $default(_that.translation,_that.passage,_that.timings);}
+return $default(_that.translation,_that.passage,_that.chapter);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -188,10 +188,10 @@ return $default(_that.translation,_that.passage,_that.timings);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( BibleTranslation translation,  ChapterPassage passage,  Map<Reference, AudioBibleVerseTiming> timings)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( BibleTranslation translation,  ChapterPassage passage,  AudioBibleChapter? chapter)?  $default,) {final _that = this;
 switch (_that) {
 case _AudioBibleContextState() when $default != null:
-return $default(_that.translation,_that.passage,_that.timings);case _:
+return $default(_that.translation,_that.passage,_that.chapter);case _:
   return null;
 
 }
@@ -203,18 +203,12 @@ return $default(_that.translation,_that.passage,_that.timings);case _:
 
 
 class _AudioBibleContextState extends AudioBibleContextState {
-  const _AudioBibleContextState({required this.translation, required this.passage, required  Map<Reference, AudioBibleVerseTiming> timings}): _timings = timings,super._();
+  const _AudioBibleContextState({required this.translation, required this.passage, this.chapter}): super._();
   
 
 @override final  BibleTranslation translation;
 @override final  ChapterPassage passage;
- final  Map<Reference, AudioBibleVerseTiming> _timings;
-@override Map<Reference, AudioBibleVerseTiming> get timings {
-  if (_timings is EqualUnmodifiableMapView) return _timings;
-  // ignore: implicit_dynamic_type
-  return EqualUnmodifiableMapView(_timings);
-}
-
+@override final  AudioBibleChapter? chapter;
 
 /// Create a copy of AudioBibleContextState
 /// with the given fields replaced by the non-null parameter values.
@@ -226,16 +220,16 @@ _$AudioBibleContextStateCopyWith<_AudioBibleContextState> get copyWith => __$Aud
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AudioBibleContextState&&(identical(other.translation, translation) || other.translation == translation)&&(identical(other.passage, passage) || other.passage == passage)&&const DeepCollectionEquality().equals(other._timings, _timings));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AudioBibleContextState&&(identical(other.translation, translation) || other.translation == translation)&&(identical(other.passage, passage) || other.passage == passage)&&(identical(other.chapter, chapter) || other.chapter == chapter));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,translation,passage,const DeepCollectionEquality().hash(_timings));
+int get hashCode => Object.hash(runtimeType,translation,passage,chapter);
 
 @override
 String toString() {
-  return 'AudioBibleContextState(translation: $translation, passage: $passage, timings: $timings)';
+  return 'AudioBibleContextState(translation: $translation, passage: $passage, chapter: $chapter)';
 }
 
 
@@ -246,7 +240,7 @@ abstract mixin class _$AudioBibleContextStateCopyWith<$Res> implements $AudioBib
   factory _$AudioBibleContextStateCopyWith(_AudioBibleContextState value, $Res Function(_AudioBibleContextState) _then) = __$AudioBibleContextStateCopyWithImpl;
 @override @useResult
 $Res call({
- BibleTranslation translation, ChapterPassage passage, Map<Reference, AudioBibleVerseTiming> timings
+ BibleTranslation translation, ChapterPassage passage, AudioBibleChapter? chapter
 });
 
 
@@ -263,12 +257,12 @@ class __$AudioBibleContextStateCopyWithImpl<$Res>
 
 /// Create a copy of AudioBibleContextState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? translation = null,Object? passage = null,Object? timings = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? translation = null,Object? passage = null,Object? chapter = freezed,}) {
   return _then(_AudioBibleContextState(
 translation: null == translation ? _self.translation : translation // ignore: cast_nullable_to_non_nullable
 as BibleTranslation,passage: null == passage ? _self.passage : passage // ignore: cast_nullable_to_non_nullable
-as ChapterPassage,timings: null == timings ? _self._timings : timings // ignore: cast_nullable_to_non_nullable
-as Map<Reference, AudioBibleVerseTiming>,
+as ChapterPassage,chapter: freezed == chapter ? _self.chapter : chapter // ignore: cast_nullable_to_non_nullable
+as AudioBibleChapter?,
   ));
 }
 

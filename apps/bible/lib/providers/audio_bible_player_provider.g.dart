@@ -114,7 +114,7 @@ final class AudioBiblePlayerProvider
   }
 }
 
-String _$audioBiblePlayerHash() => r'b5f818cc53256f24eea434ae48183ee48faf5cd2';
+String _$audioBiblePlayerHash() => r'c052b790173cc2f55502557de08cae735a7157a6';
 
 final class AudioBiblePlayerFamily extends $Family
     with $FunctionalFamilyOverride<AudioBiblePlayerState, AudioBibleContext> {

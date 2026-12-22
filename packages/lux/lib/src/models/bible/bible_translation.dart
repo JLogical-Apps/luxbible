@@ -1,7 +1,6 @@
 import 'package:lux/i18n.dart';
 import 'package:lux/src/models/audio_bible_source.dart';
 import 'package:lux/src/models/bible/book_type.dart';
-import 'package:lux/src/models/reference/chapter_reference.dart';
 import 'package:lux/src/models/testament.dart';
 import 'package:lux/src/utils/extensions/collection_extensions.dart';
 import 'package:lux/src/utils/serialization_utils.dart';
@@ -276,13 +275,6 @@ enum BibleTranslation {
   };
 
   bool get hasAudioBible => audioSource != null;
-
-  Uri? getAudioAssetUri(ChapterReference reference) => hasAudioBible
-      ? Uri.https(
-          'audio.luxbible.app',
-          'bible/${title().toLowerCase()}/${reference.book.osisId()}_${reference.chapterNum}.mp3',
-        )
-      : null;
 
   bool get hasRedLetters => switch (this) {
     bsb || msb || kjv || web || nasb95 || amp || niv11 || csb || nlt || nkjv || ov => true,

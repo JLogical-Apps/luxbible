@@ -77,7 +77,8 @@ class AudioBiblePanelBody extends HookConsumerWidget {
     final user = ref.watch(userProvider);
     final session = ref.watch(audioBibleProvider(context: this.context));
     final player = ref.watch(audioBiblePlayerProvider(context: this.context));
-    final position = ref.watch(audioBiblePositionProvider).value ?? .zero;
+    // The player holds the previous chapter's position until this one loads.
+    final position = session?.chapter == null ? Duration.zero : ref.watch(audioBiblePositionProvider).value ?? .zero;
     final timerEndTime = ref.watch(audioBibleControllerProvider.select((state) => state.timerEndTime));
     final audioBibleController = ref.read(audioBibleControllerProvider.notifier);
 

@@ -7,14 +7,8 @@ import 'package:rxdart/rxdart.dart';
 
 part 'audio_bible_player_provider.g.dart';
 
-typedef AudioBibleNativePlayerState = ({PlayerState? playerState, Duration? duration, PlayerException? error});
-typedef AudioBiblePlayerState = ({
-  bool isActive,
-  Duration? duration,
-  bool isPlaying,
-  bool isLoading,
-  PlayerException? error,
-});
+typedef AudioBibleNativePlayerState = ({PlayerState? playerState, Duration? duration, Object? error});
+typedef AudioBiblePlayerState = ({bool isActive, Duration? duration, bool isPlaying, bool isLoading, Object? error});
 
 @riverpod
 Stream<AudioBibleNativePlayerState> audioBibleNativePlayer(Ref ref) {
@@ -31,6 +25,8 @@ Stream<AudioBibleNativePlayerState> audioBibleNativePlayer(Ref ref) {
 @riverpod
 AudioBiblePlayerState audioBiblePlayer(Ref ref, {required AudioBibleContext context}) {
   final isActive = ref.watch(audioBibleControllerProvider.select((state) => state.activeContext == context));
+  final isPlayPending = ref.watch(audioBibleControllerProvider.select((state) => state.isPlayPending));
+  final hasChapter = ref.watch(audioBibleProvider(context: context).select((session) => session?.chapter != null));
   final handler = ref.watch(audioBibleHandlerProvider);
   final audioBibleController = ref.watch(audioBibleControllerProvider.notifier);
   final nativePlayer =
@@ -39,11 +35,12 @@ AudioBiblePlayerState audioBiblePlayer(Ref ref, {required AudioBibleContext cont
 
   return (
     isActive: isActive,
-    duration: isActive ? nativePlayer.duration : null,
-    isPlaying: isActive && nativePlayer.playerState?.playing == true,
+    duration: isActive && hasChapter ? nativePlayer.duration : null,
+    isPlaying: isActive && (isPlayPending || nativePlayer.playerState?.playing == true),
     isLoading:
         isActive &&
-        (nativePlayer.playerState?.processingState == .loading ||
+        (!hasChapter ||
+            nativePlayer.playerState?.processingState == .loading ||
             nativePlayer.playerState?.processingState == .buffering),
     error: isActive ? nativePlayer.error : null,
   );

@@ -120,8 +120,6 @@ sealed class User with _$User {
 
   ChapterReference get lastReference => lastPosition.reference;
 
-  Uri? get audioUri => getTranslationFor(lastReference.book).getAudioAssetUri(lastReference);
-
   Bookmark? get currentBookmark => bookmarkById[currentBookmarkId];
 
   List<Annotation> getVerseSelectionAnnotations(VerseSelection verseSelection) =>

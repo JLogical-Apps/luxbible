@@ -56,6 +56,54 @@ final class AudioBibleHandlerProvider
 
 String _$audioBibleHandlerHash() => r'31c5a8d7cc7ea290e97098816d10739add4108bd';
 
+@ProviderFor(audioBibleChapterLoader)
+final audioBibleChapterLoaderProvider = AudioBibleChapterLoaderProvider._();
+
+final class AudioBibleChapterLoaderProvider
+    extends
+        $FunctionalProvider<
+          AudioBibleChapterLoader,
+          AudioBibleChapterLoader,
+          AudioBibleChapterLoader
+        >
+    with $Provider<AudioBibleChapterLoader> {
+  AudioBibleChapterLoaderProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'audioBibleChapterLoaderProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$audioBibleChapterLoaderHash();
+
+  @$internal
+  @override
+  $ProviderElement<AudioBibleChapterLoader> $createElement(
+    $ProviderPointer pointer,
+  ) => $ProviderElement(pointer);
+
+  @override
+  AudioBibleChapterLoader create(Ref ref) {
+    return audioBibleChapterLoader(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(AudioBibleChapterLoader value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<AudioBibleChapterLoader>(value),
+    );
+  }
+}
+
+String _$audioBibleChapterLoaderHash() =>
+    r'ca9a5f3ebb5736cf3648eb504ed78923c129fd0e';
+
 @ProviderFor(audioBiblePosition)
 final audioBiblePositionProvider = AudioBiblePositionProvider._();
 
@@ -207,7 +255,7 @@ final class AudioBibleControllerProvider
 }
 
 String _$audioBibleControllerHash() =>
-    r'cc3100efaad3218de7be8fff9a42907913385c3f';
+    r'e8ed7ac2eb47942ff8a378ffd2649b82babffd64';
 
 abstract class _$AudioBibleController extends $Notifier<AudioBibleState> {
   AudioBibleState build();
