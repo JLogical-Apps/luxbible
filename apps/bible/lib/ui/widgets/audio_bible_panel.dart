@@ -84,6 +84,8 @@ class AudioBiblePanelBody extends HookConsumerWidget {
 
     final isInitialized = ref.watch(audioBibleHandlerProvider) != null;
 
+    final translation = session?.translation ?? passage?.chapter.book.mapIfNonNull(user.getTranslationFor);
+
     final positionOverrideState = useState<double?>(null);
     usePostFrameEffect(() => positionOverrideState.value = null, [session?.passage]);
 
@@ -234,6 +236,22 @@ class AudioBiblePanelBody extends HookConsumerWidget {
                       ),
                     ],
                   ),
+                  if (translation?.audioCopyright case final copyright?) ...[
+                    gapH16,
+                    GestureDetector(
+                      behavior: .opaque,
+                      onTap: () => context.showStyledDialog(
+                        (_) => StyledDialog.confirm(title: t.labels.audioBible.toText(), body: copyright.toText()),
+                      ),
+                      child: Text(
+                        copyright,
+                        style: context.textStyle.paragraphXs.subtle(),
+                        textAlign: .center,
+                        maxLines: 1,
+                        overflow: .ellipsis,
+                      ),
+                    ),
+                  ],
                 ],
               ),
       ),

@@ -229,6 +229,25 @@ enum BibleTranslation {
     _ => null,
   };
 
+  String? get audioCopyright => switch (this) {
+    bsb =>
+      'The Holy Bible, Berean Standard Audio Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com, the Berean Bible Translation Committee, and Barry Hays. This audio narration of God\'s Word has been dedicated to the public domain.',
+    kjv =>
+      'King James Version (KJV) Audio Bible\nNarrated by David, from OpenBible.com. This recording has been dedicated to the public domain.',
+    htb =>
+      'Het Boek, Audio Edition Audio Copyright ℗ 2017 by Biblica, Inc.® Used by permission. All rights reserved worldwide.',
+    nasb95 => 'NASB Audio Recording © 2007 by Dale McConachie',
+    niv11 =>
+      'The Listener’s Bible®: NIV® Edition\nAudio Copyright ℗ 2011 by Max McLean\nUsed by permission. All rights reserved worldwide.\nThe Holy Bible, New International Version® NIV®\nCopyright © 1973, 1978, 1984, 2011 by Biblica, Inc.®\nAll rights reserved worldwide.',
+    hfa =>
+      'Hoffnung für Alle® (Hope for All)\n© 1983,1996, 2002, 2009, 2015 by Biblica, Inc.®\nAll rights reserved worldwide.\nHoffnung für Alle® (Hope for All) is copyrighted and has been made available on the internet for your personal use only. Any other use including, but not limited to, copying or reposting on the internet is prohibited. These Scriptures may not be altered or modified in any form and must remain in their original context. These Scriptures may not be sold or otherwise offered for sale.\nThese Scriptures are not shareware and may not be duplicated.\nThese scriptures are not public domain.\nHoffnung für Alle®; is a registered trademark of\nBiblica, Inc.®. Used with permission.',
+    ntr =>
+      'Holy Bible, New Romanian Translation™, Audio Edition\nAudio Copyright ℗ 2023 by Biblica, Inc. and Davar Partners International\nHoly Bible, New Romanian Translation™, NTR™\nCopyright © 2007, 2010, 2016, 2021 by Biblica, Inc.',
+    nrt =>
+      'New Russian Translation, Audio Edition\nAudio Copyright ℗ 2013 by Biblica, Inc.®.\nUsed by permission. All rights reserved worldwide.\nСвятая Библия, Новый Русский Перевод\n© Biblica, Inc.®, 2006, 2010, 2012, 2014\nИспользуется с разрешения. Все права защищены по всему миру.\nHoly Bible, New Russian Translation\nCopyright © 2006, 2010, 2012, 2014 by Biblica, Inc.®\nUsed by permission. All rights reserved worldwide.\nThese Scriptures are copyrighted and have been made available on the internet for your personal use only. Any other use including, but not limited to, copying or reposting on the internet is prohibited. These Scriptures may not be altered or modified in any form and must remain in their original context. These Scriptures may not be sold or otherwise offered for sale.\nThese Scriptures are not shareware and may not be duplicated.\nThese scriptures are not public domain.',
+    _ => null,
+  };
+
   Testament? get testament => switch (this) {
     oshb || lxx => .oldTestament,
     tr || byz || statresgnt => .newTestament,
@@ -271,6 +290,12 @@ enum BibleTranslation {
   bool get isStudy => this == bsb || this == kjv;
   AudioBibleSource? get audioSource => switch (this) {
     bsb || kjv => .hosted(),
+    htb => .youVersion(stableId: 'v6-mIkj8V4Usjf0aioaP8g'),
+    nasb95 => .youVersion(stableId: 'Wzc1ABLmtlBhrO6aeoNfWw'),
+    niv11 => .youVersion(stableId: '86mZOMg-T43U6eRCwESNVQ'),
+    hfa => .youVersion(stableId: 'leaonRj0mQKABHcGGGnA1w'),
+    ntr => .youVersion(stableId: '1z0TWYho90Ylim5v8DhU7w'),
+    nrt => .youVersion(stableId: 'hrrgLHtVZtbKzOh1F9VShQ'),
     _ => null,
   };
 

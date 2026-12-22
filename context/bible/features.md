@@ -620,7 +620,7 @@ Each onboarding checklist ends with an invitation to join the Lux Discord commun
 
 ## Audio Bible
 
-Audio is available for BSB and KJV and requires an internet connection.
+Audio is available for BSB, KJV, NASB95, NIV, HTB, HFA, NTR, and NRT and requires an internet connection. Each Bible has one recording. The recording's copyright or public domain notice is shown below the controls, and tapping it opens the full notice.
 
 It supports:
 

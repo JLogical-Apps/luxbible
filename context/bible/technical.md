@@ -300,7 +300,16 @@ The bundled CSB license expires on August 24, 2028. Requests after that calendar
 
 ### Audio
 
-BSB and KJV audio is streamed from `audio.luxbible.app`. Audio is not bundled for offline playback.
+`BibleTranslation.audioSource` picks where a Bible's audio comes from. BSB and KJV are streamed from `audio.luxbible.app` with
+bundled verse timings. NASB95, NIV, HTB, HFA, NTR, and NRT are streamed from the YouVersion Platform, which returns each
+chapter's MP3 URL and verse timings. Audio is not bundled for offline playback. Every
+recording's copyright or public domain notice is hardcoded in `BibleTranslation.audioCopyright`.
+
+YouVersion recordings are pinned by `stable_id`, because their regular ids change between responses. Chapter URLs are
+temporary, so `AudioBibleChapterLoader` keeps them in memory only for as long as their `Cache-Control` header allows, and
+resuming after that loads the chapter again at the same position. The next chapter loads while the current one plays, so
+auto-advance works on a locked phone. Verses that a recording reads together share one timing and are followed as the first
+verse of the group. YouVersion has no KJV audio.
 
 ### Video
 
@@ -354,7 +363,7 @@ When a testament-limited Bible does not contain the current book, Lux falls back
 Capabilities vary by translation:
 
 - Study and interlinear: BSB, KJV
-- Audio: BSB, KJV
+- Audio: BSB, KJV, NASB95, NIV, HTB, HFA, NTR, NRT
 - Synthetic BSB headings: KJV, ASV, WEB
 - Footnotes: BSB, MSB, KJV, ASV, WEB, AMP, NASB95, NIV, CSB, NLT, NKJV, HFA, NTR, TSI
 - Red letters: BSB, MSB, KJV, WEB, AMP, NASB95, NIV, CSB, NLT, NKJV, OV (Gospels only)
