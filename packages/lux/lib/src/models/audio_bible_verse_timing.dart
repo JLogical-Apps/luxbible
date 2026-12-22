@@ -16,10 +16,14 @@ class AudioBibleVerseTiming {
 extension AudioBibleVerseTimingsExtensions on Map<Reference, AudioBibleVerseTiming> {
   Reference? getReferenceAtPosition({required ChapterPassage passage, required Duration position}) {
     final timedReferences = passage.references.where(containsKey).toList();
-    return timedReferences.lastWhereOrNull(
+    final reference =
+        timedReferences.lastWhereOrNull(
           (reference) => position >= this[reference]!.start - Duration(milliseconds: 300),
         ) ??
         timedReferences.firstOrNull;
+
+    // Verses that a recording reads together share a start, and readers anchor them at the first one.
+    return timedReferences.firstWhereOrNull((other) => this[other]!.start == this[reference]!.start);
   }
 }
 
