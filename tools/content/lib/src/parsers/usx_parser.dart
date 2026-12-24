@@ -23,6 +23,7 @@ Book parseUsxBook(
           ('verse', final number?) => XmlBibleParser.parseVerseNumbers(number),
           _ => null,
         },
+        getOriginalVerse: (element) => element.getAttribute('origin')?.mapIfNonNull(Reference.fromOsisId),
         shouldIgnore: shouldIgnoreElement ?? (_) => false,
         buildFootnote: (element) => element.localName == 'note' && element.getAttribute('style') == 'f'
             ? UsxUtils.noteToMarkdown(element)
