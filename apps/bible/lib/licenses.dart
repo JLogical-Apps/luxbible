@@ -102,7 +102,7 @@ La Sainte Bible, traduite par Louis Segond, 1910.
 
 Public domain.
 
-Text, paragraph formatting, section headings, and red letters are taken from eBible.org's USFM edition. Lux transforms the text into its bundled Bible data format, corrects a few typos, leaves out the book introductions and cross-references, and keeps the source's verse references in `origin` where they differ from Lux's.
+Text, paragraph formatting, section headings, and red letters are taken from eBible.org's USFM edition. Lux transforms the text into its bundled Bible data format, leaves out the book introductions and cross-references, and keeps the source's verse references in `origin` where they differ from Lux's.
 
 Source: https://ebible.org/details.php?id=fraLSG''',
     );

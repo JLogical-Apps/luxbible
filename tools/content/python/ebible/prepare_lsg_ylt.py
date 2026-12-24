@@ -9,8 +9,8 @@ verses, SPLITS names the words the second one starts with. Psalm titles become
 `d` paragraphs, as in the other Bibles with native formatting.
 
 Book introductions, cross-references, and Strong's tags are left out. The tags
-are machine-assigned and often sit on the wrong verse. CORRECTIONS lists the
-typos fixed, found by comparing with Wikisource's transcription of the 1910 scan.
+are machine-assigned and often sit on the wrong verse. The wording is unchanged,
+including the source's typos.
 
 YLT is already KJV-numbered. Its source has no paragraphs, so every verse gets
 its own.
@@ -89,15 +89,6 @@ TITLE_VERSES = {
 }
 # These titles are on the first line of verse 1 without the usual blank line after them.
 TITLES_WITHOUT_BREAK = {72, 73, 87}
-
-CORRECTIONS = {
-    'GEN': [('Vat’en de ton pays', 'Va-t’en de ton pays'), ('audelà du Jourdain', 'au delà du Jourdain')],
-    'NUM': [('vous tomberiez par l’épée', 'vous tomberez par l’épée')],
-    'PSA': [('Cantique des degrés,', 'Cantique des degrés.')],
-    'ISA': [('Epouvantés et confus', 'Épouvantés et confus')],
-    'JER': [('fille de l’Egypte', 'fille de l’Égypte')],
-    'EZK': [('cela n’aua lieu', 'cela n’aura lieu')],
-}
 
 DROPPED_LINES = re.compile(r'^\\(?:id|h|toc\d|mt\d|i[a-z]+\d?|r|mr|t[rhc]\d?)\b.*$', re.M)
 TOKEN = re.compile(r'\\c (\d+)|\\v (\d+) ?|\\(ms\d|s\d)\b ?(.*)|\\(p|q1|m|pi1|b)\b ?|\\(\+?(?:wj|qs))(\*| )|([^\\]+)')
@@ -213,10 +204,6 @@ def extract_psalm_titles(usfm):
 
 def convert_lsg(book):
     usfm = read_usfm('fraLSG', book)
-    for wrong, right in CORRECTIONS.get(book, []):
-        if usfm.count(wrong) != 1:
-            raise ValueError(f'{book}: expected "{wrong}" once')
-        usfm = usfm.replace(wrong, right)
     if book == 'PSA':
         usfm = extract_psalm_titles(usfm)
 
