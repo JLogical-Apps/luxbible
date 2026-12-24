@@ -107,6 +107,7 @@ flutter:
     - assets/translations/elb1905/
     - assets/translations/fob/
     - assets/translations/kjv/
+    - assets/translations/lsg/
     - assets/translations/lxx/
     - assets/translations/lut1912/
     - assets/translations/martin1744/
@@ -121,6 +122,7 @@ flutter:
     - assets/translations/tglulb/
     - assets/translations/tr/
     - assets/translations/web/
+    - assets/translations/ylt/
     - assets/strongs/
     - assets/dictionary/
     - assets/maps/

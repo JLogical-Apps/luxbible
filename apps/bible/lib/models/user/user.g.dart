@@ -273,6 +273,8 @@ const _$BibleTranslationEnumMap = {
   BibleTranslation.nkjv: 'nkjv',
   BibleTranslation.nlt: 'nlt',
   BibleTranslation.web: 'web',
+  BibleTranslation.ylt: 'ylt',
+  BibleTranslation.lsg: 'lsg',
   BibleTranslation.fob: 'fob',
   BibleTranslation.martin1744: 'martin1744',
   BibleTranslation.elb1905: 'elb1905',

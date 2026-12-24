@@ -84,6 +84,30 @@ Source: https://ebible.org/find/show.php?id=engwebp''',
     );
 
     yield const LicenseEntryWithLineBreaks(
+      ["Young's Literal Translation (YLT)"],
+      '''
+Young's Literal Translation of the Holy Bible, by Robert Young, 1898.
+
+Public domain.
+
+Text obtained from eBible.org's USFM edition. Lux transforms the text into its bundled Bible data format, starts a new paragraph at each verse, and adds section headings from the Berean Standard Bible.
+
+Source: https://ebible.org/details.php?id=engylt''',
+    );
+
+    yield const LicenseEntryWithLineBreaks(
+      ['Louis Segond 1910 (LSG)'],
+      '''
+La Sainte Bible, traduite par Louis Segond, 1910.
+
+Public domain.
+
+Text, paragraph formatting, section headings, and red letters are taken from eBible.org's USFM edition. Lux transforms the text into its bundled Bible data format, corrects a few typos, leaves out the book introductions and cross-references, and keeps the source's verse references in `origin` where they differ from Lux's.
+
+Source: https://ebible.org/details.php?id=fraLSG''',
+    );
+
+    yield const LicenseEntryWithLineBreaks(
       ['Byzantine Textform 2005 (BYZ)'],
       '''
 The New Testament in the Original Greek: Byzantine Textform 2005, edited by Maurice A. Robinson and William G. Pierpont.

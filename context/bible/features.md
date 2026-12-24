@@ -52,9 +52,11 @@ Lux counts distinct active days locally. After three active days, it makes a nat
 - KJV: King James Version
 - ASV: American Standard Version
 - WEB: World English Bible Classic
+- YLT: Young's Literal Translation
 - SV: Statenvertaling in Dutch, in the 1888 edition
 - OV: OpenVertaling, the Statenvertaling in modern Dutch, with section headings and Jesus's words in red in the Gospels
 - NLD1939: Petrus Canisiusvertaling 1939 in Dutch
+- LSG: Louis Segond 1910 in French, with section headings and Jesus's words in red
 - FOB: Ostervald 1744 in French
 - FMAR: Bible David Martin 1744 in French
 - RVG: Reina Valera Gómez 2010 in Spanish

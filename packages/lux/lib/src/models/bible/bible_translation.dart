@@ -24,8 +24,10 @@ enum BibleTranslation {
   nkjv,
   nlt,
   web,
+  ylt,
 
   // French
+  lsg,
   fob,
   martin1744,
 
@@ -77,6 +79,8 @@ enum BibleTranslation {
     nkjv => 'NKJV',
     nlt => 'NLT',
     web => 'WEB',
+    ylt => 'YLT',
+    lsg => 'LSG',
     fob => 'FOB',
     martin1744 => 'FMAR',
     elb1905 => 'ELB\n1905',
@@ -111,6 +115,8 @@ enum BibleTranslation {
     nkjv => 'New King James Version',
     nlt => 'New Living Translation',
     web => 'World English Bible',
+    ylt => 'Young\'s Literal Translation',
+    lsg => 'Louis Segond 1910',
     fob => 'La Sainte Bible (Ostervald 1744)',
     martin1744 => 'Bible David Martin 1744',
     elb1905 => 'Unrevidierte Elberfelder 1905',
@@ -142,6 +148,8 @@ enum BibleTranslation {
     nkjv => 'Thomas Nelson',
     nlt => 'Tyndale House Publishers',
     web => 'eBible.org',
+    ylt => 'Robert Young',
+    lsg => 'Louis Segond',
     fob => 'Jean-Frédéric Ostervald',
     martin1744 => 'David Martin',
     elb1905 => 'R. Brockhaus Verlag',
@@ -167,6 +175,8 @@ enum BibleTranslation {
     kjv ||
     asv ||
     web ||
+    ylt ||
+    lsg ||
     fob ||
     martin1744 ||
     elb1905 ||
@@ -192,8 +202,8 @@ enum BibleTranslation {
 
   BibleLanguage get bibleLanguage => switch (this) {
     sv || ov || nld1939 || htb => .dutch,
-    bsb || msb || csb || nasb95 || amp || niv11 || nlt || nkjv || kjv || asv || web => .english,
-    fob || martin1744 => .french,
+    bsb || msb || csb || nasb95 || amp || niv11 || nlt || nkjv || kjv || asv || web || ylt => .english,
+    lsg || fob || martin1744 => .french,
     hfa || elb1905 || lut1912 => .german,
     lxx || tr || byz || statresgnt => .greek,
     oshb => .hebrew,
@@ -279,17 +289,31 @@ enum BibleTranslation {
       : null;
 
   bool get hasRedLetters => switch (this) {
-    bsb || msb || kjv || web || nasb95 || amp || niv11 || csb || nlt || nkjv || ov => true,
+    bsb || msb || kjv || web || nasb95 || amp || niv11 || csb || nlt || nkjv || ov || lsg => true,
     _ => false,
   };
 
   bool get hasNativeHeadings => switch (this) {
-    bsb || msb || nasb95 || amp || niv11 || csb || nlt || nkjv || nrt || martin1744 || hfa || ntr || tsi || ov => true,
+    bsb ||
+    msb ||
+    nasb95 ||
+    amp ||
+    niv11 ||
+    csb ||
+    nlt ||
+    nkjv ||
+    nrt ||
+    martin1744 ||
+    hfa ||
+    ntr ||
+    tsi ||
+    ov ||
+    lsg => true,
     _ => false,
   };
 
   bool get hasSyntheticHeadings => switch (this) {
-    kjv || asv || web => true,
+    kjv || asv || web || ylt => true,
     _ => false,
   };
 
@@ -299,7 +323,7 @@ enum BibleTranslation {
   };
 
   bool get hasParagraphs => switch (this) {
-    oshb || sv || ov || nrt || martin1744 || elb1905 || lut1912 || nld1939 || fob || synodal || tglulb => false,
+    oshb || sv || ov || nrt || martin1744 || elb1905 || lut1912 || nld1939 || fob || synodal || tglulb || ylt => false,
     _ => true,
   };
 
