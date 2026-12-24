@@ -46,4 +46,4 @@ npm install
 npm run build
 ```
 
-See each component’s README for its full workflow. The product documentation index is [`context/README.md`](context/README.md).
+See a component’s README, where it has one, for its full workflow. [`AGENTS.md`](AGENTS.md) lists the product context files.

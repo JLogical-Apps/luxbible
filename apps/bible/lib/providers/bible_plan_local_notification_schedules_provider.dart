@@ -12,6 +12,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 part 'bible_plan_local_notification_schedules_provider.g.dart';
 
 const biblePlanReminderNotificationChannelId = 'app.luxbible.app.channel.bible_plan_reminders';
+// iOS keeps at most 64 pending notifications, which plans share with Verse of the Day.
 const biblePlanNotificationCapacity = 14;
 
 @Riverpod(keepAlive: true)

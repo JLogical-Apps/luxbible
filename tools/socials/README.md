@@ -1,6 +1,6 @@
 # Lux social publishing
 
-Run from this independent Dart package, not the repository root. Requires Dart 3.10+ and `ffprobe` plus `ffmpeg` on PATH (install FFmpeg, for example `brew install ffmpeg` on macOS). No Flutter, native developer apps, scheduling, database, or persistent delivery state is used. The package uses `args` for CLI parsing, `http` for requests and streamed uploads, `path` for file paths and containment checks, `uuid` for request IDs, `dotenv` for local configuration, and `yaml` for post metadata. It is intentionally outside the Flutter workspace.
+Run from this independent Dart package, not the repository root. Requires Dart 3.10+ and `ffprobe` plus `ffmpeg` on PATH (install FFmpeg, for example `brew install ffmpeg` on macOS). No Flutter, native developer apps, scheduling, database, or persistent delivery state is used. It is intentionally outside the Flutter workspace.
 
 ```sh
 cd tools/socials
@@ -70,8 +70,8 @@ Create `socials/pending/<post-id>/post.yaml` and place its source media beside i
 - `hashtags`: optional array of at most 2 words, with or without a leading `#`. Added to the description after a blank line; limits include hashtags.
 - `media`: either `video: video.mp4` or `images: [01.jpg, 02.jpg, 03.jpg]`. Images remain ordered. Local tool formats: MP4/MOV/WebM video and JPEG/PNG/WebP image; platform restrictions still apply. No mixed media or automatic image-to-video conversion.
 - `cover`: optional relative image path.
-- `coverTimestampMs`: optional nonnegative integer video position in milliseconds, strictly before the end. Use either this or `cover`. TikTok uses its native timestamp field; Instagram Reels get a temporary JPEG extracted with FFmpeg. YouTube Shorts and Facebook ignore it and report the limitation.
-- `pinnedComment`: discussion comment text. Include a natural, post-specific question in every prepared post. Existing metadata can omit it or clear it with `null`. TikTok appends it after the description with a blank line, before hashtags. YouTube creates it automatically and asks you to pin it manually. Instagram/Facebook print and auto-copy it after successful delivery for manual posting and pinning where available.
+- `coverTimestampMs`: optional nonnegative integer video position in milliseconds, strictly before the end. Use either this or `cover`. Only TikTok and Instagram Reels use it.
+- `pinnedComment`: discussion comment text. Include a natural, post-specific question in every prepared post. Existing metadata can omit it or clear it with `null`. How it's posted differs per platform; see [PROVIDERS.md](PROVIDERS.md#platform-differences-and-cleanup).
 
 All paths must stay inside the post folder, including symlink targets. No absolute paths, traversal, remote media URLs, schedule fields, or hidden consent settings are accepted. All destinations use the same copy and media. YouTube is blocked for an image carousel; exclude it with `--platform=tiktok,instagram,facebook`. To publish a separately prepared video, package it as another post. `platforms` and platform settings are no longer accepted in YAML.
 
@@ -79,7 +79,7 @@ The command derives platform settings for ordinary Lux posts: public TikTok/YouT
 
 Invoking the command authorizes immediate publication with those defaults, including TikTok's required consent fields. Prepare and inspect the content beforehand, ensure the disclosures are accurate, and agree to [TikTok’s Music Usage Confirmation](https://www.tiktok.com/legal/page/global/music-usage-confirmation/en). Own-brand promotion is labeled **Promotional content**. If the account does not support these defaults, or a post needs different privacy, commercial or child-directed classifications, use native publishing.
 
-Write multiline descriptions with YAML `|-`, as in the example. Folded blocks (`>`) and quoted text without explicit newline escapes can flatten paragraphs during parsing. For TikTok only, the script replaces each double newline with a newline, a non-breaking space (`U+00A0`), and another newline. This applies within descriptions and between the description, discussion prompt and hashtags. Other platforms keep their original paragraph separators. [Zernio documents that TikTok ignores caption line breaks](https://zernio.com/tiktok-api), so native paragraph layout cannot be guaranteed. The non-breaking-space workaround is experimental and needs verification on a real TikTok upload.
+Write multiline descriptions with YAML `|-`, as in the example. Folded blocks (`>`) and quoted text without explicit newline escapes can flatten paragraphs during parsing. TikTok may still flatten them; see [PROVIDERS.md](PROVIDERS.md#paragraph-formatting-and-video-covers).
 
 This command targets YouTube Shorts only: Zernio documents 9:16 and 1 to 180 seconds. There is no `isShort` flag; YouTube classifies the upload.
 
@@ -91,7 +91,7 @@ Delivery status is read every 10 seconds for up to 15 minutes. TikTok successful
 
 Share published Instagram posts or Reels to your Story manually in Instagram.
 
-If every requested destination succeeds, pending moves to posted automatically. Partial failures or timeouts retain the pending folder. Existing posted folders are never overwritten. `--posted` never moves the folder. Exit status is nonzero for any failed, blocked or timed-out destination. There is no persistent success ledger or automatic skip of previously published destinations. After partial delivery, check the dashboard and native accounts, then explicitly select only destinations to retry.
+If every requested destination succeeds, pending moves to posted automatically. Partial failures or timeouts retain the pending folder. Existing posted folders are never overwritten. `--posted` never moves the folder. Exit status is nonzero for any failed, blocked or timed-out destination. There is no persistent success ledger or automatic skip of previously published destinations. Before retrying, read [Retry safely](PROVIDERS.md#retry-safely), since a retry can duplicate a post.
 
 ## Stats
 
@@ -108,14 +108,6 @@ TikTok and YouTube come from Zernio's analytics using the same `.env` credential
 
 Known gaps: Instagram follower gain needs 100+ followers before Meta reports it. Facebook comment counts need the `pages_read_user_content` permission, which the token does not have. YouTube reach, shares, saves and watch time aren't available through Zernio. Meta renames insights metrics fairly often; if a request starts failing with an invalid metric error, check Meta's changelog for the replacement.
 
-## Provider limitations and verification
+## Provider limitations
 
-See [PROVIDERS.md](PROVIDERS.md) for verified API contracts, media guidance, covers/comments, cleanup, transformation uncertainty and safe retry behavior, with official sources checked September 12, 2026.
-
-Zernio supports TikTok photos/videos and YouTube videos. YouTube Shorts custom thumbnails are skipped. TikTok includes the discussion prompt in its description without a separate comment; YouTube comments are created but pinned manually. WoopSocial supports Instagram carousels/Reels and explicit Facebook Page posts, with a Reel cover field for Instagram only. Its public API exposes no comment-create/pin endpoint. Manual comment text is copied to the clipboard using `pbcopy` on macOS, `clip.exe` on Windows, or `wl-copy`/`xclip` on Linux. If copying fails, the printed text remains available. Manual comments are collected in selection order and copied together once after all uploads finish. Unconfirmed YouTube comment creation also prints and copies the text, with a reminder to check existing comments before posting it. Videos may be resized and optimized, with no documented disable switch or exact output specification.
-
-WoopSocial posts enable automatic provider-media deletion only after successful delivery. Each destination gets its own uploads to preserve unresolved media. Local files are never deleted. Free storage is 1 GB. Source batches larger than 1 GB are blocked; check the organization dashboard before upload because the public API exposes no byte usage. Cancelled or failed uploads can leave provider media to inspect manually.
-
-Retries can duplicate posts. No write is automatically resubmitted. Zernio request IDs only protect a short provider window; rerunning reuploads media and creates a fresh request ID. WoopSocial documents no publish idempotency header. Check original provider IDs and native accounts before retrying, then select only intended destinations.
-
-Development validation uses temporary private tests, removed before delivery. Mock tests cannot establish live account permissions, transformed output or native presentation. No real posts are published during development.
+See [PROVIDERS.md](PROVIDERS.md) for covers, comments, storage and cleanup, media transformation, safe retries, and the official sources behind them.

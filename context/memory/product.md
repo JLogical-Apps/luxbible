@@ -98,3 +98,48 @@ The metaphor should remain understandable, optional in emphasis, and subordinate
 Lux Memory should initially share Lux's existing social presence and Discord community, with product-specific content and channels as needed.
 
 Future accountability may allow friends or family to share selected goals and completion milestones. This should begin with private, invite-only relationships and limited encouragement rather than public rankings or unrestricted messaging.
+
+## Technical Direction
+
+An app shell exists in `apps/memory`. The memorization architecture is still open. These are the current direction and constraints:
+
+- **Offline and account-free.** Core memorization never requires a connection or a login.
+- **Derived progress.** Practice history is an append-only log. Memory strength, review readiness, and garden states are derived from it, while explicit choices such as pausing a passage are stored.
+- **Content revisions.** Changing a passage's wording, range, or translation may need a new revision, because earlier exact recall doesn't carry over.
+- **Separate apps.** Lux Bible and Lux Memory communicate through explicit user actions and platform links, never shared private storage. Every integration has to work when the other app isn't installed.
+- **Licensing.** A translation's license for Lux Bible doesn't cover bundling, transferring, storing, practicing, or playing it as audio in Lux Memory.
+- **No telemetry-driven scheduling.** Personalization runs on the device. Research to improve the scheduler would be separate, explicit, and opt-in.
+- **Accounts, if they ever come.** An optional Lux Account wouldn't upload notes, reading history, or attempts automatically. Social activity around Scripture can reveal religious belief, so visibility, retention, deletion, child access, and moderation need legal and product review first.
+
+### Scheduling
+
+Users choose a daily practice duration. The app builds a tentative session from due review, active learning, and optional new material, then replans after every activity. It should:
+
+- Protect previously learned material before introducing new passages
+- Keep one difficult passage from consuming the whole session
+- Stop introducing new material when maintenance exceeds the available time
+- Estimate duration from passage length, activity type, and locally observed speed
+- Treat the garden as a presentation of memory evidence, never as an input to scheduling
+
+## Roadmap
+
+These are ideas, not commitments. Remove one once it's implemented.
+
+- **Core experience:** short onboarding that sets a daily duration, a Today view that fits the available time, a library of active, maintaining, saved, and paused passages, and a Discover view for people who need help choosing
+- **Adding Scripture:** sending a selection from Lux Bible, a reviewed import from a Lux Bible notebook, source-attributed collections, whole chapters or books, collections shared by others, and custom text where licensing requires it. Adding a passage shouldn't always activate it immediately.
+- **Practice:** reading in context, listening and reading aloud, learning phrase by phrase, progressive word removal, full typing or writing, oral recitation with self-checking, reference recall in both directions, verse transitions, whole-passage recitation, and practice for trouble spots. Assisted activities support learning, but long-term progress depends on recall with decreasing help.
+- **Extended passages:** phrase and verse chunks, transitions between them, cumulative recitation, random starting points, and correcting small wording changes that creep in over time
+- **Lux Bible links:** memorizing a selection from Lux Bible, and opening a memorized passage there to study it
+- **Accountability:** private partners or circles, shared plans and goals, user-controlled visibility, and predefined encouragement without open messaging. Child accounts, family administration, and public groups need additional legal and product work.
+- **Support:** optional tips that unlock nothing. It must be clear that payments to JLogical LLC aren't tax-deductible charitable contributions, and platform payment rules apply.
+
+## Open Questions
+
+- How prominent should the garden metaphor be?
+- Which activities does the first useful release need?
+- Which review model best serves exact recall over years?
+- How should long passages and transitions be scheduled?
+- Which translations can legally be included or transferred from Lux Bible?
+- How should curated collections stay useful while being open about their editorial choices?
+- When should accounts, synchronization, and accountability arrive?
+- How can scheduler improvements be validated without routine behavioral analytics?

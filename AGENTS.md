@@ -1,17 +1,18 @@
 # Lux
 
-Before making product-facing changes to Lux Bible, read `context/README.md`, then `context/bible/README.md` and the relevant files it links to.
+Before making product-facing changes to Lux Bible, read the relevant files below.
 
-- Product vision, audience, positioning, and principles: `context/bible/product.md`
-- Current user-facing behavior: `context/bible/features.md`
-- Architecture, data, and platform constraints: `context/bible/technical.md`
-- Exploratory future work: `context/bible/roadmap.md`
+- Product vision, audience, principles, limitations, and deliberate behavior that looks like a bug: `context/bible/product.md`
+- External limits, compatibility promises, and technical decisions: `context/bible/technical.md`
+- Exploratory future work, not commitments: `context/bible/roadmap.md`
+- How Lux reaches people and what has been tried: `context/bible/marketing.md`
+- Lux Memory, an exploratory app: `context/memory/product.md`
 - Pending App Store metadata, copy, and release notes: `apps/bible/ios/fastlane/metadata/`
 - Pending Google Play metadata, copy, and release notes: `apps/bible/android/fastlane/metadata/android/`
 
-Treat the current source code as authoritative for implementation details. The context describes the intended product behavior of the upcoming release, which can include completed work that has not reached the public stores yet.
+The source code is the reference for what the app does. It can include completed work that has not reached the public stores yet.
 
-When a change makes the context inaccurate, update the relevant context file in the same change. Link to another context file instead of duplicating its content.
+Only document what the code can't tell you: why, external constraints, rejected approaches, and intent. When a change makes the context inaccurate, update it in the same change. Link to another context file instead of duplicating its content. Doc changes don't authorize changes to the store files.
 
 Run component commands from their own directories. The root is not a Flutter or Node project.
 
@@ -51,7 +52,7 @@ When preparing local Lux social posts, read [`tools/socials/PREPARING_POSTS.md`]
 For stats on socials, the App Store, Google Play, Google Analytics (app and website), or Crashlytics, read the newest `stats/<yyyy-MM-dd>/` snapshot first. If it's more than a few days old or lacks what you need, run `dart run bin/collect.dart` from `tools/stats` (see its README). Query the sources directly only for what a snapshot doesn't cover, such as GA funnels.
 
 When working on short-form reels, read [`tools/reels/CONTEXT.md`](tools/reels/CONTEXT.md) for the
-vision and current state, and [`tools/reels/README.md`](tools/reels/README.md) for usage. Videos are
+design rules and what has been tried, and [`tools/reels/README.md`](tools/reels/README.md) for usage. Videos are
 defined as Dart files there; rendering is pure Dart and the Flutter app is only a preview wrapper.
 
 ## Improving Agent Context

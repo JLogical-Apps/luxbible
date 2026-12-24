@@ -72,6 +72,42 @@ Lux is free and committed to staying that way:
 
 Lux provides texts and study resources without asserting that users must adopt a particular theological conclusion. The app can include resources from identifiable historical traditions while remaining neutral in its own editorial voice.
 
+## Intended Behavior
+
+These choices can look like bugs or gaps but are deliberate.
+
+- Search covers one Bible at a time. With an online Bible active, it searches the user's Study Bible, and Strong's
+  searches always do. Displayed numbers match exactly, so `5,233` and `5233` are different searches.
+- Cross-reference, article, and creed proof previews use the Study Bible when an online Bible is active, to avoid
+  repeated requests.
+- Changing the app language never changes the selected translation, or a Compare list the user has customized.
+- Tapping a verse during audio selects it and pauses, but never moves the playhead. Scrubbing is the only way to jump.
+- Marking plan days complete in bulk, or importing progress, doesn't count as today's reading. It doesn't suppress
+  reminders or trigger prompts.
+- Today's reading never puts a paced plan behind before the day ends.
+- Each start of a plan is a separate run, so a restarted plan has no linked annotations. Earlier ones stay on the
+  Annotations page.
+- Lux asks about a daily Verse of the Day reminder once, ever, and about a plan reminder once per run.
+- Merging a notebook file never changes the existing notebook's name or color, and an invalid file fails as a whole.
+- Shared plans leave out reflection answers, reminders, and completion times. Shared notebooks leave out annotation times
+  and plan days.
+- While reading a plan day, the toolbar's long-press shortcut and history swipes are off, and Bookmark and Bible Plans
+  only explain that they aren't available.
+- The Theme & Layout preview always shows BSB with a sample annotation, so every setting has a visible effect.
+- The Advent banner keeps its scene at night until Christmas Day so the sunrise isn't given away.
+
+## Current Limitations
+
+- No accounts, cross-device sync, or cloud backup
+- No export of all user data at once. Notebooks and plans export individually, but bookmarks, settings, and plan history
+  don't
+- No full-text search of annotation notes
+- No complete history page
+- No bookmark folders or tags
+- No offline audio or video downloads
+- No Lock Screen widget
+- Custom plan drafts aren't saved, and saved custom plans can't be edited
+
 ## Design Identity
 
 The visual identity centers on:

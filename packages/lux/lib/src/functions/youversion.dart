@@ -57,6 +57,7 @@ class YouVersion {
     required String stableId,
     required ChapterReference chapterReference,
   }) async {
+    // Recordings are looked up by stable ID because their regular IDs change between responses.
     // The audio endpoints occasionally return a 500 that succeeds when requested again.
     final recordings = await dio.getWithRetry('/v1/audio-bibles', queryParameters: {'stable_ids[]': stableId});
     final recording = switch (recordings.data) {
@@ -81,6 +82,7 @@ class YouVersion {
           ),
         ),
       ),
+      // The MP3 URL is temporary and only works for as long as the response may be cached.
       expirationTime: DateTime.now().add(response.maxAge ?? .zero),
     );
   }

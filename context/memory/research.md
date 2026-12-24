@@ -1,6 +1,6 @@
 # Lux Memory Research
 
-This is a working bibliography for the learning science, Scripture-memory practices, market observations, and policy constraints that may shape Lux Memory. It supports the exploratory ideas in [roadmap.md](roadmap.md) and [technical.md](technical.md). It does not make those ideas settled requirements.
+This is a working bibliography for the learning science, Scripture-memory practices, market observations, and policy constraints that may shape Lux Memory. It supports the exploratory ideas in [product.md](product.md). It does not make those ideas settled requirements.
 
 Last reviewed: August 2, 2026
 
@@ -106,7 +106,7 @@ When reviewing competitors, record the underlying need rather than copying a fea
 
 ## Accounts, privacy, community, and support
 
-These sources matter if optional accounts, accountability, shared plans, user-generated content, or financial support move beyond the exploratory stage in [roadmap.md](roadmap.md).
+These sources matter if optional accounts, accountability, shared plans, user-generated content, or financial support move beyond the exploratory stage in [product.md](product.md#roadmap).
 
 - [Apple App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/): review current rules for account deletion, user-generated content, privacy, payments, and person-to-person gifts before designing those features.
 - [Google Play account deletion requirements](https://support.google.com/googleplay/android-developer/answer/13327111): describes deletion expectations for apps that allow account creation.

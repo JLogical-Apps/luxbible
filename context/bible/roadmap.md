@@ -28,4 +28,4 @@ The items in this file are areas Lux may explore. They are not commitments, sche
   would come along as text. The verse-level references next to them would not replace OpenBible: they're
   0.4 to 1.6 per verse, about two thirds already in OpenBible, and some are UBS parallels under CC BY-SA.
 
-Any roadmap item should move into `features.md` only after it is implemented in the working tree.
+Remove an item once it is implemented.

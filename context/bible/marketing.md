@@ -96,7 +96,7 @@ without filling the grid with near-copies.
 ### Honest losses
 
 Comparison content is only credible if Lux sometimes loses. The current gaps are listed under
-Current Product Limitations in [`features.md`](features.md). Sync across devices is the most
+[Current Limitations](product.md#current-limitations) in `product.md`. Sync across devices is the most
 significant one and the most useful to admit openly.
 
 ## Channels
@@ -113,7 +113,7 @@ significant one and the most useful to admit openly.
   Facebook profile bio rather than straight to a store. Comments have been supportive and the posts
   have driven noticeable installs. It works because it leads with something the group already cares
   about, their translation, and answers a concrete need. It only fits translations Lux bundles
-  offline; see Offline Bibles in [`features.md`](features.md). Facebook profile traffic shows up as
+  offline, the ones marked `.local` in `BibleTranslation.source`. Facebook profile traffic shows up as
   the `facebook` / `social_profile` campaign, and it converts to store clicks better than any other
   website source. This is the channel most clearly tied to installs, and it has not run out. Work
   through the groups for each bundled translation one at a time and stay to answer comments. Groups
