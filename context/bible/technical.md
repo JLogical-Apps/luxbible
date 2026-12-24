@@ -120,6 +120,7 @@ The following are bundled with the app and work offline:
 - KJV
 - ASV
 - WEB
+- YLT
 - SV
 - OV
 - NLD1939
@@ -127,6 +128,7 @@ The following are bundled with the app and work offline:
 - LUT1912
 - SYNO
 - ULB
+- LSG
 - FOB
 - FMAR
 - RVG
@@ -152,8 +154,11 @@ The following are bundled with the app and work offline:
 
 Bundled sources with alternate versification use Lux's KJV-compatible references in their OSIS `osisID` values and
 retain the source translation's reference in `origin`. When multiple source verses correspond to one Lux verse, they
-share the normalized reference and are combined when the chapter is read. This is used by LXX, FOB, FMAR, SV, OV, NLD1939,
+share the normalized reference and are combined when the chapter is read. This is used by LXX, LSG, FOB, FMAR, SV, OV, NLD1939,
 LUT1912, SYNO, and ULB.
+
+LSG and YLT come from eBible.org's USFM. `tools/content/python/ebible/prepare_lsg_ylt.py` writes USX for both, and maps LSG's
+numbering to Lux references. The USX parser reads the same `origin` attribute as the OSIS parser.
 
 SV and OV both come from OpenVertaling's per-book downloads, which carry the OV text and the 1888 Statenvertaling in the
 Statenvertaling's own numbering. `tools/content/python/openvertaling/extract_openvertaling.py` maps that numbering to
@@ -364,11 +369,11 @@ Capabilities vary by translation:
 
 - Study and interlinear: BSB, KJV
 - Audio: BSB, KJV, NASB95, NIV, HTB, HFA, NTR, NRT
-- Synthetic BSB headings: KJV, ASV, WEB
+- Synthetic BSB headings: KJV, ASV, WEB, YLT
 - Footnotes: BSB, MSB, KJV, ASV, WEB, AMP, NASB95, NIV, CSB, NLT, NKJV, HFA, NTR, TSI
-- Red letters: BSB, MSB, KJV, WEB, AMP, NASB95, NIV, CSB, NLT, NKJV, OV (Gospels only)
-- Native headings: BSB, MSB, FMAR, NRT, AMP, NASB95, NIV, CSB, NLT, NKJV, HFA, NTR, TSI, OV
-- Paragraph formatting: all except OSHB, SV, OV, FMAR, NRT, ELB1905, LUT1912, NLD1939, FOB, SYNO, and ULB
+- Red letters: BSB, MSB, KJV, WEB, AMP, NASB95, NIV, CSB, NLT, NKJV, LSG, OV (Gospels only)
+- Native headings: BSB, MSB, FMAR, NRT, AMP, NASB95, NIV, CSB, NLT, NKJV, HFA, NTR, TSI, OV, LSG
+- Paragraph formatting: all except OSHB, SV, OV, FMAR, NRT, ELB1905, LUT1912, NLD1939, FOB, SYNO, ULB, and YLT
 
 ## Study Data Sources
 

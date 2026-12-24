@@ -14,6 +14,8 @@ dart run bin/generate_csb_json.dart
 dart run bin/generate_kjv_json.dart
 dart run bin/generate_asv_json.dart
 dart run bin/generate_web_json.dart
+dart run bin/generate_lsg_json.dart
+dart run bin/generate_ylt_json.dart
 dart run bin/generate_osis_json.dart
 dart run bin/generate_bible_plans_json.dart
 dart run bin/generate_commentary_json.dart
@@ -74,7 +76,7 @@ data holds each video's playback ID and 16:9 artwork. `generate_videos_json.dart
 
 Raw SWORD modules and downloaded archives belong under `content/sources/sword/` and remain ignored. Generators read committed, extracted inputs elsewhere in `content/sources/` so runtime assets do not depend on local SWORD downloads.
 
-The MSB sources in `content/sources/bibles/msb/` are the `MSB_strongs_usx.zip` files from a [bsb2usfm release](https://github.com/BSB-publishing/bsb2usfm/releases), renamed to their book codes. They keep their Strong's numbers, but MSB lacks the word positions and transliterations of a full study Bible, so it is generated as a reading text. The WEB is the Classic edition, prepared once from eBible.org's USFM by [`python/web/prepare_web.py`](python/web/prepare_web.py), whose docstring lists its setup and download steps, including a venv since global `pip install` is blocked on Homebrew Python. The WEB has no section headings of its own, so `generate_web_json.dart` inserts the BSB's through [`lib/src/section_headings.dart`](lib/src/section_headings.dart), leaving the WEB source untouched. The KJV and ASV sources already contain the BSB headings.
+The MSB sources in `content/sources/bibles/msb/` are the `MSB_strongs_usx.zip` files from a [bsb2usfm release](https://github.com/BSB-publishing/bsb2usfm/releases), renamed to their book codes. They keep their Strong's numbers, but MSB lacks the word positions and transliterations of a full study Bible, so it is generated as a reading text. The WEB is the Classic edition, prepared once from eBible.org's USFM by [`python/web/prepare_web.py`](python/web/prepare_web.py), whose docstring lists its setup and download steps, including a venv since global `pip install` is blocked on Homebrew Python. The WEB has no section headings of its own, so `generate_web_json.dart` inserts the BSB's through [`lib/src/section_headings.dart`](lib/src/section_headings.dart), leaving the WEB source untouched. The KJV and ASV sources already contain the BSB headings. The LSG and YLT are prepared from eBible.org's USFM by [`python/ebible/prepare_lsg_ylt.py`](python/ebible/prepare_lsg_ylt.py), which maps the LSG's numbering to the KJV's, and `generate_ylt_json.dart` adds the BSB's headings the same way as the WEB's.
 
 The licensed CSB DBL bundle belongs under `content/sources/bibles/csb/`. Both that source directory and the generated JSON files under `apps/bible/assets/translations/csb/` remain ignored so the licensed text is available to local release builds without being distributed through GitHub.
 

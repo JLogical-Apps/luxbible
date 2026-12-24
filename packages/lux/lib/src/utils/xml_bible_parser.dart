@@ -6,6 +6,7 @@ abstract final class XmlBibleParser {
   static Chapter parse(
     Iterable<XmlElement> elements, {
     required ({int verseNum, int? endVerseNum})? Function(XmlElement) getVerseNumbers,
+    Reference? Function(XmlElement)? getOriginalVerse,
     required bool Function(XmlElement) shouldIgnore,
     required Markdown? Function(XmlElement) buildFootnote,
     required bool Function(XmlElement) isRedLetters,
@@ -18,6 +19,7 @@ abstract final class XmlBibleParser {
   }) {
     int? lastVerseNum;
     int? lastEndVerseNum;
+    Reference? lastOriginalVerse;
 
     XmlElement sectionWithoutNotes(XmlElement element) => XmlElement(
       element.name,
@@ -43,6 +45,7 @@ abstract final class XmlBibleParser {
             Verse(
               verseNum: lastVerseNum!,
               endVerseNum: lastEndVerseNum,
+              originalVerse: lastOriginalVerse,
               words: [Word(data: interlinearData, redLetters: redLetters, italic: italic)],
             ),
           ]
@@ -53,6 +56,7 @@ abstract final class XmlBibleParser {
                     Verse(
                       verseNum: lastVerseNum!,
                       endVerseNum: lastEndVerseNum,
+                      originalVerse: lastOriginalVerse,
                       words: [
                         Word(
                           text: buildText(uppercase ? value.toUpperCase() : value),
@@ -68,6 +72,7 @@ abstract final class XmlBibleParser {
                     if (getVerseNumbers(child) case (:final verseNum, :final endVerseNum)) {
                       lastVerseNum = verseNum;
                       lastEndVerseNum = endVerseNum == verseNum ? null : endVerseNum;
+                      lastOriginalVerse = getOriginalVerse?.call(child);
                       return <Verse>[];
                     }
                     if (buildFootnote(child) case final footnote?) {
@@ -75,6 +80,7 @@ abstract final class XmlBibleParser {
                         Verse(
                           verseNum: lastVerseNum ?? 0,
                           endVerseNum: lastEndVerseNum,
+                          originalVerse: lastOriginalVerse,
                           words: [],
                           footnotes: [Footnote(offset: 0, text: footnote)],
                         ),
@@ -160,6 +166,7 @@ abstract final class XmlBibleParser {
                   Verse(
                     verseNum: lastVerseNum ?? 0,
                     endVerseNum: lastEndVerseNum,
+                    originalVerse: lastOriginalVerse,
                     words: [Word(text: '\n')],
                   ),
                 ...cells.expandIndexed(
@@ -168,6 +175,7 @@ abstract final class XmlBibleParser {
                       Verse(
                         verseNum: lastVerseNum ?? 0,
                         endVerseNum: lastEndVerseNum,
+                        originalVerse: lastOriginalVerse,
                         words: [Word(text: '   ')],
                       ),
                     ...parseVerses(cell),
