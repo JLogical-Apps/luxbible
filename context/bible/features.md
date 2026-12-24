@@ -139,7 +139,7 @@ Users can pinch Bible text with two fingers to change its font size and spacing.
 
 Theme & Layout pins a preview of John 9:35 in BSB below its app bar. It always uses BSB so its section heading, red letters, and footnote marker can show whichever translation is selected, and it updates as the text and layout settings change. Instead of the user's own annotations, it shows a sample annotation with a note on the phrase "He found the man" so Annotations in Margin has a visible effect. The preview can't be tapped, so the sample annotation can't be opened or edited. The preview is hidden when the screen is 500 points tall or less, such as a phone in landscape, so it can't crowd out the settings.
 
-KJV, ASV, and WEB can use section headings synthetically inserted from BSB. Footnote markers open their content without leaving the passage.
+KJV, ASV, WEB, and YLT can use section headings synthetically inserted from BSB. Footnote markers open their content without leaving the passage.
 
 Some translations, such as HFA, combine neighboring verses into one verse bridge when the original sentence can't be split naturally. Lux shows the bridge once with a range label such as 3-4. A highlight, annotation marker, passage preview, or navigation target on any verse in the bridge applies to the whole bridge, so Romans 1:4 in HFA opens and highlights its 3-4 bridge. Tapping a bridge selects every verse in it, so copying, sharing, or annotating it uses the full range, and tapping it again deselects all of it.
 
