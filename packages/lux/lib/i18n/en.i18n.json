@@ -877,12 +877,12 @@
     "rate": "Rate",
     "haveIdeas": "Have feedback or ideas?",
     "discordInvitation": "Share them with us and others using Lux on Discord.",
-    "adventTitle": "Advent Plan",
-    "adventDescription": "Read toward Christmas from November 29, with daily study notes and a reflection question. Find it in Start A Bible Plan.",
-    "planImprovementsTitle": "Plan Improvements",
-    "planImprovementsDescription": "Plan days can now have study notes and reflection questions, including in your own plan files. Tap to learn more.",
-    "polishTitle": "Smoother Everyday Use",
-    "polishDescription": "The Audio Bible resumes exactly where you paused, and study panels and plans got smaller improvements throughout."
+    "fiveDayPlanTitle": "Five Day Bible Reading",
+    "fiveDayPlanDescription": "Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.",
+    "audioBiblesTitle": "More Bibles To Listen To",
+    "audioBiblesDescription": "The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.",
+    "newBiblesTitle": "New English & French Bibles",
+    "newBiblesDescription": "Young's Literal Translation and the Louis Segond 1910 are now available, and both work offline."
   },
   "analyticsNotice": {
     "title": "A Note About Anonymous Analytics",

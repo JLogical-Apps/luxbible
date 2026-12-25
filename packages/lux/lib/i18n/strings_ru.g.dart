@@ -1183,12 +1183,12 @@ class _Translations$whatsNew$ru extends Translations$whatsNew$en {
 	@override String get rate => 'Оценить';
 	@override String get haveIdeas => 'Есть отзывы или идеи?';
 	@override String get discordInvitation => 'Поделитесь ими с нами и другими пользователями Lux в Discord.';
-	@override String get adventTitle => 'План «Адвент»';
-	@override String get adventDescription => 'Готовьтесь к Рождеству с 29 ноября: ежедневные учебные заметки и вопрос для размышления на английском. Ищите его в разделе «Начните библейский план».';
-	@override String get planImprovementsTitle => 'Улучшенные планы';
-	@override String get planImprovementsDescription => 'У дней плана теперь могут быть учебные заметки и вопросы для размышления, в том числе в ваших файлах планов. Нажмите, чтобы узнать больше.';
-	@override String get polishTitle => 'Удобнее каждый день';
-	@override String get polishDescription => 'Аудио Библия продолжает ровно с того места, где вы остановились, а учебные панели и планы стали удобнее в мелочах.';
+	@override String get fiveDayPlanTitle => 'Five Day Bible Reading';
+	@override String get fiveDayPlanDescription => 'Прочитайте всю Библию за год, пять дней в неделю, с двумя днями для повторения и размышления. Ищите его в разделе «Начните библейский план».';
+	@override String get audioBiblesTitle => 'Больше Библий с аудио';
+	@override String get audioBiblesDescription => 'Теперь можно слушать NRT, NIV, NASB95 и Библии на нидерландском, немецком и румынском, следя за текстом стих за стихом.';
+	@override String get newBiblesTitle => 'Новые Библии на английском и французском';
+	@override String get newBiblesDescription => 'Young\'s Literal Translation и Louis Segond 1910 теперь доступны, и обе работают офлайн.';
 }
 
 // Path: analyticsNotice
@@ -4097,12 +4097,12 @@ extension on TranslationsRu {
 			'whatsNew.rate' => 'Оценить',
 			'whatsNew.haveIdeas' => 'Есть отзывы или идеи?',
 			'whatsNew.discordInvitation' => 'Поделитесь ими с нами и другими пользователями Lux в Discord.',
-			'whatsNew.adventTitle' => 'План «Адвент»',
-			'whatsNew.adventDescription' => 'Готовьтесь к Рождеству с 29 ноября: ежедневные учебные заметки и вопрос для размышления на английском. Ищите его в разделе «Начните библейский план».',
-			'whatsNew.planImprovementsTitle' => 'Улучшенные планы',
-			'whatsNew.planImprovementsDescription' => 'У дней плана теперь могут быть учебные заметки и вопросы для размышления, в том числе в ваших файлах планов. Нажмите, чтобы узнать больше.',
-			'whatsNew.polishTitle' => 'Удобнее каждый день',
-			'whatsNew.polishDescription' => 'Аудио Библия продолжает ровно с того места, где вы остановились, а учебные панели и планы стали удобнее в мелочах.',
+			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
+			'whatsNew.fiveDayPlanDescription' => 'Прочитайте всю Библию за год, пять дней в неделю, с двумя днями для повторения и размышления. Ищите его в разделе «Начните библейский план».',
+			'whatsNew.audioBiblesTitle' => 'Больше Библий с аудио',
+			'whatsNew.audioBiblesDescription' => 'Теперь можно слушать NRT, NIV, NASB95 и Библии на нидерландском, немецком и румынском, следя за текстом стих за стихом.',
+			'whatsNew.newBiblesTitle' => 'Новые Библии на английском и французском',
+			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation и Louis Segond 1910 теперь доступны, и обе работают офлайн.',
 			'analyticsNotice.title' => 'Об анонимной аналитике',
 			'analyticsNotice.description' => 'Lux теперь использует анонимную аналитику и отчёты о сбоях, чтобы понимать, какие функции востребованы, и повышать надёжность. Эти отчёты никогда не содержат ваши заметки, названия планов чтения или сведения о ходе чтения, поисковые запросы либо другой личный контент и не связаны с учётной записью. Продолжая пользоваться Lux, вы соглашаетесь на отправку этой информации.',
 			'renamedBiblePlansNotice.title' => 'Планы чтения Библии обновлены',

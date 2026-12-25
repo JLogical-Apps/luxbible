@@ -1,2 +1,3 @@
-• New in Dutch: the OpenVertaling (OV), the Statenvertaling in modern Dutch. It works offline, with section headings and the words of Jesus in red in the Gospels.
-• Bug fixes and minor improvements.
+• Five Day Bible Reading: a new plan that takes you through the whole Bible in a year, five days a week, with two days to review and reflect.
+• More Bibles to listen to: the NIV, NASB95, Het Boek (Dutch), Hoffnung für alle (German), NTR (Romanian), and NRT (Russian) now have audio.
+• Two new Bibles that work offline: Young's Literal Translation (YLT) and the French Louis Segond 1910 (LSG).

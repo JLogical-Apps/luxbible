@@ -3,11 +3,11 @@ Lux Bible brings in-depth Bible study into a calm, modern reading experience. Re
 Powerful enough for serious study and clean enough for everyday reading.
 
 READ
-Choose from the Berean Standard Bible (BSB), Majority Standard Bible (MSB), Christian Standard Bible (CSB), King James Version (KJV), American Standard Version (ASV), and World English Bible (WEB), available offline. AMP, NIV, NASB95, NLT, and NKJV are also available online. Additional Dutch, French, Spanish, German, Indonesian, Romanian, Russian, and Tagalog translations are available.
+Choose from the Berean Standard Bible (BSB), Majority Standard Bible (MSB), Christian Standard Bible (CSB), King James Version (KJV), American Standard Version (ASV), World English Bible (WEB), and Young's Literal Translation (YLT), available offline. AMP, NIV, NASB95, NLT, and NKJV are also available online. Additional Dutch, French, Spanish, German, Indonesian, Romanian, Russian, and Tagalog translations are available.
 
 Read the original texts offline with the Greek Septuagint, Textus Receptus, Byzantine Textform, Statistical Restoration Greek New Testament, and Open Scriptures Hebrew Bible.
 
-Listen to the BSB or KJV with playback speed controls, a sleep timer, and background playback. Begin each day with Verse of the Day, also available as a Home Screen widget, and set daily reminders for it or any active reading plan. Choose an included plan or create your own from passages or selected books and a duration. Import and share plans as files, follow more than one plan, and track your progress.
+Listen to the BSB, KJV, NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian with playback speed controls, a sleep timer, and background playback. Begin each day with Verse of the Day, also available as a Home Screen widget, and set daily reminders for it or any active reading plan. Choose an included plan or create your own from passages or selected books and a duration. Import and share plans as files, follow more than one plan, and track your progress.
 
 NOTE
 Highlight verses, words, or phrases with color, an outline, or one of several underlines, and mark them with icons. Add notes, create your own highlight styles, and organize everything into notebooks you can share as files. Filter your annotations or hide a notebook when you want a cleaner reading view.

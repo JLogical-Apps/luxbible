@@ -1,2 +1,3 @@
-• Neu auf Niederländisch: die OpenVertaling (OV), die Statenvertaling in heutigem Niederländisch. Sie funktioniert offline, mit Abschnittsüberschriften und den Worten Jesu in Rot in den Evangelien.
-• Fehlerbehebungen und kleine Verbesserungen.
+• Five Day Bible Reading: ein neuer Leseplan, der dich in einem Jahr durch die ganze Bibel führt, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken.
+• Mehr Bibeln zum Anhören: Hoffnung für alle, NIV, NASB95, Het Boek (Niederländisch), NTR (Rumänisch) und NRT (Russisch) haben jetzt Audio.
+• Zwei neue Bibeln, die offline funktionieren: Young's Literal Translation (YLT) und die französische Louis Segond 1910 (LSG).

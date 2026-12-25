@@ -2650,23 +2650,23 @@ class Translations$whatsNew$en {
 	/// en: 'Share them with us and others using Lux on Discord.'
 	String get discordInvitation => 'Share them with us and others using Lux on Discord.';
 
-	/// en: 'Advent Plan'
-	String get adventTitle => 'Advent Plan';
+	/// en: 'Five Day Bible Reading'
+	String get fiveDayPlanTitle => 'Five Day Bible Reading';
 
-	/// en: 'Read toward Christmas from November 29, with daily study notes and a reflection question. Find it in Start A Bible Plan.'
-	String get adventDescription => 'Read toward Christmas from November 29, with daily study notes and a reflection question. Find it in Start A Bible Plan.';
+	/// en: 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.'
+	String get fiveDayPlanDescription => 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.';
 
-	/// en: 'Plan Improvements'
-	String get planImprovementsTitle => 'Plan Improvements';
+	/// en: 'More Bibles To Listen To'
+	String get audioBiblesTitle => 'More Bibles To Listen To';
 
-	/// en: 'Plan days can now have study notes and reflection questions, including in your own plan files. Tap to learn more.'
-	String get planImprovementsDescription => 'Plan days can now have study notes and reflection questions, including in your own plan files. Tap to learn more.';
+	/// en: 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.'
+	String get audioBiblesDescription => 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.';
 
-	/// en: 'Smoother Everyday Use'
-	String get polishTitle => 'Smoother Everyday Use';
+	/// en: 'New English & French Bibles'
+	String get newBiblesTitle => 'New English & French Bibles';
 
-	/// en: 'The Audio Bible resumes exactly where you paused, and study panels and plans got smaller improvements throughout.'
-	String get polishDescription => 'The Audio Bible resumes exactly where you paused, and study panels and plans got smaller improvements throughout.';
+	/// en: 'Young's Literal Translation and the Louis Segond 1910 are now available, and both work offline.'
+	String get newBiblesDescription => 'Young\'s Literal Translation and the Louis Segond 1910 are now available, and both work offline.';
 }
 
 // Path: analyticsNotice
@@ -6736,12 +6736,12 @@ extension on Translations {
 			'whatsNew.rate' => 'Rate',
 			'whatsNew.haveIdeas' => 'Have feedback or ideas?',
 			'whatsNew.discordInvitation' => 'Share them with us and others using Lux on Discord.',
-			'whatsNew.adventTitle' => 'Advent Plan',
-			'whatsNew.adventDescription' => 'Read toward Christmas from November 29, with daily study notes and a reflection question. Find it in Start A Bible Plan.',
-			'whatsNew.planImprovementsTitle' => 'Plan Improvements',
-			'whatsNew.planImprovementsDescription' => 'Plan days can now have study notes and reflection questions, including in your own plan files. Tap to learn more.',
-			'whatsNew.polishTitle' => 'Smoother Everyday Use',
-			'whatsNew.polishDescription' => 'The Audio Bible resumes exactly where you paused, and study panels and plans got smaller improvements throughout.',
+			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
+			'whatsNew.fiveDayPlanDescription' => 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.',
+			'whatsNew.audioBiblesTitle' => 'More Bibles To Listen To',
+			'whatsNew.audioBiblesDescription' => 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.',
+			'whatsNew.newBiblesTitle' => 'New English & French Bibles',
+			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation and the Louis Segond 1910 are now available, and both work offline.',
 			'analyticsNotice.title' => 'A Note About Anonymous Analytics',
 			'analyticsNotice.description' => 'Lux now uses anonymous analytics and crash reports to understand which features are used and improve reliability.\n\nThese reports never include your notes, Bible plan names or reading details, search terms, or other private content, and they are not linked to an account.\n\nBy continuing to use Lux, you agree to this information being sent.',
 			'renamedBiblePlansNotice.title' => 'Bible Plans Have Updated',

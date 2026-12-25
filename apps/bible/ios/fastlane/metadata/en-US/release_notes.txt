@@ -1,2 +1,4 @@
-• New in Dutch: the OpenVertaling (OV), the Statenvertaling in modern Dutch. It works offline, with section headings and the words of Jesus in red in the Gospels.
-• Bug fixes and minor improvements.
+• Five Day Bible Reading: a new plan that takes you through the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect. Find it in Start A Bible Plan.
+• More Bibles to listen to: the NIV, NASB95, Het Boek (Dutch), Hoffnung für alle (German), Noua Traducere Românească (Romanian), and Новый русский перевод (Russian) now have audio. Lux follows along verse by verse as you listen, and it works in reading plans too. Audio needs an internet connection.
+• New in English: Young's Literal Translation (YLT), available offline, with section headings from the Berean Standard Bible.
+• New in French: the Louis Segond 1910 (LSG), available offline, with section headings and the words of Jesus in red.

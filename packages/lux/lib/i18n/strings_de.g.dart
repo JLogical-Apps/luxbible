@@ -1161,12 +1161,12 @@ class _Translations$whatsNew$de extends Translations$whatsNew$en {
 	@override String get rate => 'Bewerten';
 	@override String get haveIdeas => 'Hast du Feedback oder Ideen?';
 	@override String get discordInvitation => 'Teile sie auf Discord mit uns und anderen, die Lux nutzen.';
-	@override String get adventTitle => 'Leseplan Advent';
-	@override String get adventDescription => 'Lies ab dem 29. November auf Weihnachten zu, mit täglichen Studiennotizen und einer Reflexionsfrage auf Englisch. Zu finden unter Leseplan starten.';
-	@override String get planImprovementsTitle => 'Bessere Lesepläne';
-	@override String get planImprovementsDescription => 'Tage in einem Plan können jetzt Studiennotizen und Reflexionsfragen haben, auch in eigenen Plandateien. Tippe, um mehr zu erfahren.';
-	@override String get polishTitle => 'Flüssiger im Alltag';
-	@override String get polishDescription => 'Die Hörbibel macht genau dort weiter, wo du pausiert hast, und Studienpanels und Lesepläne wurden im Detail verbessert.';
+	@override String get fiveDayPlanTitle => 'Five Day Bible Reading';
+	@override String get fiveDayPlanDescription => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken. Zu finden unter Leseplan starten.';
+	@override String get audioBiblesTitle => 'Mehr Bibeln zum Anhören';
+	@override String get audioBiblesDescription => 'Hoffnung für alle, NIV, NASB95 und Bibeln auf Niederländisch, Rumänisch und Russisch haben jetzt Audio, das Vers für Vers mitläuft.';
+	@override String get newBiblesTitle => 'Neue Bibeln auf Englisch und Französisch';
+	@override String get newBiblesDescription => 'Young\'s Literal Translation und die Louis Segond 1910 sind jetzt verfügbar und funktionieren beide offline.';
 }
 
 // Path: analyticsNotice
@@ -4069,12 +4069,12 @@ extension on TranslationsDe {
 			'whatsNew.rate' => 'Bewerten',
 			'whatsNew.haveIdeas' => 'Hast du Feedback oder Ideen?',
 			'whatsNew.discordInvitation' => 'Teile sie auf Discord mit uns und anderen, die Lux nutzen.',
-			'whatsNew.adventTitle' => 'Leseplan Advent',
-			'whatsNew.adventDescription' => 'Lies ab dem 29. November auf Weihnachten zu, mit täglichen Studiennotizen und einer Reflexionsfrage auf Englisch. Zu finden unter Leseplan starten.',
-			'whatsNew.planImprovementsTitle' => 'Bessere Lesepläne',
-			'whatsNew.planImprovementsDescription' => 'Tage in einem Plan können jetzt Studiennotizen und Reflexionsfragen haben, auch in eigenen Plandateien. Tippe, um mehr zu erfahren.',
-			'whatsNew.polishTitle' => 'Flüssiger im Alltag',
-			'whatsNew.polishDescription' => 'Die Hörbibel macht genau dort weiter, wo du pausiert hast, und Studienpanels und Lesepläne wurden im Detail verbessert.',
+			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
+			'whatsNew.fiveDayPlanDescription' => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken. Zu finden unter Leseplan starten.',
+			'whatsNew.audioBiblesTitle' => 'Mehr Bibeln zum Anhören',
+			'whatsNew.audioBiblesDescription' => 'Hoffnung für alle, NIV, NASB95 und Bibeln auf Niederländisch, Rumänisch und Russisch haben jetzt Audio, das Vers für Vers mitläuft.',
+			'whatsNew.newBiblesTitle' => 'Neue Bibeln auf Englisch und Französisch',
+			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation und die Louis Segond 1910 sind jetzt verfügbar und funktionieren beide offline.',
 			'analyticsNotice.title' => 'Ein Hinweis zu anonymen Analysen',
 			'analyticsNotice.description' => 'Lux verwendet jetzt anonyme Analysen und Absturzberichte, um zu verstehen, welche Funktionen genutzt werden, und die Zuverlässigkeit zu verbessern.\n\nDiese Berichte enthalten niemals deine Notizen, Namen von Leseplänen oder Lesedetails, Suchbegriffe oder andere private Inhalte und sind nicht mit einem Konto verknüpft.\n\nWenn du Lux weiter nutzt, stimmst du der Übermittlung dieser Informationen zu.',
 			'renamedBiblePlansNotice.title' => 'Lesepläne wurden aktualisiert',

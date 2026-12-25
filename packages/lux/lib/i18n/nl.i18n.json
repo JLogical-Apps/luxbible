@@ -879,12 +879,12 @@
     "rate": "Beoordelen",
     "haveIdeas": "Heb je feedback of ideeën?",
     "discordInvitation": "Deel ze op Discord met ons en anderen die Lux gebruiken.",
-    "adventTitle": "Leesplan Advent",
-    "adventDescription": "Leef vanaf 29 november toe naar Kerst, met dagelijkse studienotities en een reflectievraag in het Engels. Te vinden onder Een Bijbelleesplan starten.",
-    "planImprovementsTitle": "Verbeterde leesplannen",
-    "planImprovementsDescription": "Dagen in een plan kunnen nu studienotities en reflectievragen hebben, ook in je eigen planbestanden. Tik voor meer informatie.",
-    "polishTitle": "Soepeler in gebruik",
-    "polishDescription": "Bijbelaudio gaat verder precies waar je pauzeerde, en studiepanelen en leesplannen zijn op kleine punten verbeterd."
+    "fiveDayPlanTitle": "Five Day Bible Reading",
+    "fiveDayPlanDescription": "Lees de hele Bijbel in een jaar, vijf dagen per week, met twee dagen om terug te kijken en te overdenken. Te vinden onder Een Bijbelleesplan starten.",
+    "audioBiblesTitle": "Meer Bijbels om te beluisteren",
+    "audioBiblesDescription": "Het Boek, de NIV, NASB95 en Bijbels in het Duits, Roemeens en Russisch hebben nu audio die vers voor vers meeloopt.",
+    "newBiblesTitle": "Nieuwe Engelse en Franse Bijbels",
+    "newBiblesDescription": "Young's Literal Translation en de Louis Segond 1910 zijn nu beschikbaar en werken allebei offline."
   },
   "analyticsNotice": {
     "title": "Een opmerking over anonieme statistieken",
