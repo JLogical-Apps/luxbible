@@ -3,11 +3,7 @@
 import { useAdvent } from '@/components/blocks/AdventProvider';
 import { formatAdventDate } from '@/lib/advent';
 
-export default function AdventStatusLabel({
-  isPlanNameShown = false,
-}: {
-  isPlanNameShown?: boolean;
-}) {
+export default function AdventStatusLabel() {
   const { year, start, days, status } = useAdvent();
 
   switch (status.kind) {
@@ -20,9 +16,9 @@ export default function AdventStatusLabel({
             day: 'numeric',
           })}`;
     case 'active':
-      return `${isPlanNameShown ? 'Advent plan · ' : ''}Day ${status.day} of ${
-        days.length
-      } · ${days[status.day - 1].person}`;
+      return `Day ${status.day} of ${days.length} · ${
+        days[status.day - 1].person
+      }`;
     case 'ended':
       return `Advent ${year}`;
   }
