@@ -1411,6 +1411,7 @@ class _Translations$planTypes$ru extends Translations$planTypes$en {
 	@override String get differentTopics => 'Разные темы';
 	@override String get newTestamentPsalmsProverbs => 'Новый Завет, Псалмы и Притчи';
 	@override String get fiveByFiveByFive => '5x5x5 Новый Завет';
+	@override String get fiveDayBibleReading => 'Five Day Bible Reading';
 	@override String get gospelsAndEpistles => 'Евангелие и послания';
 	@override String get pentateuchAndHistory => 'Пятикнижие и история Израиля';
 	@override String get chroniclesAndProphets => 'Летописи и Пророки';
@@ -1431,6 +1432,7 @@ class _Translations$planTypes$ru extends Translations$planTypes$en {
 	@override String get differentTopicsDescription => 'Каждый день просматривайте разные разделы Священного Писания, исследуя каждую книгу Библии в течение года.';
 	@override String get newTestamentPsalmsProverbsDescription => 'Читайте Новый Завет вместе с Псалмами и Притчами в течение года.';
 	@override String get fiveByFiveByFiveDescription => 'Читайте по одной главе Нового Завета в день, пять дней в неделю, а затем два дня для повторения и размышления.';
+	@override String get fiveDayBibleReadingDescription => 'Прочитайте всю Библию за год, пять дней в неделю, в основном в хронологическом порядке, с Евангелиями, распределёнными по всему году. Каждая неделя завершается двумя днями для повторения и размышления.';
 	@override String get oldScopeDescription => 'Читает книги Ветхого Завета.';
 	@override String get newScopeDescription => 'Читает книги Нового Завета.';
 	@override String get wholeScopeDescription => 'Читает все книги Ветхого и Нового Заветов.';
@@ -4188,6 +4190,7 @@ extension on TranslationsRu {
 			'planTypes.differentTopics' => 'Разные темы',
 			'planTypes.newTestamentPsalmsProverbs' => 'Новый Завет, Псалмы и Притчи',
 			'planTypes.fiveByFiveByFive' => '5x5x5 Новый Завет',
+			'planTypes.fiveDayBibleReading' => 'Five Day Bible Reading',
 			'planTypes.gospelsAndEpistles' => 'Евангелие и послания',
 			'planTypes.pentateuchAndHistory' => 'Пятикнижие и история Израиля',
 			'planTypes.chroniclesAndProphets' => 'Летописи и Пророки',
@@ -4208,6 +4211,7 @@ extension on TranslationsRu {
 			'planTypes.differentTopicsDescription' => 'Каждый день просматривайте разные разделы Священного Писания, исследуя каждую книгу Библии в течение года.',
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Читайте Новый Завет вместе с Псалмами и Притчами в течение года.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Читайте по одной главе Нового Завета в день, пять дней в неделю, а затем два дня для повторения и размышления.',
+			'planTypes.fiveDayBibleReadingDescription' => 'Прочитайте всю Библию за год, пять дней в неделю, в основном в хронологическом порядке, с Евангелиями, распределёнными по всему году. Каждая неделя завершается двумя днями для повторения и размышления.',
 			'planTypes.oldScopeDescription' => 'Читает книги Ветхого Завета.',
 			'planTypes.newScopeDescription' => 'Читает книги Нового Завета.',
 			'planTypes.wholeScopeDescription' => 'Читает все книги Ветхого и Нового Заветов.',
@@ -4342,10 +4346,10 @@ extension on TranslationsRu {
 			'morphology.types.article.name' => 'Артикль',
 			'morphology.types.article.description' => 'Определенный артикль «the».',
 			'morphology.types.article.examples' => 'король | Господь',
-			'morphology.types.conjunction.name' => 'Союз',
-			'morphology.types.conjunction.description' => 'Слово, которое объединяет другие слова или предложения.',
 			_ => null,
 		} ?? switch (path) {
+			'morphology.types.conjunction.name' => 'Союз',
+			'morphology.types.conjunction.description' => 'Слово, которое объединяет другие слова или предложения.',
 			'morphology.types.conjunction.examples' => 'и|но|для',
 			'morphology.types.preposition.name' => 'Предлог',
 			'morphology.types.preposition.description' => 'Связывает существительное или местоимение с другими словами.',

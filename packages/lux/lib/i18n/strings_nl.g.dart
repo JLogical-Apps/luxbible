@@ -1391,6 +1391,7 @@ class _Translations$planTypes$nl extends Translations$planTypes$en {
 	@override String get differentTopics => 'Verschillende onderwerpen';
 	@override String get newTestamentPsalmsProverbs => 'Nieuwe Testament, Psalmen en Spreuken';
 	@override String get fiveByFiveByFive => '5x5x5 Nieuwe Testament';
+	@override String get fiveDayBibleReading => 'Five Day Bible Reading';
 	@override String get gospelsAndEpistles => 'Evangeliën en brieven';
 	@override String get pentateuchAndHistory => 'Pentateuch en geschiedenis van Israël';
 	@override String get chroniclesAndProphets => 'Kronieken en profeten';
@@ -1411,6 +1412,7 @@ class _Translations$planTypes$nl extends Translations$planTypes$en {
 	@override String get differentTopicsDescription => 'Lees elke dag een ander gedeelte van de Bijbel en verken in één jaar elk Bijbelboek.';
 	@override String get newTestamentPsalmsProverbsDescription => 'Lees in één jaar het Nieuwe Testament naast Psalmen en Spreuken.';
 	@override String get fiveByFiveByFiveDescription => 'Lees vijf dagen per week één hoofdstuk uit het Nieuwe Testament, gevolgd door twee dagen om terug te kijken en te overdenken.';
+	@override String get fiveDayBibleReadingDescription => 'Lees de hele Bijbel in één jaar, vijf dagen per week, in grotendeels chronologische volgorde en met de evangeliën verspreid over het jaar. Elke week eindigt met twee dagen om terug te kijken en te overdenken.';
 	@override String get oldScopeDescription => 'Leest uit boeken van het Oude Testament.';
 	@override String get newScopeDescription => 'Leest uit boeken van het Nieuwe Testament.';
 	@override String get wholeScopeDescription => 'Leest elk boek in het Oude en Nieuwe Testament.';
@@ -4164,6 +4166,7 @@ extension on TranslationsNl {
 			'planTypes.differentTopics' => 'Verschillende onderwerpen',
 			'planTypes.newTestamentPsalmsProverbs' => 'Nieuwe Testament, Psalmen en Spreuken',
 			'planTypes.fiveByFiveByFive' => '5x5x5 Nieuwe Testament',
+			'planTypes.fiveDayBibleReading' => 'Five Day Bible Reading',
 			'planTypes.gospelsAndEpistles' => 'Evangeliën en brieven',
 			'planTypes.pentateuchAndHistory' => 'Pentateuch en geschiedenis van Israël',
 			'planTypes.chroniclesAndProphets' => 'Kronieken en profeten',
@@ -4184,6 +4187,7 @@ extension on TranslationsNl {
 			'planTypes.differentTopicsDescription' => 'Lees elke dag een ander gedeelte van de Bijbel en verken in één jaar elk Bijbelboek.',
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Lees in één jaar het Nieuwe Testament naast Psalmen en Spreuken.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Lees vijf dagen per week één hoofdstuk uit het Nieuwe Testament, gevolgd door twee dagen om terug te kijken en te overdenken.',
+			'planTypes.fiveDayBibleReadingDescription' => 'Lees de hele Bijbel in één jaar, vijf dagen per week, in grotendeels chronologische volgorde en met de evangeliën verspreid over het jaar. Elke week eindigt met twee dagen om terug te kijken en te overdenken.',
 			'planTypes.oldScopeDescription' => 'Leest uit boeken van het Oude Testament.',
 			'planTypes.newScopeDescription' => 'Leest uit boeken van het Nieuwe Testament.',
 			'planTypes.wholeScopeDescription' => 'Leest elk boek in het Oude en Nieuwe Testament.',
@@ -4318,10 +4322,10 @@ extension on TranslationsNl {
 			'morphology.types.article.name' => 'Lidwoord',
 			'morphology.types.article.description' => 'Een bepaald lidwoord, "de" of "het".',
 			'morphology.types.article.examples' => 'de koning|de Heer',
-			'morphology.types.conjunction.name' => 'Voegwoord',
-			'morphology.types.conjunction.description' => 'Een woord dat andere woorden of zinnen verbindt.',
 			_ => null,
 		} ?? switch (path) {
+			'morphology.types.conjunction.name' => 'Voegwoord',
+			'morphology.types.conjunction.description' => 'Een woord dat andere woorden of zinnen verbindt.',
 			'morphology.types.conjunction.examples' => 'en|maar|want',
 			'morphology.types.preposition.name' => 'Voorzetsel',
 			'morphology.types.preposition.description' => 'Verbindt een zelfstandig naamwoord of voornaamwoord met andere woorden.',

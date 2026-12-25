@@ -3064,6 +3064,9 @@ class Translations$planTypes$en {
 	/// en: '5x5x5 New Testament'
 	String get fiveByFiveByFive => '5x5x5 New Testament';
 
+	/// en: 'Five Day Bible Reading'
+	String get fiveDayBibleReading => 'Five Day Bible Reading';
+
 	/// en: 'Gospel and Epistles'
 	String get gospelsAndEpistles => 'Gospel and Epistles';
 
@@ -3123,6 +3126,9 @@ class Translations$planTypes$en {
 
 	/// en: 'Read one New Testament chapter a day, five days a week, followed by two days to review and reflect.'
 	String get fiveByFiveByFiveDescription => 'Read one New Testament chapter a day, five days a week, followed by two days to review and reflect.';
+
+	/// en: 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.'
+	String get fiveDayBibleReadingDescription => 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.';
 
 	/// en: 'Reads from books in the Old Testament.'
 	String get oldScopeDescription => 'Reads from books in the Old Testament.';
@@ -6823,6 +6829,7 @@ extension on Translations {
 			'planTypes.differentTopics' => 'Different Topics',
 			'planTypes.newTestamentPsalmsProverbs' => 'New Testament, Psalms & Proverbs',
 			'planTypes.fiveByFiveByFive' => '5x5x5 New Testament',
+			'planTypes.fiveDayBibleReading' => 'Five Day Bible Reading',
 			'planTypes.gospelsAndEpistles' => 'Gospel and Epistles',
 			'planTypes.pentateuchAndHistory' => 'Pentateuch and History of Israel',
 			'planTypes.chroniclesAndProphets' => 'Chronicles and Prophets',
@@ -6843,6 +6850,7 @@ extension on Translations {
 			'planTypes.differentTopicsDescription' => 'Rotate through a different section of Scripture each day, exploring every book of the Bible over a year.',
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Read the New Testament alongside Psalms and Proverbs over the course of a year.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Read one New Testament chapter a day, five days a week, followed by two days to review and reflect.',
+			'planTypes.fiveDayBibleReadingDescription' => 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.',
 			'planTypes.oldScopeDescription' => 'Reads from books in the Old Testament.',
 			'planTypes.newScopeDescription' => 'Reads from books in the New Testament.',
 			'planTypes.wholeScopeDescription' => 'Reads every book in the Old and New Testaments.',
@@ -6979,10 +6987,10 @@ extension on Translations {
 			'morphology.types.article.examples' => 'the king|the Lord',
 			'morphology.types.conjunction.name' => 'Conjunction',
 			'morphology.types.conjunction.description' => 'A word that joins other words or clauses.',
-			'morphology.types.conjunction.examples' => 'and|but|for',
-			'morphology.types.preposition.name' => 'Preposition',
 			_ => null,
 		} ?? switch (path) {
+			'morphology.types.conjunction.examples' => 'and|but|for',
+			'morphology.types.preposition.name' => 'Preposition',
 			'morphology.types.preposition.description' => 'Relates a noun or pronoun to other words.',
 			'morphology.types.preposition.examples' => 'in|to|with',
 			'morphology.types.adverb.name' => 'Adverb',

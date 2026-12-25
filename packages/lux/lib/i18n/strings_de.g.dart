@@ -1389,6 +1389,7 @@ class _Translations$planTypes$de extends Translations$planTypes$en {
 	@override String get differentTopics => 'Verschiedene Themen';
 	@override String get newTestamentPsalmsProverbs => 'Neues Testament, Psalmen & Sprüche';
 	@override String get fiveByFiveByFive => '5x5x5 Neues Testament';
+	@override String get fiveDayBibleReading => 'Five Day Bible Reading';
 	@override String get gospelsAndEpistles => 'Evangelien und Briefe';
 	@override String get pentateuchAndHistory => 'Pentateuch und Geschichte Israels';
 	@override String get chroniclesAndProphets => 'Chronik und Propheten';
@@ -1409,6 +1410,7 @@ class _Translations$planTypes$de extends Translations$planTypes$en {
 	@override String get differentTopicsDescription => 'Lies jeden Tag einen anderen Teil der Schrift und entdecke in einem Jahr jedes Buch der Bibel.';
 	@override String get newTestamentPsalmsProverbsDescription => 'Lies im Laufe eines Jahres das Neue Testament zusammen mit Psalmen und Sprüchen.';
 	@override String get fiveByFiveByFiveDescription => 'Lies an fünf Tagen pro Woche ein Kapitel aus dem Neuen Testament, gefolgt von zwei Tagen zum Wiederholen und Nachdenken.';
+	@override String get fiveDayBibleReadingDescription => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, in weitgehend chronologischer Reihenfolge und mit den Evangelien über das Jahr verteilt. Jede Woche endet mit zwei Tagen zum Wiederholen und Nachdenken.';
 	@override String get oldScopeDescription => 'Liest Bücher aus dem Alten Testament.';
 	@override String get newScopeDescription => 'Liest Bücher aus dem Neuen Testament.';
 	@override String get wholeScopeDescription => 'Liest jedes Buch des Alten und Neuen Testaments.';
@@ -4160,6 +4162,7 @@ extension on TranslationsDe {
 			'planTypes.differentTopics' => 'Verschiedene Themen',
 			'planTypes.newTestamentPsalmsProverbs' => 'Neues Testament, Psalmen & Sprüche',
 			'planTypes.fiveByFiveByFive' => '5x5x5 Neues Testament',
+			'planTypes.fiveDayBibleReading' => 'Five Day Bible Reading',
 			'planTypes.gospelsAndEpistles' => 'Evangelien und Briefe',
 			'planTypes.pentateuchAndHistory' => 'Pentateuch und Geschichte Israels',
 			'planTypes.chroniclesAndProphets' => 'Chronik und Propheten',
@@ -4180,6 +4183,7 @@ extension on TranslationsDe {
 			'planTypes.differentTopicsDescription' => 'Lies jeden Tag einen anderen Teil der Schrift und entdecke in einem Jahr jedes Buch der Bibel.',
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Lies im Laufe eines Jahres das Neue Testament zusammen mit Psalmen und Sprüchen.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Lies an fünf Tagen pro Woche ein Kapitel aus dem Neuen Testament, gefolgt von zwei Tagen zum Wiederholen und Nachdenken.',
+			'planTypes.fiveDayBibleReadingDescription' => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, in weitgehend chronologischer Reihenfolge und mit den Evangelien über das Jahr verteilt. Jede Woche endet mit zwei Tagen zum Wiederholen und Nachdenken.',
 			'planTypes.oldScopeDescription' => 'Liest Bücher aus dem Alten Testament.',
 			'planTypes.newScopeDescription' => 'Liest Bücher aus dem Neuen Testament.',
 			'planTypes.wholeScopeDescription' => 'Liest jedes Buch des Alten und Neuen Testaments.',
@@ -4316,10 +4320,10 @@ extension on TranslationsDe {
 			'morphology.types.article.examples' => 'der König|der Herr',
 			'morphology.types.conjunction.name' => 'Konjunktion',
 			'morphology.types.conjunction.description' => 'Ein Wort, das andere Wörter oder Sätze verbindet.',
-			'morphology.types.conjunction.examples' => 'und|aber|denn',
-			'morphology.types.preposition.name' => 'Präposition',
 			_ => null,
 		} ?? switch (path) {
+			'morphology.types.conjunction.examples' => 'und|aber|denn',
+			'morphology.types.preposition.name' => 'Präposition',
 			'morphology.types.preposition.description' => 'Setzt ein Substantiv oder Pronomen in Beziehung zu anderen Wörtern.',
 			'morphology.types.preposition.examples' => 'in|zu|mit',
 			'morphology.types.adverb.name' => 'Adverb',

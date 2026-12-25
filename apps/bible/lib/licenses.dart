@@ -436,6 +436,8 @@ One Year Chronological: The One Year Bible, Tyndale House Publishers. https://ww
 
 Historically Blended; Different Topics; New Testament, Psalms & Proverbs: Heartlight, Inc. https://www.heartlight.org
 
+Five Day Bible Reading: The Five Day Bible Reading Schedule by Mark Roberts, Lower Lights Publications. All Rights Reserved. Free to copy and distribute, provided the schedule is not altered or sold. https://www.fivedaybiblereading.com/
+
 5x5x5 New Testament Bible Reading Plan: Copyright © 2005 by The Navigators. All Rights Reserved. Adapted from the Discipleship Journal 5x5x5 Bible Reading Plan. Permission is granted to reprint unlimited copies for non-commercial use. All copyright information must be retained. https://www.navigators.org/resource/bible-reading-plans/
 
 Only the daily passage references are used; the Scripture text is provided under the Bible translation licenses.''',
