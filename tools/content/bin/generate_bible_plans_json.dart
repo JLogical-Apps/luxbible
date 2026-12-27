@@ -30,6 +30,14 @@ void main() {
                     },
                   ),
                 )
+                .map(
+                  // Plans write a whole one-chapter book as "Jude 1", which parses as its first verse.
+                  (selection) => switch (selection.references) {
+                    [final verse] when verse.book.isSingleChapter && verse.verseNum == 1 =>
+                      verse.toChapterReference().toVerseSelection(),
+                    _ => selection,
+                  },
+                )
                 .toList();
             return BiblePlanDay(
               // The publisher asks for its readings to stay in the printed order.
