@@ -113,11 +113,7 @@ export default function PlanPage({ params }: Props) {
         </PlanSection>
 
         <PlanSection title="About This Plan">
-          <div className="space-y-4 text-foreground-soft leading-7">
-            {plan.overview.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-          </div>
+          <p className="leading-7 text-foreground-soft">{plan.about}</p>
         </PlanSection>
 
         <PlanSection title="Start It in Lux">

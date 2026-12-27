@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:collection/collection.dart';
+import 'package:lux/i18n.dart';
 import 'package:lux_content_tools/repository_paths.dart';
 
 // The included plans with a page on the website, by their ID in the app.
@@ -32,6 +33,7 @@ void main() => planIds.forEach((planId) {
   (websiteFile('data/plans/$planId.json')..createSync(recursive: true)).writeAsStringSync(
     jsonEncode({
       'color': plan['color'] ?? planColors[(plan['name'] as String).codeUnits.sum % planColors.length],
+      'about': t.planAbout[planId]!.replaceAll("'", '’'),
       'days': (fullSchedulePlanIds.contains(planId) ? days : days.take(7)).toList(),
     }),
   );
