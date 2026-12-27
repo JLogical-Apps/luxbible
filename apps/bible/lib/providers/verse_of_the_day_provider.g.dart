@@ -156,7 +156,7 @@ final class VerseOfTheDayForDateProvider
 }
 
 String _$verseOfTheDayForDateHash() =>
-    r'b106b9aa2f6e072c2262d9e7993969f3f283afbc';
+    r'ff47fc64ad0c114ff70889a9957baab47460c75e';
 
 final class VerseOfTheDayForDateFamily extends $Family
     with $FunctionalFamilyOverride<FutureOr<VerseOfTheDay>, DateTime> {
