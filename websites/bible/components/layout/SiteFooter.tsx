@@ -8,6 +8,7 @@ import {
 import Link from 'next/link';
 
 import { articles, getArticleHref } from '@/lib/articles';
+import { getPlanHref, plans } from '@/lib/plans';
 import { site } from '@/lib/site';
 
 const footerColumns = [
@@ -21,6 +22,11 @@ const footerColumns = [
       { name: 'Download', href: '/#download' },
       { name: 'Community', href: '/#community' },
     ],
+  },
+  {
+    title: 'Bible Plans',
+    href: undefined,
+    links: plans.map((plan) => ({ name: plan.name, href: getPlanHref(plan) })),
   },
   {
     title: 'Articles',
@@ -110,7 +116,7 @@ export default function SiteFooter() {
 
           <nav
             aria-label="Footer"
-            className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3"
+            className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4"
           >
             {footerColumns.map(({ title, href, links }) => (
               <div key={title}>

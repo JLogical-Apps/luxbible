@@ -306,7 +306,7 @@ short `?s=` source code to a campaign, sets `pt`, `ct`, and `mt` on App Store li
 This gives aggregate per-campaign install data on both platforms with no third-party SDK, which is
 enough to answer which content and which pages drive installs.
 
-A page can set a default campaign, as the Advent page does with `advent`, and a `?s=` code in the
+A page can set a default campaign, as each plan page does with `plan_<slug>`, and a `?s=` code in the
 URL overrides it. The desktop QR code next to the store buttons uses `?s=qr` (`desktop_qr`), so a
 scan replaces the page's campaign, and its installs measure how many people found Lux on a computer
 and moved to their phone. Add `?s=ia` to boost links and `?s=ip` to the bio link so Instagram stays

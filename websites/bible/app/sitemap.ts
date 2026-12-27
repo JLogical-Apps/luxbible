@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 
 import { articles, getArticleHref } from '@/lib/articles';
+import { getPlanHref, plans } from '@/lib/plans';
 import { site } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -11,6 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 1,
     },
+    ...plans.map((plan) => ({
+      url: `${site.domain}${getPlanHref(plan)}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.9,
+    })),
     {
       url: `${site.domain}/articles`,
       lastModified: new Date(),
