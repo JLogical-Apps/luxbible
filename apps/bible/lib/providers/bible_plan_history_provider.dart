@@ -53,9 +53,13 @@ class BiblePlanHistory extends _$BiblePlanHistory {
     if (progress == null) return;
 
     final entry = BiblePlanHistoryEntry(planId: planId, progress: progress.progress, endedAt: .now());
-    directory.createSync(recursive: true);
-    getFile(progress.instanceId).writeAsStringSync(jsonEncode(entry.toJson()));
+    store(progress.instanceId, entry);
     state = {...state, progress.instanceId: entry};
+  }
+
+  void store(String instanceId, BiblePlanHistoryEntry entry) {
+    directory.createSync(recursive: true);
+    getFile(instanceId).writeAsStringSync(jsonEncode(entry.toJson()));
   }
 
   void delete(String instanceId) {

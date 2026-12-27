@@ -8,6 +8,14 @@ enum Migration {
   addedTyndaleCommentary,
   optInOnboarding;
 
+  static User migrateToLatest(User user) => values
+      .skip(switch (user.latestMigration) {
+        final latestMigration? => latestMigration.index + 1,
+        null => 0,
+      })
+      .fold(user, (user, migration) => migration.migrate(user))
+      .copyWith(latestMigration: values.last);
+
   User migrate(User user) => switch (this) {
     renamedBiblePlans =>
       user.planProgressById.keys.containsAny(['esv_through_the_bible', 'heartlight_ot_and_nt'])

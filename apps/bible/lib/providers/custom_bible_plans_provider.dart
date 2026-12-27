@@ -33,10 +33,14 @@ class CustomBiblePlans extends _$CustomBiblePlans {
   String create(BiblePlan plan) {
     if (!plan.isValid) throw ArgumentError.value(plan, 'plan', 'Invalid Bible plan');
     final id = Uuid().v4();
-    directory.createSync(recursive: true);
-    getFile(id).writeAsStringSync(jsonEncode(plan.toJson()));
+    store(id, plan);
     state = {...state, id: plan};
     return id;
+  }
+
+  void store(String id, BiblePlan plan) {
+    directory.createSync(recursive: true);
+    getFile(id).writeAsStringSync(jsonEncode(plan.toJson()));
   }
 
   void delete(String id) {

@@ -24,20 +24,17 @@ class UserNotifier extends _$UserNotifier {
   SharedPreferences get sharedPreferences => ref.watch(sharedPreferencesServiceProvider);
 
   @override
-  User build() {
-    final existingUser = userOrNull;
-    if (existingUser != null) return existingUser;
-
-    return User(
-      translation: getDefaultBibleTranslations(Language.device).first,
-      recentBibles: [getDefaultBibleTranslations(Language.device).first],
-      latestMigration: Migration.values.last,
-      lastSeenWhatsNewVersion: WhatsNewHighlight.releaseVersion,
-    );
-  }
+  User build() => userOrNull ?? newUser;
 
   @override
   bool updateShouldNotify(_, _) => true;
+
+  User get newUser => User(
+    translation: getDefaultBibleTranslations(Language.device).first,
+    recentBibles: [getDefaultBibleTranslations(Language.device).first],
+    latestMigration: Migration.values.last,
+    lastSeenWhatsNewVersion: WhatsNewHighlight.releaseVersion,
+  );
 
   User? get userOrNull {
     if (userFile.existsSync()) {
@@ -50,14 +47,9 @@ class UserNotifier extends _$UserNotifier {
       );
       if (user != null) {
         if (user.latestMigration != Migration.values.last) {
-          final latestMigration = user.latestMigration;
-          final newUser = Migration.values
-              .skip(latestMigration == null ? 0 : (latestMigration.index + 1))
-              .fold(user, (user, migration) => migration.migrate(user));
-          Future.microtask(() async {
-            update((_) => newUser.copyWith(latestMigration: Migration.values.last));
-          });
-          return newUser;
+          final migratedUser = Migration.migrateToLatest(user);
+          Future.microtask(() => update((_) => migratedUser));
+          return migratedUser;
         }
 
         return user;
@@ -72,10 +64,12 @@ class UserNotifier extends _$UserNotifier {
     state = updater(previousUser);
     final shouldRequestReview = state.shouldRequestReviewAfterUpdate(previousUser);
     logAnalytics(previousUser, state);
-    userFile.writeAsStringSync(jsonEncode(state.toJson()));
+    save();
     if (shouldRequestReview) requestReviewIfEligible();
     return state;
   }
+
+  void save() => userFile.writeAsStringSync(jsonEncode(state.toJson()));
 
   void refreshActiveDay() => update((user) => user.withActiveDay(DateTime.now()));
 
