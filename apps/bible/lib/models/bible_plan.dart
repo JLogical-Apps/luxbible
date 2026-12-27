@@ -409,7 +409,30 @@ enum BiblePlanType {
 
   static BiblePlanType? getById(String id) => values.firstWhereOrNull((type) => type.name == id);
 
+  static BiblePlanType? getByIdOrSlug(String idOrSlug) =>
+      getById(idOrSlug) ?? values.firstWhereOrNull((type) => type.slug == idOrSlug);
+
   String get assetPath => 'assets/bible_plans/$name.json';
+
+  // The plan's name in website URLs, which must match websites/bible/lib/plans.ts.
+  String get slug => switch (this) {
+    equipping_godly_women_through_the_bible => 'through-the-bible',
+    esv_through_the_bible => 'old-and-new-testament',
+    one_year_chronological => 'one-year-chronological',
+    five_day_bible_reading => 'five-day-bible-reading',
+    heartlight_ot_and_nt => 'historically-blended',
+    esv_every_day_in_word => 'every-day-in-the-word',
+    mcheyne => 'mcheyne',
+    esv_literary_study_bible => 'literary-study',
+    heartlight_different_topics => 'different-topics',
+    heartlight_nt_psalms_proverbs => 'new-testament-psalms-proverbs',
+    navigators_5x5x5_nt => '5x5x5-new-testament',
+    esv_gospels_and_epistles => 'gospel-and-epistles',
+    esv_pentateuch_and_history_of_israel => 'pentateuch-and-history-of-israel',
+    esv_chronicles_and_prophets => 'chronicles-and-prophets',
+    esv_psalms_and_wisdom_literature => 'psalms-and-wisdom-literature',
+    advent => 'advent',
+  };
 
   String title() => switch (this) {
     equipping_godly_women_through_the_bible => t.planTypes.throughTheBible,

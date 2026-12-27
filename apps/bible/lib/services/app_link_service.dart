@@ -35,9 +35,11 @@ class AppLinkService {
         case ['passage', final osisId] when VerseSelection.isOsisId(osisId):
           AnalyticsEvent.sharedPassageOpened.log();
           navigation.navigateTo(VerseSelection.fromOsisId(osisId));
-        case ['plans', final planId] when BiblePlanType.getById(planId) != null:
-          AnalyticsEvent.planLinkOpened.log();
-          openPlan(planId);
+        case ['plans', final idOrSlug]:
+          if (BiblePlanType.getByIdOrSlug(idOrSlug) case final type?) {
+            AnalyticsEvent.planLinkOpened.log();
+            openPlan(type.name);
+          }
       }
     }
   }

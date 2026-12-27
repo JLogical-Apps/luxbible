@@ -28,8 +28,9 @@ export type PlanColor =
   | 'violet';
 
 export type Plan = {
-  // The plan's ID in the app, which is the only name app links understand.
+  // The plan's ID in the app. Links into Lux use it because versions up to 1.13.0 don't know the slugs.
   id: string;
+  // Must match BiblePlanType.slug in the app.
   slug: string;
   name: string;
   pageTitle: string;
