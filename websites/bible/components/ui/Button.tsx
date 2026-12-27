@@ -11,8 +11,6 @@ const buttonVariants = cva(
       variant: {
         default:
           'bg-emphasis text-on-emphasis shadow hover:brightness-[95%] hover:text-on-emphasis/95 active:brightness-[90%] transition',
-        destructive:
-          'bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90',
         outline:
           'border border-input bg-background shadow-sm hover:bg-emphasis/60 hover:text-on-emphasis',
         ghost: 'hover:bg-emphasis/60 hover:text-on-emphasis',

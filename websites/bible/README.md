@@ -33,6 +33,19 @@ store attribution:
 Boosted posts use `paid_social` as the medium and `boosted_post` as the campaign.
 Direct messages use `direct_message` as the campaign.
 
+## Design
+
+The site follows the app's look in [`packages/style`](../../packages/style), with larger headlines and
+more space. Build new pages from the shared pieces before adding styles.
+
+- **Text:** `foreground` for titles, `foreground-soft` for body, `foreground-muted` for captions and
+  labels. Don't fade text with opacity.
+- **Lines:** `border-border` everywhere.
+- **Corners:** `rounded-md` for buttons, `rounded-2xl` for cards and media, `rounded-full` for tags.
+- **Type:** Bitter (`font-serif`) for headings and Inter for everything else, using `title-lg`, `title`,
+  and `subtitle`.
+- **Pieces:** `PageHeader`, `Card`, `ListRow`, `Tag`, and `Button`.
+
 ## Structure
 
 - `app/` — routes (`page.tsx` = home, `privacy-policy/`, `resources/lxbp/`, `resources/lxn/`).

@@ -7,6 +7,8 @@ import {
 } from '@tabler/icons-react';
 import { useEffect, useRef } from 'react';
 
+import Card from '@/components/ui/Card';
+
 export type Testimonial = {
   quote: string;
   name: string;
@@ -27,30 +29,35 @@ function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
   const { label, Icon } = stores[testimonial.store];
 
   return (
-    <figure className="flex w-72 sm:w-80 shrink-0 flex-col justify-between gap-6 rounded-2xl bg-background-soft p-6">
-      <div className="flex flex-col gap-4">
-        <div
-          className="flex gap-1 text-emphasis"
-          aria-label={`${testimonial.rating} out of 5 stars`}
-        >
-          {Array.from({ length: testimonial.rating }, (_, i) => (
-            <IconStarFilled key={i} size={16} />
-          ))}
+    <Card
+      asChild
+      className="flex w-72 sm:w-80 shrink-0 flex-col justify-between gap-6"
+    >
+      <figure>
+        <div className="flex flex-col gap-4">
+          <div
+            className="flex gap-1 text-emphasis"
+            aria-label={`${testimonial.rating} out of 5 stars`}
+          >
+            {Array.from({ length: testimonial.rating }, (_, i) => (
+              <IconStarFilled key={i} size={16} />
+            ))}
+          </div>
+          <blockquote className="text-foreground-soft leading-7">
+            “{testimonial.quote}”
+          </blockquote>
         </div>
-        <blockquote className="text-foreground-soft leading-7">
-          “{testimonial.quote}”
-        </blockquote>
-      </div>
-      <figcaption className="flex items-center justify-between gap-4 text-sm">
-        <span className="font-semibold text-foreground">
-          {testimonial.name}
-        </span>
-        <span className="flex items-center gap-1.5 text-foreground-soft opacity-60">
-          <Icon size={16} />
-          {label}
-        </span>
-      </figcaption>
-    </figure>
+        <figcaption className="flex items-center justify-between gap-4 text-sm">
+          <span className="font-semibold text-foreground">
+            {testimonial.name}
+          </span>
+          <span className="flex items-center gap-1.5 text-foreground-muted">
+            <Icon size={16} />
+            {label}
+          </span>
+        </figcaption>
+      </figure>
+    </Card>
   );
 }
 

@@ -65,7 +65,7 @@ export default function ArticleCard({ article }: { article: Article }) {
         <h2 className="line-clamp-2 font-serif text-xl font-bold sm:text-2xl">
           {article.title}
         </h2>
-        <p className="mt-3 line-clamp-2 text-sm leading-6 text-zinc-200 sm:text-base">
+        <p className="mt-3 line-clamp-2 text-sm leading-6 text-foreground-soft sm:text-base">
           {article.description}
         </p>
       </div>

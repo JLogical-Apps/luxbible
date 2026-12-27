@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 
 import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import Page from '@/components/layout/Page';
+import PageHeader from '@/components/layout/PageHeader';
 import Prose from '@/components/layout/Prose';
 import { site } from '@/lib/site';
 
@@ -106,17 +107,20 @@ export default function LxbpFormatPage() {
   return (
     <Page>
       <div className="container max-w-4xl py-16 lg:py-20 xl:py-24">
-        <header className="mx-auto max-w-3xl">
-          <p className="font-semibold text-foreground-soft">Resources</p>
-          <h1 className="title-lg mt-3">The .lxbp Bible Plan Format</h1>
-          <p className="subtitle mt-6">
-            <code>.lxbp</code> is a Bible reading plan written as plain JSON:
-            a name, a color, and a list of days, each holding the passages to
-            read and, if you like, a title, study notes, and reflection
-            questions. Export any plan from Lux to a <code>.lxbp</code> file to
-            share it, or write one by hand, no app required.
-          </p>
-        </header>
+        <PageHeader
+          tagline="Resources"
+          title="The .lxbp Bible Plan Format"
+          subtitle={
+            <>
+              <code>.lxbp</code> is a Bible reading plan written as plain JSON:
+              a name, a color, and a list of days, each holding the passages to
+              read and, if you like, a title, study notes, and reflection
+              questions. Export any plan from Lux to a <code>.lxbp</code> file to
+              share it, or write one by hand, no app required.
+            </>
+          }
+          className="mx-auto"
+        />
 
         <div className="mx-auto mt-12 max-w-3xl">
           <Prose>

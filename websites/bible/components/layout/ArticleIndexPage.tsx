@@ -3,6 +3,7 @@ import { ReactNode } from 'react';
 import ArticleGrid from '@/components/blocks/ArticleGrid';
 import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import Page from '@/components/layout/Page';
+import PageHeader from '@/components/layout/PageHeader';
 import { Article } from '@/lib/articles';
 
 export default function ArticleIndexPage({
@@ -19,11 +20,7 @@ export default function ArticleIndexPage({
   return (
     <Page>
       <div className="container py-16 lg:py-20 xl:py-24">
-        <header className="max-w-3xl">
-          <p className="font-semibold text-foreground-soft">{tagline}</p>
-          <h1 className="title-lg mt-3">{title}</h1>
-          <p className="subtitle mt-6">{subtitle}</p>
-        </header>
+        <PageHeader tagline={tagline} title={title} subtitle={subtitle} />
         <div className="mt-12 sm:mt-16">
           <ArticleGrid articles={articles} />
         </div>

@@ -5,6 +5,7 @@ import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import ArticleTableOfContents from '@/components/layout/ArticleTableOfContents';
 import type { ArticleTableOfContentsItem } from '@/components/layout/ArticleTableOfContents';
 import Page from '@/components/layout/Page';
+import PageHeader from '@/components/layout/PageHeader';
 import Prose from '@/components/layout/Prose';
 import { Article } from '@/lib/articles';
 
@@ -20,13 +21,12 @@ export default function ArticlePage({
   return (
     <Page>
       <article className="container max-w-4xl py-16 lg:py-20 xl:py-24">
-        <header className="mx-auto max-w-3xl">
-          <p className="font-semibold text-foreground-soft">
-            {article.category}
-          </p>
-          <h1 className="title-lg mt-3">{article.title}</h1>
-          <p className="subtitle mt-6">{article.description}</p>
-        </header>
+        <PageHeader
+          tagline={article.category}
+          title={article.title}
+          subtitle={article.description}
+          className="mx-auto"
+        />
 
         <div className="relative mx-auto mt-12 max-w-3xl">
           {tableOfContents.length > 0 && (

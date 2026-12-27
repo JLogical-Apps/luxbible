@@ -31,6 +31,7 @@ export default {
         foreground: {
           DEFAULT: 'hsl(var(--foreground))',
           soft: 'hsl(var(--foreground-soft))',
+          muted: 'hsl(var(--foreground-muted))',
         },
         emphasis: {
           DEFAULT: 'hsl(var(--emphasis))',
@@ -40,8 +41,8 @@ export default {
           DEFAULT: 'hsl(var(--on-emphasis))',
           soft: 'hsl(var(--on-emphasis-soft))',
         },
-        border: 'hsl(var(--background-soft))',
-        input: 'hsl(var(--background-soft))',
+        border: 'hsl(var(--border))',
+        input: 'hsl(var(--border))',
         ring: 'hsl(var(--foreground-soft))',
       },
       borderRadius: {

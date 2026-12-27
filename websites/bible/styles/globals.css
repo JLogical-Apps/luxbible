@@ -4,11 +4,13 @@
 
 @layer base {
   :root {
-    /* Dark palette — the page default */
+    /* Dark palette, the page default. Text levels and borders match ColorLibrary in packages/style. */
     --background: 240 6% 4%;
     --background-soft: 240 6% 10%;
     --foreground: 0 0% 100%;
-    --foreground-soft: 240 5% 96%;
+    --foreground-soft: 240 5% 84%;
+    --foreground-muted: 240 5% 65%;
+    --border: 240 4% 16%;
     --emphasis: 48 96% 53%;
     --emphasis-soft: 45 93% 47%;
     --on-emphasis: 240 6% 4%;
@@ -21,7 +23,9 @@
     --background: 0 0% 100%;
     --background-soft: 240 5% 96%;
     --foreground: 240 6% 4%;
-    --foreground-soft: 240 6% 10%;
+    --foreground-soft: 240 5% 26%;
+    --foreground-muted: 240 5% 34%;
+    --border: 240 6% 90%;
     --emphasis: 48 96% 53%;
     --emphasis-soft: 45 93% 47%;
     --on-emphasis: 240 6% 4%;

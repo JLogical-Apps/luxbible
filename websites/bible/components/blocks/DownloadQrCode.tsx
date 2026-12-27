@@ -1,5 +1,6 @@
 import QRCode from 'qrcode';
 
+import Card from '@/components/ui/Card';
 import { site } from '@/lib/site';
 
 export default async function DownloadQrCode() {
@@ -9,7 +10,7 @@ export default async function DownloadQrCode() {
   });
 
   return (
-    <div className="flex items-center gap-4 rounded-2xl border border-foreground/10 bg-background-soft p-3 pr-5 text-start">
+    <Card className="flex items-center gap-4 p-3 pr-5 text-start">
       <div
         className="h-28 w-28 shrink-0 rounded-xl bg-white p-2.5 [&>svg]:h-full [&>svg]:w-full"
         dangerouslySetInnerHTML={{ __html: svg }}
@@ -17,6 +18,6 @@ export default async function DownloadQrCode() {
       <p className="max-w-[11rem] text-sm text-foreground-soft">
         Scan with your phone&apos;s camera to download Lux
       </p>
-    </div>
+    </Card>
   );
 }

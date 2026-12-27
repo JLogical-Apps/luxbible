@@ -45,7 +45,7 @@ export default function Section({
     titleSize === 'lg' || useH1 ? (
       <h1 className={titleSize === 'lg' ? 'title-lg' : 'title'}>{title}</h1>
     ) : (
-      <p className="title">{title}</p>
+      <h2 className="title">{title}</h2>
     );
 
   const body = (

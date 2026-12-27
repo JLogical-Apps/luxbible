@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 
 import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import Page from '@/components/layout/Page';
+import PageHeader from '@/components/layout/PageHeader';
 import Prose from '@/components/layout/Prose';
 import { site } from '@/lib/site';
 
@@ -68,16 +69,19 @@ export default function LxnFormatPage() {
   return (
     <Page>
       <div className="container max-w-4xl py-16 lg:py-20 xl:py-24">
-        <header className="mx-auto max-w-3xl">
-          <p className="font-semibold text-foreground-soft">Resources</p>
-          <h1 className="title-lg mt-3">The .lxn Notebook Format</h1>
-          <p className="subtitle mt-6">
-            <code>.lxn</code> is a Lux notebook written as plain JSON: a name, a
-            color, and the highlights, underlines, and notes inside it. Export
-            any notebook from Lux to a <code>.lxn</code> file to share it or
-            move it to another device, or write one by hand.
-          </p>
-        </header>
+        <PageHeader
+          tagline="Resources"
+          title="The .lxn Notebook Format"
+          subtitle={
+            <>
+              <code>.lxn</code> is a Lux notebook written as plain JSON: a name,
+              a color, and the highlights, underlines, and notes inside it.
+              Export any notebook from Lux to a <code>.lxn</code> file to share
+              it or move it to another device, or write one by hand.
+            </>
+          }
+          className="mx-auto"
+        />
 
         <div className="mx-auto mt-12 max-w-3xl">
           <Prose>

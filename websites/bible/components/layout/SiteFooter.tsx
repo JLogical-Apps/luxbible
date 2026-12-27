@@ -73,7 +73,7 @@ const socials = [
 export default function SiteFooter() {
   return (
     <>
-      <div className="h-px w-full bg-foreground-soft/20" />
+      <div className="h-px w-full bg-border" />
       <footer className="w-full bg-background py-8 px-4 md:px-6 lg:px-10">
         <div className="container mx-auto grid gap-12 py-4 lg:grid-cols-[minmax(12rem,1fr)_3fr]">
           <div className="flex flex-col items-start gap-4">
