@@ -2151,8 +2151,20 @@ class Translations$biblePlans$en {
 	/// en: 'Share'
 	String get share => 'Share';
 
+	/// en: 'Share this Bible Plan with another app or person.'
+	String get shareDescription => 'Share this Bible Plan with another app or person.';
+
+	/// en: 'Share Link'
+	String get shareLink => 'Share Link';
+
+	/// en: 'Share a link that opens this plan in Lux or on the web.'
+	String get shareLinkDescription => 'Share a link that opens this plan in Lux or on the web.';
+
+	/// en: 'Share File'
+	String get shareFile => 'Share File';
+
 	/// en: 'Share this Bible Plan file with another app or person.'
-	String get shareDescription => 'Share this Bible Plan file with another app or person.';
+	String get shareFileDescription => 'Share this Bible Plan file with another app or person.';
 
 	/// en: 'Download'
 	String get download => 'Download';
@@ -6579,7 +6591,11 @@ extension on Translations {
 			'biblePlans.biblePlanFile' => 'Lux Bible Plan',
 			'biblePlans.importSucceeded' => ({required Object name}) => '"${name}" is ready to import.',
 			'biblePlans.share' => 'Share',
-			'biblePlans.shareDescription' => 'Share this Bible Plan file with another app or person.',
+			'biblePlans.shareDescription' => 'Share this Bible Plan with another app or person.',
+			'biblePlans.shareLink' => 'Share Link',
+			'biblePlans.shareLinkDescription' => 'Share a link that opens this plan in Lux or on the web.',
+			'biblePlans.shareFile' => 'Share File',
+			'biblePlans.shareFileDescription' => 'Share this Bible Plan file with another app or person.',
 			'biblePlans.download' => 'Download',
 			'biblePlans.downloadDescription' => 'Save this Bible Plan file to your device.',
 			'biblePlans.includeProgress' => 'Include Progress',
@@ -7003,12 +7019,12 @@ extension on Translations {
 			'morphology.attributes.tense.name' => 'Tense',
 			'morphology.attributes.tense.description' => 'The verb tense, combining time and aspect.',
 			'morphology.attributes.mood.name' => 'Mood',
+			_ => null,
+		} ?? switch (path) {
 			'morphology.attributes.mood.description' => 'How the action is expressed, such as fact, command, or possibility.',
 			'morphology.attributes.voice.name' => 'Voice',
 			'morphology.attributes.voice.description' => 'The voice: active, middle, or passive.',
 			'morphology.attributes.degree.name' => 'Degree',
-			_ => null,
-		} ?? switch (path) {
 			'morphology.attributes.degree.description' => 'The degree of an adjective or adverb: positive, comparative, or superlative.',
 			'morphology.attributes.stem.name' => 'Stem',
 			'morphology.attributes.stem.description' => 'The verb stem (binyan), such as qal, niphal, or piel.',

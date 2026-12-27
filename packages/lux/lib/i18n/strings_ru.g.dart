@@ -977,7 +977,11 @@ class _Translations$biblePlans$ru extends Translations$biblePlans$en {
 	@override String get biblePlanFile => 'Библейский план Lux';
 	@override String importSucceeded({required Object name}) => 'План «${name}» готов к импорту.';
 	@override String get share => 'Поделиться';
-	@override String get shareDescription => 'Поделитесь этим файлом библейского плана с другим приложением или человеком.';
+	@override String get shareDescription => 'Поделитесь этим библейским планом с другим приложением или человеком.';
+	@override String get shareLink => 'Поделиться ссылкой';
+	@override String get shareLinkDescription => 'Поделитесь ссылкой, которая открывает этот план в Lux или в браузере.';
+	@override String get shareFile => 'Поделиться файлом';
+	@override String get shareFileDescription => 'Поделитесь этим файлом библейского плана с другим приложением или человеком.';
 	@override String get download => 'Скачать';
 	@override String get downloadDescription => 'Сохраните этот файл библейского плана на устройстве.';
 	@override String get includeProgress => 'Включить прогресс';
@@ -3938,7 +3942,11 @@ extension on TranslationsRu {
 			'biblePlans.biblePlanFile' => 'Библейский план Lux',
 			'biblePlans.importSucceeded' => ({required Object name}) => 'План «${name}» готов к импорту.',
 			'biblePlans.share' => 'Поделиться',
-			'biblePlans.shareDescription' => 'Поделитесь этим файлом библейского плана с другим приложением или человеком.',
+			'biblePlans.shareDescription' => 'Поделитесь этим библейским планом с другим приложением или человеком.',
+			'biblePlans.shareLink' => 'Поделиться ссылкой',
+			'biblePlans.shareLinkDescription' => 'Поделитесь ссылкой, которая открывает этот план в Lux или в браузере.',
+			'biblePlans.shareFile' => 'Поделиться файлом',
+			'biblePlans.shareFileDescription' => 'Поделитесь этим файлом библейского плана с другим приложением или человеком.',
 			'biblePlans.download' => 'Скачать',
 			'biblePlans.downloadDescription' => 'Сохраните этот файл библейского плана на устройстве.',
 			'biblePlans.includeProgress' => 'Включить прогресс',
@@ -4360,12 +4368,12 @@ extension on TranslationsRu {
 			'morphology.attributes.state.name' => 'Состояние',
 			'morphology.attributes.state.description' => 'Состояние существительного: абсолютное, конструктное или определенное.',
 			'morphology.attributes.tense.name' => 'Время',
+			_ => null,
+		} ?? switch (path) {
 			'morphology.attributes.tense.description' => 'Глагол – время, сочетающее в себе время и вид.',
 			'morphology.attributes.mood.name' => 'Наклонение',
 			'morphology.attributes.mood.description' => 'Как выражается действие, например факт, команда или возможность.',
 			'morphology.attributes.voice.name' => 'Залог',
-			_ => null,
-		} ?? switch (path) {
 			'morphology.attributes.voice.description' => 'Голос: активный, средний или пассивный.',
 			'morphology.attributes.degree.name' => 'Степень',
 			'morphology.attributes.degree.description' => 'Степень прилагательного или наречия: положительная, сравнительная или превосходная степень.',

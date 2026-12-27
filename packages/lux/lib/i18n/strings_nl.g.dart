@@ -973,7 +973,11 @@ class _Translations$biblePlans$nl extends Translations$biblePlans$en {
 	@override String get biblePlanFile => 'Lux-Bijbelleesplan';
 	@override String importSucceeded({required Object name}) => '"${name}" kan worden geïmporteerd.';
 	@override String get share => 'Delen';
-	@override String get shareDescription => 'Deel dit Bijbelleesplanbestand met een andere app of persoon.';
+	@override String get shareDescription => 'Deel dit Bijbelleesplan met een andere app of persoon.';
+	@override String get shareLink => 'Link delen';
+	@override String get shareLinkDescription => 'Deel een link die dit leesplan opent in Lux of op het web.';
+	@override String get shareFile => 'Bestand delen';
+	@override String get shareFileDescription => 'Deel dit Bijbelleesplanbestand met een andere app of persoon.';
 	@override String get download => 'Downloaden';
 	@override String get downloadDescription => 'Sla dit Bijbelleesplanbestand op je apparaat op.';
 	@override String get includeProgress => 'Voortgang meenemen';
@@ -3914,7 +3918,11 @@ extension on TranslationsNl {
 			'biblePlans.biblePlanFile' => 'Lux-Bijbelleesplan',
 			'biblePlans.importSucceeded' => ({required Object name}) => '"${name}" kan worden geïmporteerd.',
 			'biblePlans.share' => 'Delen',
-			'biblePlans.shareDescription' => 'Deel dit Bijbelleesplanbestand met een andere app of persoon.',
+			'biblePlans.shareDescription' => 'Deel dit Bijbelleesplan met een andere app of persoon.',
+			'biblePlans.shareLink' => 'Link delen',
+			'biblePlans.shareLinkDescription' => 'Deel een link die dit leesplan opent in Lux of op het web.',
+			'biblePlans.shareFile' => 'Bestand delen',
+			'biblePlans.shareFileDescription' => 'Deel dit Bijbelleesplanbestand met een andere app of persoon.',
 			'biblePlans.download' => 'Downloaden',
 			'biblePlans.downloadDescription' => 'Sla dit Bijbelleesplanbestand op je apparaat op.',
 			'biblePlans.includeProgress' => 'Voortgang meenemen',
@@ -4336,12 +4344,12 @@ extension on TranslationsNl {
 			'morphology.attributes.state.name' => 'Status',
 			'morphology.attributes.state.description' => 'De status van een zelfstandig naamwoord: absoluut, constructus of bepaald.',
 			'morphology.attributes.tense.name' => 'Tijd',
+			_ => null,
+		} ?? switch (path) {
 			'morphology.attributes.tense.description' => 'De werkwoordstijd, een combinatie van tijd en aspect.',
 			'morphology.attributes.mood.name' => 'Wijs',
 			'morphology.attributes.mood.description' => 'Hoe de handeling wordt uitgedrukt, bijvoorbeeld als feit, bevel of mogelijkheid.',
 			'morphology.attributes.voice.name' => 'Diathese',
-			_ => null,
-		} ?? switch (path) {
 			'morphology.attributes.voice.description' => 'De diathese: actief, medium of passief.',
 			'morphology.attributes.degree.name' => 'Trap',
 			'morphology.attributes.degree.description' => 'De trap van een bijvoeglijk naamwoord of bijwoord: stellend, vergrotend of overtreffend.',

@@ -414,6 +414,9 @@ enum BiblePlanType {
 
   String get assetPath => 'assets/bible_plans/$name.json';
 
+  // Uses the ID because versions up to 1.13.0 don't know the slugs.
+  Uri get shareUri => Uri.https('app.luxbible.app', '/plans/$name');
+
   // The plan's name in website URLs, which must match websites/bible/lib/plans.ts.
   String get slug => switch (this) {
     equipping_godly_women_through_the_bible => 'through-the-bible',

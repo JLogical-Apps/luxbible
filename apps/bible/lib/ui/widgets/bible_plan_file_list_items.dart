@@ -1,6 +1,8 @@
 import 'package:bible/models/bible_plan.dart';
+import 'package:bible/services/analytics_service.dart';
 import 'package:bible/services/bible_plan_file_service.dart';
 import 'package:bible/ui/sheets/bible_plan_export_sheet.dart';
+import 'package:bible/ui/sheets/bible_plan_share_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_file_saver/flutter_file_saver.dart';
 import 'package:lux/i18n.dart';
@@ -29,6 +31,18 @@ class BiblePlanShareListItem extends StatelessWidget {
       final rootContext = context.rootContext;
       context.pop();
 
+      if (BiblePlanType.getById(planId) case final type?) {
+        final method = await BiblePlanShareSheet.show(rootContext, planName: displayName);
+        if (method == null) return;
+
+        if (method == .link) {
+          final result = await SharePlus.instance.share(ShareParams(uri: type.shareUri, sharePositionOrigin: origin));
+          if (result.status != .dismissed) AnalyticsEvent.planLinkShared.log();
+          return;
+        }
+      }
+      if (!rootContext.mounted) return;
+
       final file = await BiblePlanExportSheet.show(
         rootContext,
         title: t.biblePlans.share,
@@ -38,7 +52,7 @@ class BiblePlanShareListItem extends StatelessWidget {
       );
       if (file == null) return;
 
-      await SharePlus.instance.share(
+      final result = await SharePlus.instance.share(
         ShareParams(
           files: [XFile.fromData(BiblePlanFileService.getBytes(file), mimeType: BiblePlanFileService.mimeType)],
           fileNameOverrides: [filename],
@@ -46,6 +60,7 @@ class BiblePlanShareListItem extends StatelessWidget {
           sharePositionOrigin: origin,
         ),
       );
+      if (result.status != .dismissed) AnalyticsEvent.biblePlanFileShared.log();
     },
   );
 }

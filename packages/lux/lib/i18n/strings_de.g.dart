@@ -971,7 +971,11 @@ class _Translations$biblePlans$de extends Translations$biblePlans$en {
 	@override String get biblePlanFile => 'Lux-Leseplan';
 	@override String importSucceeded({required Object name}) => '„${name}“ ist bereit zum Importieren.';
 	@override String get share => 'Teilen';
-	@override String get shareDescription => 'Diese Leseplan-Datei mit einer anderen App oder Person teilen.';
+	@override String get shareDescription => 'Diesen Leseplan mit einer anderen App oder Person teilen.';
+	@override String get shareLink => 'Link teilen';
+	@override String get shareLinkDescription => 'Einen Link teilen, der diesen Plan in Lux oder im Web öffnet.';
+	@override String get shareFile => 'Datei teilen';
+	@override String get shareFileDescription => 'Diese Leseplan-Datei mit einer anderen App oder Person teilen.';
 	@override String get download => 'Herunterladen';
 	@override String get downloadDescription => 'Diese Leseplan-Datei auf deinem Gerät speichern.';
 	@override String get includeProgress => 'Fortschritt einbeziehen';
@@ -3910,7 +3914,11 @@ extension on TranslationsDe {
 			'biblePlans.biblePlanFile' => 'Lux-Leseplan',
 			'biblePlans.importSucceeded' => ({required Object name}) => '„${name}“ ist bereit zum Importieren.',
 			'biblePlans.share' => 'Teilen',
-			'biblePlans.shareDescription' => 'Diese Leseplan-Datei mit einer anderen App oder Person teilen.',
+			'biblePlans.shareDescription' => 'Diesen Leseplan mit einer anderen App oder Person teilen.',
+			'biblePlans.shareLink' => 'Link teilen',
+			'biblePlans.shareLinkDescription' => 'Einen Link teilen, der diesen Plan in Lux oder im Web öffnet.',
+			'biblePlans.shareFile' => 'Datei teilen',
+			'biblePlans.shareFileDescription' => 'Diese Leseplan-Datei mit einer anderen App oder Person teilen.',
 			'biblePlans.download' => 'Herunterladen',
 			'biblePlans.downloadDescription' => 'Diese Leseplan-Datei auf deinem Gerät speichern.',
 			'biblePlans.includeProgress' => 'Fortschritt einbeziehen',
@@ -4334,12 +4342,12 @@ extension on TranslationsDe {
 			'morphology.attributes.tense.name' => 'Tempus',
 			'morphology.attributes.tense.description' => 'Die Zeitform des Verbs, die Zeit und Aspekt verbindet.',
 			'morphology.attributes.mood.name' => 'Modus',
+			_ => null,
+		} ?? switch (path) {
 			'morphology.attributes.mood.description' => 'Wie die Handlung ausgedrückt wird, etwa als Tatsache, Befehl oder Möglichkeit.',
 			'morphology.attributes.voice.name' => 'Diathese',
 			'morphology.attributes.voice.description' => 'Die Diathese: Aktiv, Medium oder Passiv.',
 			'morphology.attributes.degree.name' => 'Steigerung',
-			_ => null,
-		} ?? switch (path) {
 			'morphology.attributes.degree.description' => 'Die Steigerungsstufe eines Adjektivs oder Adverbs: Positiv, Komparativ oder Superlativ.',
 			'morphology.attributes.stem.name' => 'Stamm',
 			'morphology.attributes.stem.description' => 'Der Verbalstamm (Binjan), etwa Qal, Nifal oder Piel.',
