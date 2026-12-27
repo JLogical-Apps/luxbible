@@ -1161,12 +1161,12 @@ class _Translations$whatsNew$de extends Translations$whatsNew$en {
 	@override String get rate => 'Bewerten';
 	@override String get haveIdeas => 'Hast du Feedback oder Ideen?';
 	@override String get discordInvitation => 'Teile sie auf Discord mit uns und anderen, die Lux nutzen.';
-	@override String get adventTitle => 'Leseplan Advent';
-	@override String get adventDescription => 'Lies ab dem 29. November auf Weihnachten zu, mit täglichen Studiennotizen und einer Reflexionsfrage auf Englisch. Zu finden unter Leseplan starten.';
-	@override String get planImprovementsTitle => 'Bessere Lesepläne';
-	@override String get planImprovementsDescription => 'Tage in einem Plan können jetzt Studiennotizen und Reflexionsfragen haben, auch in eigenen Plandateien. Tippe, um mehr zu erfahren.';
-	@override String get polishTitle => 'Flüssiger im Alltag';
-	@override String get polishDescription => 'Die Hörbibel macht genau dort weiter, wo du pausiert hast, und Studienpanels und Lesepläne wurden im Detail verbessert.';
+	@override String get fiveDayPlanTitle => 'Five Day Bible Reading';
+	@override String get fiveDayPlanDescription => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken. Zu finden unter Leseplan starten.';
+	@override String get audioBiblesTitle => 'Mehr Bibeln zum Anhören';
+	@override String get audioBiblesDescription => 'Hoffnung für alle, NIV, NASB95 und Bibeln auf Niederländisch, Rumänisch und Russisch haben jetzt Audio, das Vers für Vers mitläuft.';
+	@override String get newBiblesTitle => 'Neue Bibeln auf Englisch und Französisch';
+	@override String get newBiblesDescription => 'Young\'s Literal Translation und die Louis Segond 1910 sind jetzt verfügbar und funktionieren beide offline.';
 }
 
 // Path: analyticsNotice
@@ -1389,6 +1389,7 @@ class _Translations$planTypes$de extends Translations$planTypes$en {
 	@override String get differentTopics => 'Verschiedene Themen';
 	@override String get newTestamentPsalmsProverbs => 'Neues Testament, Psalmen & Sprüche';
 	@override String get fiveByFiveByFive => '5x5x5 Neues Testament';
+	@override String get fiveDayBibleReading => 'Five Day Bible Reading';
 	@override String get gospelsAndEpistles => 'Evangelien und Briefe';
 	@override String get pentateuchAndHistory => 'Pentateuch und Geschichte Israels';
 	@override String get chroniclesAndProphets => 'Chronik und Propheten';
@@ -1409,6 +1410,7 @@ class _Translations$planTypes$de extends Translations$planTypes$en {
 	@override String get differentTopicsDescription => 'Lies jeden Tag einen anderen Teil der Schrift und entdecke in einem Jahr jedes Buch der Bibel.';
 	@override String get newTestamentPsalmsProverbsDescription => 'Lies im Laufe eines Jahres das Neue Testament zusammen mit Psalmen und Sprüchen.';
 	@override String get fiveByFiveByFiveDescription => 'Lies an fünf Tagen pro Woche ein Kapitel aus dem Neuen Testament, gefolgt von zwei Tagen zum Wiederholen und Nachdenken.';
+	@override String get fiveDayBibleReadingDescription => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, in weitgehend chronologischer Reihenfolge und mit den Evangelien über das Jahr verteilt. Jede Woche endet mit zwei Tagen zum Wiederholen und Nachdenken.';
 	@override String get oldScopeDescription => 'Liest Bücher aus dem Alten Testament.';
 	@override String get newScopeDescription => 'Liest Bücher aus dem Neuen Testament.';
 	@override String get wholeScopeDescription => 'Liest jedes Buch des Alten und Neuen Testaments.';
@@ -4067,12 +4069,12 @@ extension on TranslationsDe {
 			'whatsNew.rate' => 'Bewerten',
 			'whatsNew.haveIdeas' => 'Hast du Feedback oder Ideen?',
 			'whatsNew.discordInvitation' => 'Teile sie auf Discord mit uns und anderen, die Lux nutzen.',
-			'whatsNew.adventTitle' => 'Leseplan Advent',
-			'whatsNew.adventDescription' => 'Lies ab dem 29. November auf Weihnachten zu, mit täglichen Studiennotizen und einer Reflexionsfrage auf Englisch. Zu finden unter Leseplan starten.',
-			'whatsNew.planImprovementsTitle' => 'Bessere Lesepläne',
-			'whatsNew.planImprovementsDescription' => 'Tage in einem Plan können jetzt Studiennotizen und Reflexionsfragen haben, auch in eigenen Plandateien. Tippe, um mehr zu erfahren.',
-			'whatsNew.polishTitle' => 'Flüssiger im Alltag',
-			'whatsNew.polishDescription' => 'Die Hörbibel macht genau dort weiter, wo du pausiert hast, und Studienpanels und Lesepläne wurden im Detail verbessert.',
+			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
+			'whatsNew.fiveDayPlanDescription' => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken. Zu finden unter Leseplan starten.',
+			'whatsNew.audioBiblesTitle' => 'Mehr Bibeln zum Anhören',
+			'whatsNew.audioBiblesDescription' => 'Hoffnung für alle, NIV, NASB95 und Bibeln auf Niederländisch, Rumänisch und Russisch haben jetzt Audio, das Vers für Vers mitläuft.',
+			'whatsNew.newBiblesTitle' => 'Neue Bibeln auf Englisch und Französisch',
+			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation und die Louis Segond 1910 sind jetzt verfügbar und funktionieren beide offline.',
 			'analyticsNotice.title' => 'Ein Hinweis zu anonymen Analysen',
 			'analyticsNotice.description' => 'Lux verwendet jetzt anonyme Analysen und Absturzberichte, um zu verstehen, welche Funktionen genutzt werden, und die Zuverlässigkeit zu verbessern.\n\nDiese Berichte enthalten niemals deine Notizen, Namen von Leseplänen oder Lesedetails, Suchbegriffe oder andere private Inhalte und sind nicht mit einem Konto verknüpft.\n\nWenn du Lux weiter nutzt, stimmst du der Übermittlung dieser Informationen zu.',
 			'renamedBiblePlansNotice.title' => 'Lesepläne wurden aktualisiert',
@@ -4160,6 +4162,7 @@ extension on TranslationsDe {
 			'planTypes.differentTopics' => 'Verschiedene Themen',
 			'planTypes.newTestamentPsalmsProverbs' => 'Neues Testament, Psalmen & Sprüche',
 			'planTypes.fiveByFiveByFive' => '5x5x5 Neues Testament',
+			'planTypes.fiveDayBibleReading' => 'Five Day Bible Reading',
 			'planTypes.gospelsAndEpistles' => 'Evangelien und Briefe',
 			'planTypes.pentateuchAndHistory' => 'Pentateuch und Geschichte Israels',
 			'planTypes.chroniclesAndProphets' => 'Chronik und Propheten',
@@ -4180,6 +4183,7 @@ extension on TranslationsDe {
 			'planTypes.differentTopicsDescription' => 'Lies jeden Tag einen anderen Teil der Schrift und entdecke in einem Jahr jedes Buch der Bibel.',
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Lies im Laufe eines Jahres das Neue Testament zusammen mit Psalmen und Sprüchen.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Lies an fünf Tagen pro Woche ein Kapitel aus dem Neuen Testament, gefolgt von zwei Tagen zum Wiederholen und Nachdenken.',
+			'planTypes.fiveDayBibleReadingDescription' => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, in weitgehend chronologischer Reihenfolge und mit den Evangelien über das Jahr verteilt. Jede Woche endet mit zwei Tagen zum Wiederholen und Nachdenken.',
 			'planTypes.oldScopeDescription' => 'Liest Bücher aus dem Alten Testament.',
 			'planTypes.newScopeDescription' => 'Liest Bücher aus dem Neuen Testament.',
 			'planTypes.wholeScopeDescription' => 'Liest jedes Buch des Alten und Neuen Testaments.',
@@ -4316,10 +4320,10 @@ extension on TranslationsDe {
 			'morphology.types.article.examples' => 'der König|der Herr',
 			'morphology.types.conjunction.name' => 'Konjunktion',
 			'morphology.types.conjunction.description' => 'Ein Wort, das andere Wörter oder Sätze verbindet.',
-			'morphology.types.conjunction.examples' => 'und|aber|denn',
-			'morphology.types.preposition.name' => 'Präposition',
 			_ => null,
 		} ?? switch (path) {
+			'morphology.types.conjunction.examples' => 'und|aber|denn',
+			'morphology.types.preposition.name' => 'Präposition',
 			'morphology.types.preposition.description' => 'Setzt ein Substantiv oder Pronomen in Beziehung zu anderen Wörtern.',
 			'morphology.types.preposition.examples' => 'in|zu|mit',
 			'morphology.types.adverb.name' => 'Adverb',

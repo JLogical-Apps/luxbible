@@ -2650,23 +2650,23 @@ class Translations$whatsNew$en {
 	/// en: 'Share them with us and others using Lux on Discord.'
 	String get discordInvitation => 'Share them with us and others using Lux on Discord.';
 
-	/// en: 'Advent Plan'
-	String get adventTitle => 'Advent Plan';
+	/// en: 'Five Day Bible Reading'
+	String get fiveDayPlanTitle => 'Five Day Bible Reading';
 
-	/// en: 'Read toward Christmas from November 29, with daily study notes and a reflection question. Find it in Start A Bible Plan.'
-	String get adventDescription => 'Read toward Christmas from November 29, with daily study notes and a reflection question. Find it in Start A Bible Plan.';
+	/// en: 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.'
+	String get fiveDayPlanDescription => 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.';
 
-	/// en: 'Plan Improvements'
-	String get planImprovementsTitle => 'Plan Improvements';
+	/// en: 'More Bibles To Listen To'
+	String get audioBiblesTitle => 'More Bibles To Listen To';
 
-	/// en: 'Plan days can now have study notes and reflection questions, including in your own plan files. Tap to learn more.'
-	String get planImprovementsDescription => 'Plan days can now have study notes and reflection questions, including in your own plan files. Tap to learn more.';
+	/// en: 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.'
+	String get audioBiblesDescription => 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.';
 
-	/// en: 'Smoother Everyday Use'
-	String get polishTitle => 'Smoother Everyday Use';
+	/// en: 'New English & French Bibles'
+	String get newBiblesTitle => 'New English & French Bibles';
 
-	/// en: 'The Audio Bible resumes exactly where you paused, and study panels and plans got smaller improvements throughout.'
-	String get polishDescription => 'The Audio Bible resumes exactly where you paused, and study panels and plans got smaller improvements throughout.';
+	/// en: 'Young's Literal Translation and the Louis Segond 1910 are now available, and both work offline.'
+	String get newBiblesDescription => 'Young\'s Literal Translation and the Louis Segond 1910 are now available, and both work offline.';
 }
 
 // Path: analyticsNotice
@@ -3064,6 +3064,9 @@ class Translations$planTypes$en {
 	/// en: '5x5x5 New Testament'
 	String get fiveByFiveByFive => '5x5x5 New Testament';
 
+	/// en: 'Five Day Bible Reading'
+	String get fiveDayBibleReading => 'Five Day Bible Reading';
+
 	/// en: 'Gospel and Epistles'
 	String get gospelsAndEpistles => 'Gospel and Epistles';
 
@@ -3123,6 +3126,9 @@ class Translations$planTypes$en {
 
 	/// en: 'Read one New Testament chapter a day, five days a week, followed by two days to review and reflect.'
 	String get fiveByFiveByFiveDescription => 'Read one New Testament chapter a day, five days a week, followed by two days to review and reflect.';
+
+	/// en: 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.'
+	String get fiveDayBibleReadingDescription => 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.';
 
 	/// en: 'Reads from books in the Old Testament.'
 	String get oldScopeDescription => 'Reads from books in the Old Testament.';
@@ -6730,12 +6736,12 @@ extension on Translations {
 			'whatsNew.rate' => 'Rate',
 			'whatsNew.haveIdeas' => 'Have feedback or ideas?',
 			'whatsNew.discordInvitation' => 'Share them with us and others using Lux on Discord.',
-			'whatsNew.adventTitle' => 'Advent Plan',
-			'whatsNew.adventDescription' => 'Read toward Christmas from November 29, with daily study notes and a reflection question. Find it in Start A Bible Plan.',
-			'whatsNew.planImprovementsTitle' => 'Plan Improvements',
-			'whatsNew.planImprovementsDescription' => 'Plan days can now have study notes and reflection questions, including in your own plan files. Tap to learn more.',
-			'whatsNew.polishTitle' => 'Smoother Everyday Use',
-			'whatsNew.polishDescription' => 'The Audio Bible resumes exactly where you paused, and study panels and plans got smaller improvements throughout.',
+			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
+			'whatsNew.fiveDayPlanDescription' => 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.',
+			'whatsNew.audioBiblesTitle' => 'More Bibles To Listen To',
+			'whatsNew.audioBiblesDescription' => 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.',
+			'whatsNew.newBiblesTitle' => 'New English & French Bibles',
+			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation and the Louis Segond 1910 are now available, and both work offline.',
 			'analyticsNotice.title' => 'A Note About Anonymous Analytics',
 			'analyticsNotice.description' => 'Lux now uses anonymous analytics and crash reports to understand which features are used and improve reliability.\n\nThese reports never include your notes, Bible plan names or reading details, search terms, or other private content, and they are not linked to an account.\n\nBy continuing to use Lux, you agree to this information being sent.',
 			'renamedBiblePlansNotice.title' => 'Bible Plans Have Updated',
@@ -6823,6 +6829,7 @@ extension on Translations {
 			'planTypes.differentTopics' => 'Different Topics',
 			'planTypes.newTestamentPsalmsProverbs' => 'New Testament, Psalms & Proverbs',
 			'planTypes.fiveByFiveByFive' => '5x5x5 New Testament',
+			'planTypes.fiveDayBibleReading' => 'Five Day Bible Reading',
 			'planTypes.gospelsAndEpistles' => 'Gospel and Epistles',
 			'planTypes.pentateuchAndHistory' => 'Pentateuch and History of Israel',
 			'planTypes.chroniclesAndProphets' => 'Chronicles and Prophets',
@@ -6843,6 +6850,7 @@ extension on Translations {
 			'planTypes.differentTopicsDescription' => 'Rotate through a different section of Scripture each day, exploring every book of the Bible over a year.',
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Read the New Testament alongside Psalms and Proverbs over the course of a year.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Read one New Testament chapter a day, five days a week, followed by two days to review and reflect.',
+			'planTypes.fiveDayBibleReadingDescription' => 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.',
 			'planTypes.oldScopeDescription' => 'Reads from books in the Old Testament.',
 			'planTypes.newScopeDescription' => 'Reads from books in the New Testament.',
 			'planTypes.wholeScopeDescription' => 'Reads every book in the Old and New Testaments.',
@@ -6979,10 +6987,10 @@ extension on Translations {
 			'morphology.types.article.examples' => 'the king|the Lord',
 			'morphology.types.conjunction.name' => 'Conjunction',
 			'morphology.types.conjunction.description' => 'A word that joins other words or clauses.',
-			'morphology.types.conjunction.examples' => 'and|but|for',
-			'morphology.types.preposition.name' => 'Preposition',
 			_ => null,
 		} ?? switch (path) {
+			'morphology.types.conjunction.examples' => 'and|but|for',
+			'morphology.types.preposition.name' => 'Preposition',
 			'morphology.types.preposition.description' => 'Relates a noun or pronoun to other words.',
 			'morphology.types.preposition.examples' => 'in|to|with',
 			'morphology.types.adverb.name' => 'Adverb',

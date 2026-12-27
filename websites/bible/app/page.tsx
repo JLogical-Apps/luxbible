@@ -2,8 +2,6 @@ import { IconBrandDiscordFilled } from '@tabler/icons-react';
 import { Metadata } from 'next';
 import Image from 'next/image';
 
-import AdventFeature from '@/components/blocks/AdventFeature';
-import AdventSeasonGate from '@/components/blocks/AdventSeasonGate';
 import AppStoreScreenshots from '@/components/blocks/AppStoreScreenshots';
 import CtaButton from '@/components/blocks/CtaButton';
 import DownloadCtaButton from '@/components/blocks/DownloadCtaButton';
@@ -11,14 +9,10 @@ import DownloadSection from '@/components/blocks/DownloadSection';
 import FeatureShowcase from '@/components/blocks/FeatureShowcase';
 import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import Testimonials from '@/components/blocks/Testimonials';
-import UpcomingAdventProvider from '@/components/blocks/UpcomingAdventProvider';
 import Page from '@/components/layout/Page';
 import Section from '@/components/layout/Section';
 import { lightButtonVars } from '@/lib/palettes';
 import { site } from '@/lib/site';
-
-// Keeps the seasonal Advent feature current without a redeploy.
-export const revalidate = 86400;
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -78,12 +72,6 @@ export default function HomePage() {
           />
         </div>
       </Section>
-
-      <UpcomingAdventProvider>
-        <AdventSeasonGate>
-          <AdventFeature />
-        </AdventSeasonGate>
-      </UpcomingAdventProvider>
 
       <Section
         id="built-for-readers"

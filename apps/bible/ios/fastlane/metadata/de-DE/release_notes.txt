@@ -1,2 +1,4 @@
-• Neu auf Niederländisch: die OpenVertaling (OV), die Statenvertaling in heutigem Niederländisch. Sie funktioniert offline, mit Abschnittsüberschriften und den Worten Jesu in Rot in den Evangelien.
-• Fehlerbehebungen und kleine Verbesserungen.
+• Five Day Bible Reading: ein neuer Leseplan, der dich in einem Jahr durch die ganze Bibel führt, fünf Tage pro Woche, in weitgehend chronologischer Reihenfolge und mit den Evangelien über das Jahr verteilt. Jede Woche endet mit zwei Tagen zum Wiederholen und Nachdenken. Zu finden unter Leseplan starten.
+• Mehr Bibeln zum Anhören: Hoffnung für alle, NIV, NASB95, Het Boek (Niederländisch), Noua Traducere Românească (Rumänisch) und Новый русский перевод (Russisch) haben jetzt Audio. Lux folgt beim Hören Vers für Vers mit, auch in Leseplänen. Für Audio brauchst du eine Internetverbindung.
+• Neu auf Englisch: Young's Literal Translation (YLT), offline verfügbar, mit Abschnittsüberschriften aus der Berean Standard Bible.
+• Neu auf Französisch: die Louis Segond 1910 (LSG), offline verfügbar, mit Abschnittsüberschriften und den Worten Jesu in Rot.

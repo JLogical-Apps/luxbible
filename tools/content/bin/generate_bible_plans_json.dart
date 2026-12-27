@@ -13,9 +13,9 @@ void main() {
         BiblePlan(
           name: type == .esv_literary_study_bible ? 'Literary Study' : (raw['name'] as String).trim(),
           days: (raw['data2'] as List).map((day) {
-            final references = (day as List)
+            final selections = (day as List)
                 .cast<String>()
-                .expand(
+                .map(
                   (passage) => VerseSelection.parse(
                     passage,
                     bookToName: {
@@ -28,10 +28,17 @@ void main() {
                       .john3: '3 Joh',
                       .jude: 'Jud',
                     },
-                  ).references,
+                  ),
                 )
                 .toList();
-            return BiblePlanDay(passages: VerseSelection.fromReferences(references).splitByChapter());
+            return BiblePlanDay(
+              // The publisher asks for its readings to stay in the printed order.
+              passages: type == .five_day_bible_reading
+                  ? selections.expand((selection) => selection.splitByChapter()).toList()
+                  : VerseSelection.fromReferences(
+                      selections.expand((selection) => selection.references).toList(),
+                    ).splitByChapter(),
+            );
           }).toList(),
         ).toJson(),
       ),

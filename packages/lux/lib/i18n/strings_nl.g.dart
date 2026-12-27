@@ -1163,12 +1163,12 @@ class _Translations$whatsNew$nl extends Translations$whatsNew$en {
 	@override String get rate => 'Beoordelen';
 	@override String get haveIdeas => 'Heb je feedback of ideeën?';
 	@override String get discordInvitation => 'Deel ze op Discord met ons en anderen die Lux gebruiken.';
-	@override String get adventTitle => 'Leesplan Advent';
-	@override String get adventDescription => 'Leef vanaf 29 november toe naar Kerst, met dagelijkse studienotities en een reflectievraag in het Engels. Te vinden onder Een Bijbelleesplan starten.';
-	@override String get planImprovementsTitle => 'Verbeterde leesplannen';
-	@override String get planImprovementsDescription => 'Dagen in een plan kunnen nu studienotities en reflectievragen hebben, ook in je eigen planbestanden. Tik voor meer informatie.';
-	@override String get polishTitle => 'Soepeler in gebruik';
-	@override String get polishDescription => 'Bijbelaudio gaat verder precies waar je pauzeerde, en studiepanelen en leesplannen zijn op kleine punten verbeterd.';
+	@override String get fiveDayPlanTitle => 'Five Day Bible Reading';
+	@override String get fiveDayPlanDescription => 'Lees de hele Bijbel in een jaar, vijf dagen per week, met twee dagen om terug te kijken en te overdenken. Te vinden onder Een Bijbelleesplan starten.';
+	@override String get audioBiblesTitle => 'Meer Bijbels om te beluisteren';
+	@override String get audioBiblesDescription => 'Het Boek, de NIV, NASB95 en Bijbels in het Duits, Roemeens en Russisch hebben nu audio die vers voor vers meeloopt.';
+	@override String get newBiblesTitle => 'Nieuwe Engelse en Franse Bijbels';
+	@override String get newBiblesDescription => 'Young\'s Literal Translation en de Louis Segond 1910 zijn nu beschikbaar en werken allebei offline.';
 }
 
 // Path: analyticsNotice
@@ -1391,6 +1391,7 @@ class _Translations$planTypes$nl extends Translations$planTypes$en {
 	@override String get differentTopics => 'Verschillende onderwerpen';
 	@override String get newTestamentPsalmsProverbs => 'Nieuwe Testament, Psalmen en Spreuken';
 	@override String get fiveByFiveByFive => '5x5x5 Nieuwe Testament';
+	@override String get fiveDayBibleReading => 'Five Day Bible Reading';
 	@override String get gospelsAndEpistles => 'Evangeliën en brieven';
 	@override String get pentateuchAndHistory => 'Pentateuch en geschiedenis van Israël';
 	@override String get chroniclesAndProphets => 'Kronieken en profeten';
@@ -1411,6 +1412,7 @@ class _Translations$planTypes$nl extends Translations$planTypes$en {
 	@override String get differentTopicsDescription => 'Lees elke dag een ander gedeelte van de Bijbel en verken in één jaar elk Bijbelboek.';
 	@override String get newTestamentPsalmsProverbsDescription => 'Lees in één jaar het Nieuwe Testament naast Psalmen en Spreuken.';
 	@override String get fiveByFiveByFiveDescription => 'Lees vijf dagen per week één hoofdstuk uit het Nieuwe Testament, gevolgd door twee dagen om terug te kijken en te overdenken.';
+	@override String get fiveDayBibleReadingDescription => 'Lees de hele Bijbel in één jaar, vijf dagen per week, in grotendeels chronologische volgorde en met de evangeliën verspreid over het jaar. Elke week eindigt met twee dagen om terug te kijken en te overdenken.';
 	@override String get oldScopeDescription => 'Leest uit boeken van het Oude Testament.';
 	@override String get newScopeDescription => 'Leest uit boeken van het Nieuwe Testament.';
 	@override String get wholeScopeDescription => 'Leest elk boek in het Oude en Nieuwe Testament.';
@@ -4071,12 +4073,12 @@ extension on TranslationsNl {
 			'whatsNew.rate' => 'Beoordelen',
 			'whatsNew.haveIdeas' => 'Heb je feedback of ideeën?',
 			'whatsNew.discordInvitation' => 'Deel ze op Discord met ons en anderen die Lux gebruiken.',
-			'whatsNew.adventTitle' => 'Leesplan Advent',
-			'whatsNew.adventDescription' => 'Leef vanaf 29 november toe naar Kerst, met dagelijkse studienotities en een reflectievraag in het Engels. Te vinden onder Een Bijbelleesplan starten.',
-			'whatsNew.planImprovementsTitle' => 'Verbeterde leesplannen',
-			'whatsNew.planImprovementsDescription' => 'Dagen in een plan kunnen nu studienotities en reflectievragen hebben, ook in je eigen planbestanden. Tik voor meer informatie.',
-			'whatsNew.polishTitle' => 'Soepeler in gebruik',
-			'whatsNew.polishDescription' => 'Bijbelaudio gaat verder precies waar je pauzeerde, en studiepanelen en leesplannen zijn op kleine punten verbeterd.',
+			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
+			'whatsNew.fiveDayPlanDescription' => 'Lees de hele Bijbel in een jaar, vijf dagen per week, met twee dagen om terug te kijken en te overdenken. Te vinden onder Een Bijbelleesplan starten.',
+			'whatsNew.audioBiblesTitle' => 'Meer Bijbels om te beluisteren',
+			'whatsNew.audioBiblesDescription' => 'Het Boek, de NIV, NASB95 en Bijbels in het Duits, Roemeens en Russisch hebben nu audio die vers voor vers meeloopt.',
+			'whatsNew.newBiblesTitle' => 'Nieuwe Engelse en Franse Bijbels',
+			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation en de Louis Segond 1910 zijn nu beschikbaar en werken allebei offline.',
 			'analyticsNotice.title' => 'Een opmerking over anonieme statistieken',
 			'analyticsNotice.description' => 'Lux gebruikt nu anonieme gebruiksstatistieken en crashrapporten om te begrijpen welke functies worden gebruikt en de betrouwbaarheid te verbeteren. Deze rapporten bevatten nooit je notities, namen of leesdetails van Bijbelplannen, zoektermen of andere privé-inhoud en zijn niet gekoppeld aan een account. Door Lux te blijven gebruiken, ga je ermee akkoord dat deze informatie wordt verzonden.',
 			'renamedBiblePlansNotice.title' => 'Bijbelplannen zijn bijgewerkt',
@@ -4164,6 +4166,7 @@ extension on TranslationsNl {
 			'planTypes.differentTopics' => 'Verschillende onderwerpen',
 			'planTypes.newTestamentPsalmsProverbs' => 'Nieuwe Testament, Psalmen en Spreuken',
 			'planTypes.fiveByFiveByFive' => '5x5x5 Nieuwe Testament',
+			'planTypes.fiveDayBibleReading' => 'Five Day Bible Reading',
 			'planTypes.gospelsAndEpistles' => 'Evangeliën en brieven',
 			'planTypes.pentateuchAndHistory' => 'Pentateuch en geschiedenis van Israël',
 			'planTypes.chroniclesAndProphets' => 'Kronieken en profeten',
@@ -4184,6 +4187,7 @@ extension on TranslationsNl {
 			'planTypes.differentTopicsDescription' => 'Lees elke dag een ander gedeelte van de Bijbel en verken in één jaar elk Bijbelboek.',
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Lees in één jaar het Nieuwe Testament naast Psalmen en Spreuken.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Lees vijf dagen per week één hoofdstuk uit het Nieuwe Testament, gevolgd door twee dagen om terug te kijken en te overdenken.',
+			'planTypes.fiveDayBibleReadingDescription' => 'Lees de hele Bijbel in één jaar, vijf dagen per week, in grotendeels chronologische volgorde en met de evangeliën verspreid over het jaar. Elke week eindigt met twee dagen om terug te kijken en te overdenken.',
 			'planTypes.oldScopeDescription' => 'Leest uit boeken van het Oude Testament.',
 			'planTypes.newScopeDescription' => 'Leest uit boeken van het Nieuwe Testament.',
 			'planTypes.wholeScopeDescription' => 'Leest elk boek in het Oude en Nieuwe Testament.',
@@ -4318,10 +4322,10 @@ extension on TranslationsNl {
 			'morphology.types.article.name' => 'Lidwoord',
 			'morphology.types.article.description' => 'Een bepaald lidwoord, "de" of "het".',
 			'morphology.types.article.examples' => 'de koning|de Heer',
-			'morphology.types.conjunction.name' => 'Voegwoord',
-			'morphology.types.conjunction.description' => 'Een woord dat andere woorden of zinnen verbindt.',
 			_ => null,
 		} ?? switch (path) {
+			'morphology.types.conjunction.name' => 'Voegwoord',
+			'morphology.types.conjunction.description' => 'Een woord dat andere woorden of zinnen verbindt.',
 			'morphology.types.conjunction.examples' => 'en|maar|want',
 			'morphology.types.preposition.name' => 'Voorzetsel',
 			'morphology.types.preposition.description' => 'Verbindt een zelfstandig naamwoord of voornaamwoord met andere woorden.',

@@ -393,6 +393,7 @@ enum BiblePlanType {
   equipping_godly_women_through_the_bible,
   esv_through_the_bible,
   one_year_chronological,
+  five_day_bible_reading,
   heartlight_ot_and_nt,
   esv_every_day_in_word,
   mcheyne,
@@ -414,6 +415,7 @@ enum BiblePlanType {
     equipping_godly_women_through_the_bible => t.planTypes.throughTheBible,
     esv_through_the_bible => t.planTypes.oldAndNewTestament,
     one_year_chronological => t.planTypes.chronological,
+    five_day_bible_reading => t.planTypes.fiveDayBibleReading,
     heartlight_ot_and_nt => t.planTypes.historicallyBlended,
     esv_every_day_in_word => t.planTypes.everyDayInTheWord,
     mcheyne => t.planTypes.mcheyne,
@@ -432,6 +434,7 @@ enum BiblePlanType {
     equipping_godly_women_through_the_bible => t.planTypes.throughTheBibleDescription,
     mcheyne => t.planTypes.mcheyneDescription,
     one_year_chronological => t.planTypes.chronologicalDescription,
+    five_day_bible_reading => t.planTypes.fiveDayBibleReadingDescription,
     esv_through_the_bible => t.planTypes.oldAndNewTestamentDescription,
     esv_gospels_and_epistles => t.planTypes.gospelsAndEpistlesDescription,
     esv_every_day_in_word => t.planTypes.everyDayInTheWordDescription,
@@ -453,6 +456,10 @@ enum BiblePlanType {
     ),
     mcheyne => null,
     one_year_chronological => BiblePlanSource(name: 'Tyndale', link: 'https://www.oneyearbibleonline.com'),
+    five_day_bible_reading => BiblePlanSource(
+      name: 'Five Day Bible Reading',
+      link: 'https://www.fivedaybiblereading.com/',
+    ),
     esv_through_the_bible ||
     esv_every_day_in_word ||
     esv_literary_study_bible ||

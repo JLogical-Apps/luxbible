@@ -1183,12 +1183,12 @@ class _Translations$whatsNew$ru extends Translations$whatsNew$en {
 	@override String get rate => 'Оценить';
 	@override String get haveIdeas => 'Есть отзывы или идеи?';
 	@override String get discordInvitation => 'Поделитесь ими с нами и другими пользователями Lux в Discord.';
-	@override String get adventTitle => 'План «Адвент»';
-	@override String get adventDescription => 'Готовьтесь к Рождеству с 29 ноября: ежедневные учебные заметки и вопрос для размышления на английском. Ищите его в разделе «Начните библейский план».';
-	@override String get planImprovementsTitle => 'Улучшенные планы';
-	@override String get planImprovementsDescription => 'У дней плана теперь могут быть учебные заметки и вопросы для размышления, в том числе в ваших файлах планов. Нажмите, чтобы узнать больше.';
-	@override String get polishTitle => 'Удобнее каждый день';
-	@override String get polishDescription => 'Аудио Библия продолжает ровно с того места, где вы остановились, а учебные панели и планы стали удобнее в мелочах.';
+	@override String get fiveDayPlanTitle => 'Five Day Bible Reading';
+	@override String get fiveDayPlanDescription => 'Прочитайте всю Библию за год, пять дней в неделю, с двумя днями для повторения и размышления. Ищите его в разделе «Начните библейский план».';
+	@override String get audioBiblesTitle => 'Больше Библий с аудио';
+	@override String get audioBiblesDescription => 'Теперь можно слушать NRT, NIV, NASB95 и Библии на нидерландском, немецком и румынском, следя за текстом стих за стихом.';
+	@override String get newBiblesTitle => 'Новые Библии на английском и французском';
+	@override String get newBiblesDescription => 'Young\'s Literal Translation и Louis Segond 1910 теперь доступны, и обе работают офлайн.';
 }
 
 // Path: analyticsNotice
@@ -1411,6 +1411,7 @@ class _Translations$planTypes$ru extends Translations$planTypes$en {
 	@override String get differentTopics => 'Разные темы';
 	@override String get newTestamentPsalmsProverbs => 'Новый Завет, Псалмы и Притчи';
 	@override String get fiveByFiveByFive => '5x5x5 Новый Завет';
+	@override String get fiveDayBibleReading => 'Five Day Bible Reading';
 	@override String get gospelsAndEpistles => 'Евангелие и послания';
 	@override String get pentateuchAndHistory => 'Пятикнижие и история Израиля';
 	@override String get chroniclesAndProphets => 'Летописи и Пророки';
@@ -1431,6 +1432,7 @@ class _Translations$planTypes$ru extends Translations$planTypes$en {
 	@override String get differentTopicsDescription => 'Каждый день просматривайте разные разделы Священного Писания, исследуя каждую книгу Библии в течение года.';
 	@override String get newTestamentPsalmsProverbsDescription => 'Читайте Новый Завет вместе с Псалмами и Притчами в течение года.';
 	@override String get fiveByFiveByFiveDescription => 'Читайте по одной главе Нового Завета в день, пять дней в неделю, а затем два дня для повторения и размышления.';
+	@override String get fiveDayBibleReadingDescription => 'Прочитайте всю Библию за год, пять дней в неделю, в основном в хронологическом порядке, с Евангелиями, распределёнными по всему году. Каждая неделя завершается двумя днями для повторения и размышления.';
 	@override String get oldScopeDescription => 'Читает книги Ветхого Завета.';
 	@override String get newScopeDescription => 'Читает книги Нового Завета.';
 	@override String get wholeScopeDescription => 'Читает все книги Ветхого и Нового Заветов.';
@@ -4095,12 +4097,12 @@ extension on TranslationsRu {
 			'whatsNew.rate' => 'Оценить',
 			'whatsNew.haveIdeas' => 'Есть отзывы или идеи?',
 			'whatsNew.discordInvitation' => 'Поделитесь ими с нами и другими пользователями Lux в Discord.',
-			'whatsNew.adventTitle' => 'План «Адвент»',
-			'whatsNew.adventDescription' => 'Готовьтесь к Рождеству с 29 ноября: ежедневные учебные заметки и вопрос для размышления на английском. Ищите его в разделе «Начните библейский план».',
-			'whatsNew.planImprovementsTitle' => 'Улучшенные планы',
-			'whatsNew.planImprovementsDescription' => 'У дней плана теперь могут быть учебные заметки и вопросы для размышления, в том числе в ваших файлах планов. Нажмите, чтобы узнать больше.',
-			'whatsNew.polishTitle' => 'Удобнее каждый день',
-			'whatsNew.polishDescription' => 'Аудио Библия продолжает ровно с того места, где вы остановились, а учебные панели и планы стали удобнее в мелочах.',
+			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
+			'whatsNew.fiveDayPlanDescription' => 'Прочитайте всю Библию за год, пять дней в неделю, с двумя днями для повторения и размышления. Ищите его в разделе «Начните библейский план».',
+			'whatsNew.audioBiblesTitle' => 'Больше Библий с аудио',
+			'whatsNew.audioBiblesDescription' => 'Теперь можно слушать NRT, NIV, NASB95 и Библии на нидерландском, немецком и румынском, следя за текстом стих за стихом.',
+			'whatsNew.newBiblesTitle' => 'Новые Библии на английском и французском',
+			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation и Louis Segond 1910 теперь доступны, и обе работают офлайн.',
 			'analyticsNotice.title' => 'Об анонимной аналитике',
 			'analyticsNotice.description' => 'Lux теперь использует анонимную аналитику и отчёты о сбоях, чтобы понимать, какие функции востребованы, и повышать надёжность. Эти отчёты никогда не содержат ваши заметки, названия планов чтения или сведения о ходе чтения, поисковые запросы либо другой личный контент и не связаны с учётной записью. Продолжая пользоваться Lux, вы соглашаетесь на отправку этой информации.',
 			'renamedBiblePlansNotice.title' => 'Планы чтения Библии обновлены',
@@ -4188,6 +4190,7 @@ extension on TranslationsRu {
 			'planTypes.differentTopics' => 'Разные темы',
 			'planTypes.newTestamentPsalmsProverbs' => 'Новый Завет, Псалмы и Притчи',
 			'planTypes.fiveByFiveByFive' => '5x5x5 Новый Завет',
+			'planTypes.fiveDayBibleReading' => 'Five Day Bible Reading',
 			'planTypes.gospelsAndEpistles' => 'Евангелие и послания',
 			'planTypes.pentateuchAndHistory' => 'Пятикнижие и история Израиля',
 			'planTypes.chroniclesAndProphets' => 'Летописи и Пророки',
@@ -4208,6 +4211,7 @@ extension on TranslationsRu {
 			'planTypes.differentTopicsDescription' => 'Каждый день просматривайте разные разделы Священного Писания, исследуя каждую книгу Библии в течение года.',
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Читайте Новый Завет вместе с Псалмами и Притчами в течение года.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Читайте по одной главе Нового Завета в день, пять дней в неделю, а затем два дня для повторения и размышления.',
+			'planTypes.fiveDayBibleReadingDescription' => 'Прочитайте всю Библию за год, пять дней в неделю, в основном в хронологическом порядке, с Евангелиями, распределёнными по всему году. Каждая неделя завершается двумя днями для повторения и размышления.',
 			'planTypes.oldScopeDescription' => 'Читает книги Ветхого Завета.',
 			'planTypes.newScopeDescription' => 'Читает книги Нового Завета.',
 			'planTypes.wholeScopeDescription' => 'Читает все книги Ветхого и Нового Заветов.',
@@ -4342,10 +4346,10 @@ extension on TranslationsRu {
 			'morphology.types.article.name' => 'Артикль',
 			'morphology.types.article.description' => 'Определенный артикль «the».',
 			'morphology.types.article.examples' => 'король | Господь',
-			'morphology.types.conjunction.name' => 'Союз',
-			'morphology.types.conjunction.description' => 'Слово, которое объединяет другие слова или предложения.',
 			_ => null,
 		} ?? switch (path) {
+			'morphology.types.conjunction.name' => 'Союз',
+			'morphology.types.conjunction.description' => 'Слово, которое объединяет другие слова или предложения.',
 			'morphology.types.conjunction.examples' => 'и|но|для',
 			'morphology.types.preposition.name' => 'Предлог',
 			'morphology.types.preposition.description' => 'Связывает существительное или местоимение с другими словами.',
