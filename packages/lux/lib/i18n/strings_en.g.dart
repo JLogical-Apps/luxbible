@@ -111,6 +111,7 @@ class Translations with BaseTranslations<AppLocale, Translations> {
 	late final Translations$errors$en errors = Translations$errors$en.internal(_root);
 	late final Translations$morphology$en morphology = Translations$morphology$en.internal(_root);
 	late final Translations$settings$en settings = Translations$settings$en.internal(_root);
+	late final Translations$userData$en userData = Translations$userData$en.internal(_root);
 }
 
 // Path: languages
@@ -3710,6 +3711,105 @@ class Translations$settings$en {
 
 	/// en: 'Drag to set the order resources appear in Linked Resources and the Resources menu.'
 	String get resourceOrderDescription => 'Drag to set the order resources appear in Linked Resources and the Resources menu.';
+}
+
+// Path: userData
+class Translations$userData$en {
+	Translations$userData$en.internal(this._root);
+
+	final Translations _root; // ignore: unused_field
+
+	// Translations
+
+	/// en: 'Your Data'
+	String get title => 'Your Data';
+
+	/// en: 'Export Data'
+	String get exportData => 'Export Data';
+
+	/// en: 'Save a copy of everything in Lux.'
+	String get exportDescription => 'Save a copy of everything in Lux.';
+
+	/// en: 'Import Data'
+	String get importData => 'Import Data';
+
+	/// en: 'Replace everything with an exported copy.'
+	String get importDescription => 'Replace everything with an exported copy.';
+
+	/// en: 'Delete All Data'
+	String get deleteAllData => 'Delete All Data';
+
+	/// en: 'Erase everything and start fresh.'
+	String get deleteDescription => 'Erase everything and start fresh.';
+
+	/// en: 'This file includes your notes, and anyone who has it can read them.'
+	String get exportNotice => 'This file includes your notes, and anyone who has it can read them.';
+
+	/// en: 'Share'
+	String get share => 'Share';
+
+	/// en: 'Send it to another app or device.'
+	String get shareDescription => 'Send it to another app or device.';
+
+	/// en: 'Download'
+	String get download => 'Download';
+
+	/// en: 'Save it to your device.'
+	String get downloadDescription => 'Save it to your device.';
+
+	/// en: 'Everything in Lux on this device will be deleted and replaced. This can't be undone.'
+	String get importWarning => 'Everything in Lux on this device will be deleted and replaced. This can\'t be undone.';
+
+	/// en: 'Will Be Deleted'
+	String get willBeDeleted => 'Will Be Deleted';
+
+	/// en: 'Will Be Imported'
+	String get willBeImported => 'Will Be Imported';
+
+	/// en: 'Replace Everything'
+	String get replaceEverything => 'Replace Everything';
+
+	/// en: 'Export Current Data First'
+	String get exportCurrentFirst => 'Export Current Data First';
+
+	/// en: 'Your data has been imported.'
+	String get importSucceeded => 'Your data has been imported.';
+
+	/// en: 'Couldn't Import Data'
+	String get invalidFileTitle => 'Couldn\'t Import Data';
+
+	/// en: 'Choose a file exported from Lux, and make sure both devices have the latest version. Nothing was changed.'
+	String get invalidFile => 'Choose a file exported from Lux, and make sure both devices have the latest version. Nothing was changed.';
+
+	/// en: 'This erases everything in Lux on this device, including your settings. It can't be undone.'
+	String get deleteWarning => 'This erases everything in Lux on this device, including your settings. It can\'t be undone.';
+
+	/// en: 'Delete Everything'
+	String get deleteEverything => 'Delete Everything';
+
+	/// en: 'Export Data First'
+	String get exportFirst => 'Export Data First';
+
+	/// en: 'All data has been deleted.'
+	String get deleteSucceeded => 'All data has been deleted.';
+
+	/// en: '(one) {{count} notebook} (other) {{count} notebooks}'
+	String notebookCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('en'))(count,
+		one: '${count} notebook',
+		other: '${count} notebooks',
+	);
+
+	/// en: '(one) {{count} bookmark} (other) {{count} bookmarks}'
+	String bookmarkCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('en'))(count,
+		one: '${count} bookmark',
+		other: '${count} bookmarks',
+	);
+
+	/// en: '(one) {{count} Bible plan} (other) {{count} Bible plans}'
+	String planCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('en'))(count,
+		one: '${count} Bible plan',
+		other: '${count} Bible plans',
+	);
 }
 
 // Path: biblePlans.importErrors
@@ -7355,6 +7455,33 @@ extension on Translations {
 			'settings.resetTutorialsDescription' => 'Show helpful hints throughout the app again.',
 			'settings.tutorialsReset' => 'Tutorials have been reset.',
 			'settings.resourceOrderDescription' => 'Drag to set the order resources appear in Linked Resources and the Resources menu.',
+			'userData.title' => 'Your Data',
+			'userData.exportData' => 'Export Data',
+			'userData.exportDescription' => 'Save a copy of everything in Lux.',
+			'userData.importData' => 'Import Data',
+			'userData.importDescription' => 'Replace everything with an exported copy.',
+			'userData.deleteAllData' => 'Delete All Data',
+			'userData.deleteDescription' => 'Erase everything and start fresh.',
+			'userData.exportNotice' => 'This file includes your notes, and anyone who has it can read them.',
+			'userData.share' => 'Share',
+			'userData.shareDescription' => 'Send it to another app or device.',
+			'userData.download' => 'Download',
+			'userData.downloadDescription' => 'Save it to your device.',
+			'userData.importWarning' => 'Everything in Lux on this device will be deleted and replaced. This can\'t be undone.',
+			'userData.willBeDeleted' => 'Will Be Deleted',
+			'userData.willBeImported' => 'Will Be Imported',
+			'userData.replaceEverything' => 'Replace Everything',
+			'userData.exportCurrentFirst' => 'Export Current Data First',
+			'userData.importSucceeded' => 'Your data has been imported.',
+			'userData.invalidFileTitle' => 'Couldn\'t Import Data',
+			'userData.invalidFile' => 'Choose a file exported from Lux, and make sure both devices have the latest version. Nothing was changed.',
+			'userData.deleteWarning' => 'This erases everything in Lux on this device, including your settings. It can\'t be undone.',
+			'userData.deleteEverything' => 'Delete Everything',
+			'userData.exportFirst' => 'Export Data First',
+			'userData.deleteSucceeded' => 'All data has been deleted.',
+			'userData.notebookCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('en'))(count, one: '${count} notebook', other: '${count} notebooks', ), 
+			'userData.bookmarkCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('en'))(count, one: '${count} bookmark', other: '${count} bookmarks', ), 
+			'userData.planCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('en'))(count, one: '${count} Bible plan', other: '${count} Bible plans', ), 
 			_ => null,
 		};
 	}

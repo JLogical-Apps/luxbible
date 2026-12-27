@@ -115,6 +115,7 @@ class TranslationsDe extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$errors$de errors = _Translations$errors$de._(_root);
 	@override late final _Translations$morphology$de morphology = _Translations$morphology$de._(_root);
 	@override late final _Translations$settings$de settings = _Translations$settings$de._(_root);
+	@override late final _Translations$userData$de userData = _Translations$userData$de._(_root);
 }
 
 // Path: languages
@@ -1714,6 +1715,51 @@ class _Translations$settings$de extends Translations$settings$en {
 	@override String get resetTutorialsDescription => 'Hilfreiche Hinweise in der ganzen App wieder anzeigen.';
 	@override String get tutorialsReset => 'Tipps wurden zurückgesetzt.';
 	@override String get resourceOrderDescription => 'Ziehe, um festzulegen, in welcher Reihenfolge Ressourcen in „Verknüpfte Ressourcen“ und im Menü „Ressourcen“ erscheinen.';
+}
+
+// Path: userData
+class _Translations$userData$de extends Translations$userData$en {
+	_Translations$userData$de._(TranslationsDe root) : this._root = root, super.internal(root);
+
+	final TranslationsDe _root; // ignore: unused_field
+
+	// Translations
+	@override String get title => 'Deine Daten';
+	@override String get exportData => 'Daten exportieren';
+	@override String get exportDescription => 'Eine Kopie von allem in Lux speichern.';
+	@override String get importData => 'Daten importieren';
+	@override String get importDescription => 'Alles durch eine exportierte Kopie ersetzen.';
+	@override String get deleteAllData => 'Alle Daten löschen';
+	@override String get deleteDescription => 'Alles löschen und neu beginnen.';
+	@override String get exportNotice => 'Diese Datei enthält deine Notizen, und jeder, der sie hat, kann sie lesen.';
+	@override String get share => 'Teilen';
+	@override String get shareDescription => 'An eine andere App oder ein anderes Gerät senden.';
+	@override String get download => 'Herunterladen';
+	@override String get downloadDescription => 'Auf deinem Gerät speichern.';
+	@override String get importWarning => 'Alles in Lux auf diesem Gerät wird gelöscht und ersetzt. Das kann nicht rückgängig gemacht werden.';
+	@override String get willBeDeleted => 'Wird gelöscht';
+	@override String get willBeImported => 'Wird importiert';
+	@override String get replaceEverything => 'Alles ersetzen';
+	@override String get exportCurrentFirst => 'Zuerst aktuelle Daten exportieren';
+	@override String get importSucceeded => 'Deine Daten wurden importiert.';
+	@override String get invalidFileTitle => 'Daten nicht importiert';
+	@override String get invalidFile => 'Wähle eine aus Lux exportierte Datei und stelle sicher, dass beide Geräte die neueste Version haben. Es wurde nichts geändert.';
+	@override String get deleteWarning => 'Damit wird alles in Lux auf diesem Gerät gelöscht, auch deine Einstellungen. Das kann nicht rückgängig gemacht werden.';
+	@override String get deleteEverything => 'Alles löschen';
+	@override String get exportFirst => 'Zuerst Daten exportieren';
+	@override String get deleteSucceeded => 'Alle Daten wurden gelöscht.';
+	@override String notebookCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('de'))(count,
+		one: '${count} Notizbuch',
+		other: '${count} Notizbücher',
+	);
+	@override String bookmarkCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('de'))(count,
+		one: '${count} Lesezeichen',
+		other: '${count} Lesezeichen',
+	);
+	@override String planCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('de'))(count,
+		one: '${count} Leseplan',
+		other: '${count} Lesepläne',
+	);
 }
 
 // Path: biblePlans.importErrors
@@ -4678,6 +4724,33 @@ extension on TranslationsDe {
 			'settings.resetTutorialsDescription' => 'Hilfreiche Hinweise in der ganzen App wieder anzeigen.',
 			'settings.tutorialsReset' => 'Tipps wurden zurückgesetzt.',
 			'settings.resourceOrderDescription' => 'Ziehe, um festzulegen, in welcher Reihenfolge Ressourcen in „Verknüpfte Ressourcen“ und im Menü „Ressourcen“ erscheinen.',
+			'userData.title' => 'Deine Daten',
+			'userData.exportData' => 'Daten exportieren',
+			'userData.exportDescription' => 'Eine Kopie von allem in Lux speichern.',
+			'userData.importData' => 'Daten importieren',
+			'userData.importDescription' => 'Alles durch eine exportierte Kopie ersetzen.',
+			'userData.deleteAllData' => 'Alle Daten löschen',
+			'userData.deleteDescription' => 'Alles löschen und neu beginnen.',
+			'userData.exportNotice' => 'Diese Datei enthält deine Notizen, und jeder, der sie hat, kann sie lesen.',
+			'userData.share' => 'Teilen',
+			'userData.shareDescription' => 'An eine andere App oder ein anderes Gerät senden.',
+			'userData.download' => 'Herunterladen',
+			'userData.downloadDescription' => 'Auf deinem Gerät speichern.',
+			'userData.importWarning' => 'Alles in Lux auf diesem Gerät wird gelöscht und ersetzt. Das kann nicht rückgängig gemacht werden.',
+			'userData.willBeDeleted' => 'Wird gelöscht',
+			'userData.willBeImported' => 'Wird importiert',
+			'userData.replaceEverything' => 'Alles ersetzen',
+			'userData.exportCurrentFirst' => 'Zuerst aktuelle Daten exportieren',
+			'userData.importSucceeded' => 'Deine Daten wurden importiert.',
+			'userData.invalidFileTitle' => 'Daten nicht importiert',
+			'userData.invalidFile' => 'Wähle eine aus Lux exportierte Datei und stelle sicher, dass beide Geräte die neueste Version haben. Es wurde nichts geändert.',
+			'userData.deleteWarning' => 'Damit wird alles in Lux auf diesem Gerät gelöscht, auch deine Einstellungen. Das kann nicht rückgängig gemacht werden.',
+			'userData.deleteEverything' => 'Alles löschen',
+			'userData.exportFirst' => 'Zuerst Daten exportieren',
+			'userData.deleteSucceeded' => 'Alle Daten wurden gelöscht.',
+			'userData.notebookCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('de'))(count, one: '${count} Notizbuch', other: '${count} Notizbücher', ), 
+			'userData.bookmarkCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('de'))(count, one: '${count} Lesezeichen', other: '${count} Lesezeichen', ), 
+			'userData.planCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('de'))(count, one: '${count} Leseplan', other: '${count} Lesepläne', ), 
 			_ => null,
 		};
 	}

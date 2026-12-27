@@ -115,6 +115,7 @@ class TranslationsRu extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$errors$ru errors = _Translations$errors$ru._(_root);
 	@override late final _Translations$morphology$ru morphology = _Translations$morphology$ru._(_root);
 	@override late final _Translations$settings$ru settings = _Translations$settings$ru._(_root);
+	@override late final _Translations$userData$ru userData = _Translations$userData$ru._(_root);
 }
 
 // Path: languages
@@ -1740,6 +1741,57 @@ class _Translations$settings$ru extends Translations$settings$en {
 	@override String get resetTutorialsDescription => 'Снова показывать полезные подсказки в приложении.';
 	@override String get tutorialsReset => 'Подсказки сброшены.';
 	@override String get resourceOrderDescription => 'Перетаскивайте, чтобы задать порядок ресурсов в разделе «Связанные ресурсы» и в меню «Ресурсы».';
+}
+
+// Path: userData
+class _Translations$userData$ru extends Translations$userData$en {
+	_Translations$userData$ru._(TranslationsRu root) : this._root = root, super.internal(root);
+
+	final TranslationsRu _root; // ignore: unused_field
+
+	// Translations
+	@override String get title => 'Ваши данные';
+	@override String get exportData => 'Экспортировать данные';
+	@override String get exportDescription => 'Сохранить копию всего, что есть в Lux.';
+	@override String get importData => 'Импортировать данные';
+	@override String get importDescription => 'Заменить всё экспортированной копией.';
+	@override String get deleteAllData => 'Удалить все данные';
+	@override String get deleteDescription => 'Стереть всё и начать заново.';
+	@override String get exportNotice => 'Этот файл содержит ваши заметки, и их сможет прочитать любой, у кого он есть.';
+	@override String get share => 'Поделиться';
+	@override String get shareDescription => 'Отправить в другое приложение или на другое устройство.';
+	@override String get download => 'Скачать';
+	@override String get downloadDescription => 'Сохранить на устройстве.';
+	@override String get importWarning => 'Всё содержимое Lux на этом устройстве будет удалено и заменено. Это действие нельзя отменить.';
+	@override String get willBeDeleted => 'Будет удалено';
+	@override String get willBeImported => 'Будет импортировано';
+	@override String get replaceEverything => 'Заменить всё';
+	@override String get exportCurrentFirst => 'Сначала экспортировать данные';
+	@override String get importSucceeded => 'Данные импортированы.';
+	@override String get invalidFileTitle => 'Не удалось импортировать данные';
+	@override String get invalidFile => 'Выберите файл, экспортированный из Lux, и убедитесь, что на обоих устройствах установлена последняя версия. Ничего не изменено.';
+	@override String get deleteWarning => 'Всё содержимое Lux на этом устройстве, включая настройки, будет удалено. Это действие нельзя отменить.';
+	@override String get deleteEverything => 'Удалить всё';
+	@override String get exportFirst => 'Сначала экспортировать данные';
+	@override String get deleteSucceeded => 'Все данные удалены.';
+	@override String notebookCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(count,
+		one: '${count} блокнот',
+		few: '${count} блокнота',
+		many: '${count} блокнотов',
+		other: '${count} блокнота',
+	);
+	@override String bookmarkCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(count,
+		one: '${count} закладка',
+		few: '${count} закладки',
+		many: '${count} закладок',
+		other: '${count} закладки',
+	);
+	@override String planCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(count,
+		one: '${count} библейский план',
+		few: '${count} библейских плана',
+		many: '${count} библейских планов',
+		other: '${count} библейского плана',
+	);
 }
 
 // Path: biblePlans.importErrors
@@ -4706,6 +4758,33 @@ extension on TranslationsRu {
 			'settings.resetTutorialsDescription' => 'Снова показывать полезные подсказки в приложении.',
 			'settings.tutorialsReset' => 'Подсказки сброшены.',
 			'settings.resourceOrderDescription' => 'Перетаскивайте, чтобы задать порядок ресурсов в разделе «Связанные ресурсы» и в меню «Ресурсы».',
+			'userData.title' => 'Ваши данные',
+			'userData.exportData' => 'Экспортировать данные',
+			'userData.exportDescription' => 'Сохранить копию всего, что есть в Lux.',
+			'userData.importData' => 'Импортировать данные',
+			'userData.importDescription' => 'Заменить всё экспортированной копией.',
+			'userData.deleteAllData' => 'Удалить все данные',
+			'userData.deleteDescription' => 'Стереть всё и начать заново.',
+			'userData.exportNotice' => 'Этот файл содержит ваши заметки, и их сможет прочитать любой, у кого он есть.',
+			'userData.share' => 'Поделиться',
+			'userData.shareDescription' => 'Отправить в другое приложение или на другое устройство.',
+			'userData.download' => 'Скачать',
+			'userData.downloadDescription' => 'Сохранить на устройстве.',
+			'userData.importWarning' => 'Всё содержимое Lux на этом устройстве будет удалено и заменено. Это действие нельзя отменить.',
+			'userData.willBeDeleted' => 'Будет удалено',
+			'userData.willBeImported' => 'Будет импортировано',
+			'userData.replaceEverything' => 'Заменить всё',
+			'userData.exportCurrentFirst' => 'Сначала экспортировать данные',
+			'userData.importSucceeded' => 'Данные импортированы.',
+			'userData.invalidFileTitle' => 'Не удалось импортировать данные',
+			'userData.invalidFile' => 'Выберите файл, экспортированный из Lux, и убедитесь, что на обоих устройствах установлена последняя версия. Ничего не изменено.',
+			'userData.deleteWarning' => 'Всё содержимое Lux на этом устройстве, включая настройки, будет удалено. Это действие нельзя отменить.',
+			'userData.deleteEverything' => 'Удалить всё',
+			'userData.exportFirst' => 'Сначала экспортировать данные',
+			'userData.deleteSucceeded' => 'Все данные удалены.',
+			'userData.notebookCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(count, one: '${count} блокнот', few: '${count} блокнота', many: '${count} блокнотов', other: '${count} блокнота', ), 
+			'userData.bookmarkCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(count, one: '${count} закладка', few: '${count} закладки', many: '${count} закладок', other: '${count} закладки', ), 
+			'userData.planCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(count, one: '${count} библейский план', few: '${count} библейских плана', many: '${count} библейских планов', other: '${count} библейского плана', ), 
 			_ => null,
 		};
 	}

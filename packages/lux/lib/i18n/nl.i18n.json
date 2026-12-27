@@ -1363,5 +1363,43 @@
     "resetTutorialsDescription": "Toon de handige tips in de app opnieuw",
     "tutorialsReset": "De uitleg is opnieuw ingesteld.",
     "resourceOrderDescription": "Sleep om de volgorde te kiezen waarin bronnen verschijnen in Gekoppelde bronnen en het menu Bronnen."
+  },
+  "userData": {
+    "title": "Je gegevens",
+    "exportData": "Gegevens exporteren",
+    "exportDescription": "Bewaar een kopie van alles in Lux.",
+    "importData": "Gegevens importeren",
+    "importDescription": "Vervang alles door een geëxporteerde kopie.",
+    "deleteAllData": "Alle gegevens verwijderen",
+    "deleteDescription": "Wis alles en begin opnieuw.",
+    "exportNotice": "Dit bestand bevat je notities, en iedereen die het heeft kan ze lezen.",
+    "share": "Delen",
+    "shareDescription": "Stuur het naar een andere app of een ander apparaat.",
+    "download": "Downloaden",
+    "downloadDescription": "Sla het op je apparaat op.",
+    "importWarning": "Alles in Lux op dit apparaat wordt verwijderd en vervangen. Dit kan niet ongedaan worden gemaakt.",
+    "willBeDeleted": "Wordt verwijderd",
+    "willBeImported": "Wordt geïmporteerd",
+    "replaceEverything": "Alles vervangen",
+    "exportCurrentFirst": "Eerst huidige gegevens exporteren",
+    "importSucceeded": "Je gegevens zijn geïmporteerd.",
+    "invalidFileTitle": "Gegevens niet geïmporteerd",
+    "invalidFile": "Kies een bestand dat uit Lux is geëxporteerd en zorg dat beide apparaten de nieuwste versie hebben. Er is niets gewijzigd.",
+    "deleteWarning": "Hiermee wis je alles in Lux op dit apparaat, ook je instellingen. Dit kan niet ongedaan worden gemaakt.",
+    "deleteEverything": "Alles verwijderen",
+    "exportFirst": "Eerst gegevens exporteren",
+    "deleteSucceeded": "Alle gegevens zijn verwijderd.",
+    "notebookCount(param=count)": {
+      "one": "{count} notitieboek",
+      "other": "{count} notitieboeken"
+    },
+    "bookmarkCount(param=count)": {
+      "one": "{count} bladwijzer",
+      "other": "{count} bladwijzers"
+    },
+    "planCount(param=count)": {
+      "one": "{count} Bijbelleesplan",
+      "other": "{count} Bijbelleesplannen"
+    }
   }
 }

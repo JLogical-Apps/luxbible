@@ -1361,5 +1361,43 @@
     "resetTutorialsDescription": "Hilfreiche Hinweise in der ganzen App wieder anzeigen.",
     "tutorialsReset": "Tipps wurden zurückgesetzt.",
     "resourceOrderDescription": "Ziehe, um festzulegen, in welcher Reihenfolge Ressourcen in „Verknüpfte Ressourcen“ und im Menü „Ressourcen“ erscheinen."
+  },
+  "userData": {
+    "title": "Deine Daten",
+    "exportData": "Daten exportieren",
+    "exportDescription": "Eine Kopie von allem in Lux speichern.",
+    "importData": "Daten importieren",
+    "importDescription": "Alles durch eine exportierte Kopie ersetzen.",
+    "deleteAllData": "Alle Daten löschen",
+    "deleteDescription": "Alles löschen und neu beginnen.",
+    "exportNotice": "Diese Datei enthält deine Notizen, und jeder, der sie hat, kann sie lesen.",
+    "share": "Teilen",
+    "shareDescription": "An eine andere App oder ein anderes Gerät senden.",
+    "download": "Herunterladen",
+    "downloadDescription": "Auf deinem Gerät speichern.",
+    "importWarning": "Alles in Lux auf diesem Gerät wird gelöscht und ersetzt. Das kann nicht rückgängig gemacht werden.",
+    "willBeDeleted": "Wird gelöscht",
+    "willBeImported": "Wird importiert",
+    "replaceEverything": "Alles ersetzen",
+    "exportCurrentFirst": "Zuerst aktuelle Daten exportieren",
+    "importSucceeded": "Deine Daten wurden importiert.",
+    "invalidFileTitle": "Daten nicht importiert",
+    "invalidFile": "Wähle eine aus Lux exportierte Datei und stelle sicher, dass beide Geräte die neueste Version haben. Es wurde nichts geändert.",
+    "deleteWarning": "Damit wird alles in Lux auf diesem Gerät gelöscht, auch deine Einstellungen. Das kann nicht rückgängig gemacht werden.",
+    "deleteEverything": "Alles löschen",
+    "exportFirst": "Zuerst Daten exportieren",
+    "deleteSucceeded": "Alle Daten wurden gelöscht.",
+    "notebookCount(param=count)": {
+      "one": "{count} Notizbuch",
+      "other": "{count} Notizbücher"
+    },
+    "bookmarkCount(param=count)": {
+      "one": "{count} Lesezeichen",
+      "other": "{count} Lesezeichen"
+    },
+    "planCount(param=count)": {
+      "one": "{count} Leseplan",
+      "other": "{count} Lesepläne"
+    }
   }
 }

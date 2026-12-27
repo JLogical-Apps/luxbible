@@ -115,6 +115,7 @@ class TranslationsNl extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$errors$nl errors = _Translations$errors$nl._(_root);
 	@override late final _Translations$morphology$nl morphology = _Translations$morphology$nl._(_root);
 	@override late final _Translations$settings$nl settings = _Translations$settings$nl._(_root);
+	@override late final _Translations$userData$nl userData = _Translations$userData$nl._(_root);
 }
 
 // Path: languages
@@ -1716,6 +1717,51 @@ class _Translations$settings$nl extends Translations$settings$en {
 	@override String get resetTutorialsDescription => 'Toon de handige tips in de app opnieuw';
 	@override String get tutorialsReset => 'De uitleg is opnieuw ingesteld.';
 	@override String get resourceOrderDescription => 'Sleep om de volgorde te kiezen waarin bronnen verschijnen in Gekoppelde bronnen en het menu Bronnen.';
+}
+
+// Path: userData
+class _Translations$userData$nl extends Translations$userData$en {
+	_Translations$userData$nl._(TranslationsNl root) : this._root = root, super.internal(root);
+
+	final TranslationsNl _root; // ignore: unused_field
+
+	// Translations
+	@override String get title => 'Je gegevens';
+	@override String get exportData => 'Gegevens exporteren';
+	@override String get exportDescription => 'Bewaar een kopie van alles in Lux.';
+	@override String get importData => 'Gegevens importeren';
+	@override String get importDescription => 'Vervang alles door een geëxporteerde kopie.';
+	@override String get deleteAllData => 'Alle gegevens verwijderen';
+	@override String get deleteDescription => 'Wis alles en begin opnieuw.';
+	@override String get exportNotice => 'Dit bestand bevat je notities, en iedereen die het heeft kan ze lezen.';
+	@override String get share => 'Delen';
+	@override String get shareDescription => 'Stuur het naar een andere app of een ander apparaat.';
+	@override String get download => 'Downloaden';
+	@override String get downloadDescription => 'Sla het op je apparaat op.';
+	@override String get importWarning => 'Alles in Lux op dit apparaat wordt verwijderd en vervangen. Dit kan niet ongedaan worden gemaakt.';
+	@override String get willBeDeleted => 'Wordt verwijderd';
+	@override String get willBeImported => 'Wordt geïmporteerd';
+	@override String get replaceEverything => 'Alles vervangen';
+	@override String get exportCurrentFirst => 'Eerst huidige gegevens exporteren';
+	@override String get importSucceeded => 'Je gegevens zijn geïmporteerd.';
+	@override String get invalidFileTitle => 'Gegevens niet geïmporteerd';
+	@override String get invalidFile => 'Kies een bestand dat uit Lux is geëxporteerd en zorg dat beide apparaten de nieuwste versie hebben. Er is niets gewijzigd.';
+	@override String get deleteWarning => 'Hiermee wis je alles in Lux op dit apparaat, ook je instellingen. Dit kan niet ongedaan worden gemaakt.';
+	@override String get deleteEverything => 'Alles verwijderen';
+	@override String get exportFirst => 'Eerst gegevens exporteren';
+	@override String get deleteSucceeded => 'Alle gegevens zijn verwijderd.';
+	@override String notebookCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(count,
+		one: '${count} notitieboek',
+		other: '${count} notitieboeken',
+	);
+	@override String bookmarkCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(count,
+		one: '${count} bladwijzer',
+		other: '${count} bladwijzers',
+	);
+	@override String planCount({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(count,
+		one: '${count} Bijbelleesplan',
+		other: '${count} Bijbelleesplannen',
+	);
 }
 
 // Path: biblePlans.importErrors
@@ -4682,6 +4728,33 @@ extension on TranslationsNl {
 			'settings.resetTutorialsDescription' => 'Toon de handige tips in de app opnieuw',
 			'settings.tutorialsReset' => 'De uitleg is opnieuw ingesteld.',
 			'settings.resourceOrderDescription' => 'Sleep om de volgorde te kiezen waarin bronnen verschijnen in Gekoppelde bronnen en het menu Bronnen.',
+			'userData.title' => 'Je gegevens',
+			'userData.exportData' => 'Gegevens exporteren',
+			'userData.exportDescription' => 'Bewaar een kopie van alles in Lux.',
+			'userData.importData' => 'Gegevens importeren',
+			'userData.importDescription' => 'Vervang alles door een geëxporteerde kopie.',
+			'userData.deleteAllData' => 'Alle gegevens verwijderen',
+			'userData.deleteDescription' => 'Wis alles en begin opnieuw.',
+			'userData.exportNotice' => 'Dit bestand bevat je notities, en iedereen die het heeft kan ze lezen.',
+			'userData.share' => 'Delen',
+			'userData.shareDescription' => 'Stuur het naar een andere app of een ander apparaat.',
+			'userData.download' => 'Downloaden',
+			'userData.downloadDescription' => 'Sla het op je apparaat op.',
+			'userData.importWarning' => 'Alles in Lux op dit apparaat wordt verwijderd en vervangen. Dit kan niet ongedaan worden gemaakt.',
+			'userData.willBeDeleted' => 'Wordt verwijderd',
+			'userData.willBeImported' => 'Wordt geïmporteerd',
+			'userData.replaceEverything' => 'Alles vervangen',
+			'userData.exportCurrentFirst' => 'Eerst huidige gegevens exporteren',
+			'userData.importSucceeded' => 'Je gegevens zijn geïmporteerd.',
+			'userData.invalidFileTitle' => 'Gegevens niet geïmporteerd',
+			'userData.invalidFile' => 'Kies een bestand dat uit Lux is geëxporteerd en zorg dat beide apparaten de nieuwste versie hebben. Er is niets gewijzigd.',
+			'userData.deleteWarning' => 'Hiermee wis je alles in Lux op dit apparaat, ook je instellingen. Dit kan niet ongedaan worden gemaakt.',
+			'userData.deleteEverything' => 'Alles verwijderen',
+			'userData.exportFirst' => 'Eerst gegevens exporteren',
+			'userData.deleteSucceeded' => 'Alle gegevens zijn verwijderd.',
+			'userData.notebookCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(count, one: '${count} notitieboek', other: '${count} notitieboeken', ), 
+			'userData.bookmarkCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(count, one: '${count} bladwijzer', other: '${count} bladwijzers', ), 
+			'userData.planCount' => ({required num count}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(count, one: '${count} Bijbelleesplan', other: '${count} Bijbelleesplannen', ), 
 			_ => null,
 		};
 	}

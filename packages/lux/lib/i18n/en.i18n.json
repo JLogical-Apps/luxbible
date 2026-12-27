@@ -1361,5 +1361,43 @@
     "resetTutorialsDescription": "Show helpful hints throughout the app again.",
     "tutorialsReset": "Tutorials have been reset.",
     "resourceOrderDescription": "Drag to set the order resources appear in Linked Resources and the Resources menu."
+  },
+  "userData": {
+    "title": "Your Data",
+    "exportData": "Export Data",
+    "exportDescription": "Save a copy of everything in Lux.",
+    "importData": "Import Data",
+    "importDescription": "Replace everything with an exported copy.",
+    "deleteAllData": "Delete All Data",
+    "deleteDescription": "Erase everything and start fresh.",
+    "exportNotice": "This file includes your notes, and anyone who has it can read them.",
+    "share": "Share",
+    "shareDescription": "Send it to another app or device.",
+    "download": "Download",
+    "downloadDescription": "Save it to your device.",
+    "importWarning": "Everything in Lux on this device will be deleted and replaced. This can't be undone.",
+    "willBeDeleted": "Will Be Deleted",
+    "willBeImported": "Will Be Imported",
+    "replaceEverything": "Replace Everything",
+    "exportCurrentFirst": "Export Current Data First",
+    "importSucceeded": "Your data has been imported.",
+    "invalidFileTitle": "Couldn't Import Data",
+    "invalidFile": "Choose a file exported from Lux, and make sure both devices have the latest version. Nothing was changed.",
+    "deleteWarning": "This erases everything in Lux on this device, including your settings. It can't be undone.",
+    "deleteEverything": "Delete Everything",
+    "exportFirst": "Export Data First",
+    "deleteSucceeded": "All data has been deleted.",
+    "notebookCount(param=count)": {
+      "one": "{count} notebook",
+      "other": "{count} notebooks"
+    },
+    "bookmarkCount(param=count)": {
+      "one": "{count} bookmark",
+      "other": "{count} bookmarks"
+    },
+    "planCount(param=count)": {
+      "one": "{count} Bible plan",
+      "other": "{count} Bible plans"
+    }
   }
 }
