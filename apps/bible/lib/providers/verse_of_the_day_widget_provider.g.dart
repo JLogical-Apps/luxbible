@@ -93,4 +93,4 @@ final class VerseOfTheDayWidgetSynchronizerProvider
 }
 
 String _$verseOfTheDayWidgetSynchronizerHash() =>
-    r'7c18021aa87996fd6f175c50760102b412c94fc3';
+    r'bc1330d42e58d29c59565d2d43870eb11edc8892';

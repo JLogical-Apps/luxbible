@@ -38,7 +38,9 @@ Future<VerseOfTheDayWidgetPayload> verseOfTheDayWidgetPayload(Ref ref) async {
 void verseOfTheDayWidgetSynchronizer(Ref ref) {
   ref.listen(
     verseOfTheDayWidgetPayloadProvider,
-    (previous, next) => next.whenData((payload) => ref.read(verseOfTheDayWidgetServiceProvider).synchronize(payload)),
+    (previous, next) => next.whenData((payload) {
+      if (payload.entries.isNotEmpty) ref.read(verseOfTheDayWidgetServiceProvider).synchronize(payload);
+    }),
     fireImmediately: true,
   );
 }
