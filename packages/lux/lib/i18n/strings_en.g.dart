@@ -79,6 +79,23 @@ class Translations with BaseTranslations<AppLocale, Translations> {
 	late final Translations$toolbarPresets$en toolbarPresets = Translations$toolbarPresets$en.internal(_root);
 	late final Translations$commentaryTypes$en commentaryTypes = Translations$commentaryTypes$en.internal(_root);
 	late final Translations$strongDefinition$en strongDefinition = Translations$strongDefinition$en.internal(_root);
+	Map<String, String> get planAbout => {
+		'equipping_godly_women_through_the_bible': 'This is the simplest way through: start at Genesis 1 and keep going. You read about three chapters a day and finish each book before beginning the next. You reach Matthew on day 284, so the last twelve weeks or so are all New Testament.',
+		'esv_through_the_bible': 'Most days pair a few Old Testament chapters with a shorter New Testament reading. Day 1 is Genesis 1-2 and Matthew 1. You read every chapter once, without waiting until the end of the year for the Gospels.',
+		'one_year_chronological': 'Books are split up and placed where they fit in the story. Many psalms appear near the events in David\'s life, and the prophets are read alongside the kings of their time. The four Gospels are woven together, and the New Testament begins in the last hundred days.',
+		'five_day_bible_reading': 'Most reading days have four or five chapters, and never more than seven. The prophets sit near the kings they spoke to, and the four Gospels are spread through the year instead of read back to back. Over the year you read every chapter of the Bible once.',
+		'heartlight_ot_and_nt': 'You read from both testaments through most of the year. Within each one, books sit near related history: Paul\'s letters begin while you\'re in Acts, and Jonah and Amos come up during 2 Kings. It\'s a middle ground between reading cover to cover and a fully chronological plan, since most books stay in one piece.',
+		'esv_every_day_in_word': 'Psalms and Proverbs are part of the routine from the first day to the last. Proverbs comes in small pieces, often just a few verses, and you read through the Psalms twice. The other readings move along beside them, covering the rest of the Bible once.',
+		'mcheyne': 'Robert Murray M\'Cheyne, a Scottish minister, made this plan for his church in 1842, and people have been reading it ever since. Day 1 opens Genesis, Ezra, Matthew, and Acts together, so you\'re always in several parts of the story at once.',
+		'esv_literary_study_bible': 'Each day brings together four tracks: the Law and Israel\'s history, Chronicles and the Prophets, Psalms and wisdom, and the Gospels and letters. Four books are read twice over the year: Psalms, Isaiah, Luke, and Romans.',
+		'heartlight_different_topics': 'The plan runs on a seven-day rotation. The first week goes from Genesis to Joshua, Psalms, Job, Isaiah, Matthew, and Romans, and the next week picks each one up where it left off. The schedule stops at Deuteronomy 24, so the last ten chapters of that book aren\'t included.',
+		'heartlight_nt_psalms_proverbs': 'Most days are a single chapter. The New Testament carries through the year, with psalms and a chapter of Proverbs breaking it up along the way. It starts with a psalm reading, then Luke and Acts, so you begin with the life of Jesus and the early church.',
+		'navigators_5x5x5_nt': 'There are 260 chapters in the New Testament, and this plan gives each one its own day. It starts with Mark, then Acts, and spreads the other Gospels through the year. The two open days each week are for catching up or going back to something that stood out.',
+		'esv_gospels_and_epistles': 'Chapters are often split into smaller passages, so most days take only a few minutes. You read Luke and Romans twice and every other New Testament book once. It opens with about five weeks in Luke, continues into Acts, and ends the year in Revelation.',
+		'esv_pentateuch_and_history_of_israel': 'You read Genesis through 2 Kings in order, at about a chapter a day, and the year closes with Job. That pace leaves time for the parts people often rush, like the laws in Leviticus and the accounts of Israel\'s kings.',
+		'esv_chronicles_and_prophets': 'The year begins with Chronicles, Ezra, Nehemiah, and Esther. Once you know the kings and the exile, you move into the Prophets. You read all of them, with Isaiah twice: once as you begin them and again to close the year.',
+		'esv_psalms_and_wisdom_literature': 'Most days are one psalm or a short passage. You read the Psalms twice, with Proverbs, Ecclesiastes, and the Song of Solomon in between. It\'s the lightest plan here, which makes it easy to pair with prayer, journaling, or another plan. Job isn\'t part of it.',
+	};
 	late final Translations$planTypes$en planTypes = Translations$planTypes$en.internal(_root);
 	late final Translations$onboardingSteps$en onboardingSteps = Translations$onboardingSteps$en.internal(_root);
 	late final Translations$dictionary$en dictionary = Translations$dictionary$en.internal(_root);
@@ -2269,6 +2286,9 @@ class Translations$biblePlans$en {
 
 	/// en: 'Reads from selected books in both Testaments.'
 	String get mixedScopeDescription => 'Reads from selected books in both Testaments.';
+
+	/// en: 'About This Plan'
+	String get aboutThisPlan => 'About This Plan';
 
 	/// en: 'Start Plan?'
 	String get startPlanQuestion => 'Start Plan?';
@@ -6614,6 +6634,7 @@ extension on Translations {
 			'biblePlans.deletePlanConfirmation' => ({required Object name}) => 'Are you sure you want to delete "${name}"?',
 			'biblePlans.mixed' => 'Mixed',
 			'biblePlans.mixedScopeDescription' => 'Reads from selected books in both Testaments.',
+			'biblePlans.aboutThisPlan' => 'About This Plan',
 			'biblePlans.startPlanQuestion' => 'Start Plan?',
 			'biblePlans.reviewAndReflect' => 'Review & Reflect',
 			'biblePlans.startPlan' => 'Start Plan',
@@ -6819,6 +6840,21 @@ extension on Translations {
 			'strongDefinition.idiomaticRendering' => 'Idiomatic rendering',
 			'strongDefinition.addedWordDescription' => 'Marks a word supplied alongside the Hebrew or Greek word being defined.',
 			'strongDefinition.idiomaticRenderingDescription' => 'Marks a rendering that reflects an expression particular to Hebrew or Greek.',
+			'planAbout.equipping_godly_women_through_the_bible' => 'This is the simplest way through: start at Genesis 1 and keep going. You read about three chapters a day and finish each book before beginning the next. You reach Matthew on day 284, so the last twelve weeks or so are all New Testament.',
+			'planAbout.esv_through_the_bible' => 'Most days pair a few Old Testament chapters with a shorter New Testament reading. Day 1 is Genesis 1-2 and Matthew 1. You read every chapter once, without waiting until the end of the year for the Gospels.',
+			'planAbout.one_year_chronological' => 'Books are split up and placed where they fit in the story. Many psalms appear near the events in David\'s life, and the prophets are read alongside the kings of their time. The four Gospels are woven together, and the New Testament begins in the last hundred days.',
+			'planAbout.five_day_bible_reading' => 'Most reading days have four or five chapters, and never more than seven. The prophets sit near the kings they spoke to, and the four Gospels are spread through the year instead of read back to back. Over the year you read every chapter of the Bible once.',
+			'planAbout.heartlight_ot_and_nt' => 'You read from both testaments through most of the year. Within each one, books sit near related history: Paul\'s letters begin while you\'re in Acts, and Jonah and Amos come up during 2 Kings. It\'s a middle ground between reading cover to cover and a fully chronological plan, since most books stay in one piece.',
+			'planAbout.esv_every_day_in_word' => 'Psalms and Proverbs are part of the routine from the first day to the last. Proverbs comes in small pieces, often just a few verses, and you read through the Psalms twice. The other readings move along beside them, covering the rest of the Bible once.',
+			'planAbout.mcheyne' => 'Robert Murray M\'Cheyne, a Scottish minister, made this plan for his church in 1842, and people have been reading it ever since. Day 1 opens Genesis, Ezra, Matthew, and Acts together, so you\'re always in several parts of the story at once.',
+			'planAbout.esv_literary_study_bible' => 'Each day brings together four tracks: the Law and Israel\'s history, Chronicles and the Prophets, Psalms and wisdom, and the Gospels and letters. Four books are read twice over the year: Psalms, Isaiah, Luke, and Romans.',
+			'planAbout.heartlight_different_topics' => 'The plan runs on a seven-day rotation. The first week goes from Genesis to Joshua, Psalms, Job, Isaiah, Matthew, and Romans, and the next week picks each one up where it left off. The schedule stops at Deuteronomy 24, so the last ten chapters of that book aren\'t included.',
+			'planAbout.heartlight_nt_psalms_proverbs' => 'Most days are a single chapter. The New Testament carries through the year, with psalms and a chapter of Proverbs breaking it up along the way. It starts with a psalm reading, then Luke and Acts, so you begin with the life of Jesus and the early church.',
+			'planAbout.navigators_5x5x5_nt' => 'There are 260 chapters in the New Testament, and this plan gives each one its own day. It starts with Mark, then Acts, and spreads the other Gospels through the year. The two open days each week are for catching up or going back to something that stood out.',
+			'planAbout.esv_gospels_and_epistles' => 'Chapters are often split into smaller passages, so most days take only a few minutes. You read Luke and Romans twice and every other New Testament book once. It opens with about five weeks in Luke, continues into Acts, and ends the year in Revelation.',
+			'planAbout.esv_pentateuch_and_history_of_israel' => 'You read Genesis through 2 Kings in order, at about a chapter a day, and the year closes with Job. That pace leaves time for the parts people often rush, like the laws in Leviticus and the accounts of Israel\'s kings.',
+			'planAbout.esv_chronicles_and_prophets' => 'The year begins with Chronicles, Ezra, Nehemiah, and Esther. Once you know the kings and the exile, you move into the Prophets. You read all of them, with Isaiah twice: once as you begin them and again to close the year.',
+			'planAbout.esv_psalms_and_wisdom_literature' => 'Most days are one psalm or a short passage. You read the Psalms twice, with Proverbs, Ecclesiastes, and the Song of Solomon in between. It\'s the lightest plan here, which makes it easy to pair with prayer, journaling, or another plan. Job isn\'t part of it.',
 			'planTypes.throughTheBible' => 'Through the Bible',
 			'planTypes.chronological' => 'One Year Chronological',
 			'planTypes.oldAndNewTestament' => 'Old and New Testament',
@@ -6971,6 +7007,8 @@ extension on Translations {
 			'morphology.attributes.voice.name' => 'Voice',
 			'morphology.attributes.voice.description' => 'The voice: active, middle, or passive.',
 			'morphology.attributes.degree.name' => 'Degree',
+			_ => null,
+		} ?? switch (path) {
 			'morphology.attributes.degree.description' => 'The degree of an adjective or adverb: positive, comparative, or superlative.',
 			'morphology.attributes.stem.name' => 'Stem',
 			'morphology.attributes.stem.description' => 'The verb stem (binyan), such as qal, niphal, or piel.',
@@ -6987,8 +7025,6 @@ extension on Translations {
 			'morphology.types.article.examples' => 'the king|the Lord',
 			'morphology.types.conjunction.name' => 'Conjunction',
 			'morphology.types.conjunction.description' => 'A word that joins other words or clauses.',
-			_ => null,
-		} ?? switch (path) {
 			'morphology.types.conjunction.examples' => 'and|but|for',
 			'morphology.types.preposition.name' => 'Preposition',
 			'morphology.types.preposition.description' => 'Relates a noun or pronoun to other words.',

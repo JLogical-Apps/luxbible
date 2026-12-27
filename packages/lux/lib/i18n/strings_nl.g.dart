@@ -83,6 +83,23 @@ class TranslationsNl extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$toolbarPresets$nl toolbarPresets = _Translations$toolbarPresets$nl._(_root);
 	@override late final _Translations$commentaryTypes$nl commentaryTypes = _Translations$commentaryTypes$nl._(_root);
 	@override late final _Translations$strongDefinition$nl strongDefinition = _Translations$strongDefinition$nl._(_root);
+	@override Map<String, String> get planAbout => {
+		'equipping_godly_women_through_the_bible': 'Dit is de eenvoudigste manier: begin bij Genesis 1 en lees door. Je leest ongeveer drie hoofdstukken per dag en maakt elk boek af voordat je aan het volgende begint. Op dag 284 kom je bij Mattheüs, dus de laatste twaalf weken of zo lees je alleen het Nieuwe Testament.',
+		'esv_through_the_bible': 'Op de meeste dagen lees je een paar hoofdstukken uit het Oude Testament en een korter gedeelte uit het Nieuwe Testament. Dag 1 is Genesis 1-2 en Mattheüs 1. Je leest elk hoofdstuk één keer, zonder tot het einde van het jaar op de evangeliën te wachten.',
+		'one_year_chronological': 'Boeken zijn opgedeeld en staan op de plek waar ze in het verhaal passen. Veel psalmen staan bij gebeurtenissen uit het leven van David, en de profeten lees je naast de koningen van hun tijd. De vier evangeliën zijn met elkaar verweven, en het Nieuwe Testament begint in de laatste honderd dagen.',
+		'five_day_bible_reading': 'De meeste leesdagen hebben vier of vijf hoofdstukken, en nooit meer dan zeven. De profeten staan dicht bij de koningen tot wie ze spraken, en de vier evangeliën zijn over het jaar verspreid in plaats van na elkaar. In een jaar lees je elk hoofdstuk van de Bijbel één keer.',
+		'heartlight_ot_and_nt': 'Het grootste deel van het jaar lees je uit beide testamenten. Binnen elk testament staan boeken dicht bij de geschiedenis waar ze bij horen: de brieven van Paulus beginnen terwijl je in Handelingen leest, en Jona en Amos komen langs tijdens 2 Koningen. Het is een middenweg tussen van voor naar achter lezen en een volledig chronologisch plan, want de meeste boeken blijven heel.',
+		'esv_every_day_in_word': 'Psalmen en Spreuken horen er van de eerste tot de laatste dag bij. Spreuken lees je in kleine stukjes, vaak maar een paar verzen, en de Psalmen lees je twee keer. De andere lezingen lopen ernaast mee, zodat je de rest van de Bijbel één keer leest.',
+		'mcheyne': 'Robert Murray M\'Cheyne, een Schotse predikant, maakte dit plan in 1842 voor zijn kerk, en het wordt nog steeds gelezen. Op dag 1 begin je tegelijk in Genesis, Ezra, Mattheüs en Handelingen, dus je bent altijd in meerdere delen van het verhaal bezig.',
+		'esv_literary_study_bible': 'Elke dag brengt vier lijnen samen: de Wet en de geschiedenis van Israël, Kronieken en de profeten, Psalmen en wijsheid, en de evangeliën en brieven. Vier boeken lees je in het jaar twee keer: Psalmen, Jesaja, Lukas en Romeinen.',
+		'heartlight_different_topics': 'Het plan wisselt in een ritme van zeven dagen. De eerste week gaat van Genesis naar Jozua, Psalmen, Job, Jesaja, Mattheüs en Romeinen, en de week erna ga je in elk boek verder waar je gebleven was. Het schema stopt bij Deuteronomium 24, dus de laatste tien hoofdstukken van dat boek zitten er niet in.',
+		'heartlight_nt_psalms_proverbs': 'Op de meeste dagen lees je één hoofdstuk. Het Nieuwe Testament loopt door het hele jaar, met af en toe psalmen en een hoofdstuk uit Spreuken ertussen. Je begint met psalmen en daarna Lukas en Handelingen, dus met het leven van Jezus en de eerste kerk.',
+		'navigators_5x5x5_nt': 'Het Nieuwe Testament heeft 260 hoofdstukken, en dit plan geeft elk hoofdstuk een eigen dag. Het begint met Markus, daarna Handelingen, en verspreidt de andere evangeliën over het jaar. De twee vrije dagen per week zijn om in te halen of terug te gaan naar iets wat je opviel.',
+		'esv_gospels_and_epistles': 'Hoofdstukken zijn vaak opgedeeld in kleinere gedeelten, dus de meeste dagen kosten maar een paar minuten. Lukas en Romeinen lees je twee keer en elk ander boek van het Nieuwe Testament één keer. Je begint met ongeveer vijf weken in Lukas, gaat verder met Handelingen en eindigt het jaar in Openbaring.',
+		'esv_pentateuch_and_history_of_israel': 'Je leest Genesis tot en met 2 Koningen op volgorde, ongeveer een hoofdstuk per dag, en sluit het jaar af met Job. Dat tempo geeft ruimte voor de delen waar mensen vaak snel doorheen gaan, zoals de wetten in Leviticus en de verhalen over de koningen van Israël.',
+		'esv_chronicles_and_prophets': 'Het jaar begint met Kronieken, Ezra, Nehemia en Esther. Als je de koningen en de ballingschap kent, ga je verder met de profeten. Je leest ze allemaal, en Jesaja twee keer: aan het begin van de profeten en nog eens om het jaar af te sluiten.',
+		'esv_psalms_and_wisdom_literature': 'Op de meeste dagen lees je één psalm of een kort gedeelte. De Psalmen lees je twee keer, met Spreuken, Prediker en Hooglied ertussen. Het is het lichtste plan hier, dus makkelijk te combineren met gebed, schrijven in een dagboek of een ander plan. Job hoort er niet bij.',
+	};
 	@override late final _Translations$planTypes$nl planTypes = _Translations$planTypes$nl._(_root);
 	@override late final _Translations$onboardingSteps$nl onboardingSteps = _Translations$onboardingSteps$nl._(_root);
 	@override late final _Translations$dictionary$nl dictionary = _Translations$dictionary$nl._(_root);
@@ -1008,6 +1025,7 @@ class _Translations$biblePlans$nl extends Translations$biblePlans$en {
 	@override String deletePlanConfirmation({required Object name}) => 'Weet je zeker dat je "${name}" wilt verwijderen?';
 	@override String get mixed => 'Gemengd';
 	@override String get mixedScopeDescription => 'Leest uit geselecteerde boeken in beide Testamenten.';
+	@override String get aboutThisPlan => 'Over dit plan';
 	@override String get startPlanQuestion => 'Leesplan starten?';
 	@override String get reviewAndReflect => 'Terugkijken en overdenken';
 	@override String get startPlan => 'Leesplan starten';
@@ -3951,6 +3969,7 @@ extension on TranslationsNl {
 			'biblePlans.deletePlanConfirmation' => ({required Object name}) => 'Weet je zeker dat je "${name}" wilt verwijderen?',
 			'biblePlans.mixed' => 'Gemengd',
 			'biblePlans.mixedScopeDescription' => 'Leest uit geselecteerde boeken in beide Testamenten.',
+			'biblePlans.aboutThisPlan' => 'Over dit plan',
 			'biblePlans.startPlanQuestion' => 'Leesplan starten?',
 			'biblePlans.reviewAndReflect' => 'Terugkijken en overdenken',
 			'biblePlans.startPlan' => 'Leesplan starten',
@@ -4156,6 +4175,21 @@ extension on TranslationsNl {
 			'strongDefinition.idiomaticRendering' => 'Idiomatische weergave',
 			'strongDefinition.addedWordDescription' => 'Geeft een woord aan dat naast het gedefinieerde Hebreeuwse of Griekse woord is aangevuld.',
 			'strongDefinition.idiomaticRenderingDescription' => 'Geeft een vertaling aan die een Hebreeuwse of Griekse uitdrukking weergeeft.',
+			'planAbout.equipping_godly_women_through_the_bible' => 'Dit is de eenvoudigste manier: begin bij Genesis 1 en lees door. Je leest ongeveer drie hoofdstukken per dag en maakt elk boek af voordat je aan het volgende begint. Op dag 284 kom je bij Mattheüs, dus de laatste twaalf weken of zo lees je alleen het Nieuwe Testament.',
+			'planAbout.esv_through_the_bible' => 'Op de meeste dagen lees je een paar hoofdstukken uit het Oude Testament en een korter gedeelte uit het Nieuwe Testament. Dag 1 is Genesis 1-2 en Mattheüs 1. Je leest elk hoofdstuk één keer, zonder tot het einde van het jaar op de evangeliën te wachten.',
+			'planAbout.one_year_chronological' => 'Boeken zijn opgedeeld en staan op de plek waar ze in het verhaal passen. Veel psalmen staan bij gebeurtenissen uit het leven van David, en de profeten lees je naast de koningen van hun tijd. De vier evangeliën zijn met elkaar verweven, en het Nieuwe Testament begint in de laatste honderd dagen.',
+			'planAbout.five_day_bible_reading' => 'De meeste leesdagen hebben vier of vijf hoofdstukken, en nooit meer dan zeven. De profeten staan dicht bij de koningen tot wie ze spraken, en de vier evangeliën zijn over het jaar verspreid in plaats van na elkaar. In een jaar lees je elk hoofdstuk van de Bijbel één keer.',
+			'planAbout.heartlight_ot_and_nt' => 'Het grootste deel van het jaar lees je uit beide testamenten. Binnen elk testament staan boeken dicht bij de geschiedenis waar ze bij horen: de brieven van Paulus beginnen terwijl je in Handelingen leest, en Jona en Amos komen langs tijdens 2 Koningen. Het is een middenweg tussen van voor naar achter lezen en een volledig chronologisch plan, want de meeste boeken blijven heel.',
+			'planAbout.esv_every_day_in_word' => 'Psalmen en Spreuken horen er van de eerste tot de laatste dag bij. Spreuken lees je in kleine stukjes, vaak maar een paar verzen, en de Psalmen lees je twee keer. De andere lezingen lopen ernaast mee, zodat je de rest van de Bijbel één keer leest.',
+			'planAbout.mcheyne' => 'Robert Murray M\'Cheyne, een Schotse predikant, maakte dit plan in 1842 voor zijn kerk, en het wordt nog steeds gelezen. Op dag 1 begin je tegelijk in Genesis, Ezra, Mattheüs en Handelingen, dus je bent altijd in meerdere delen van het verhaal bezig.',
+			'planAbout.esv_literary_study_bible' => 'Elke dag brengt vier lijnen samen: de Wet en de geschiedenis van Israël, Kronieken en de profeten, Psalmen en wijsheid, en de evangeliën en brieven. Vier boeken lees je in het jaar twee keer: Psalmen, Jesaja, Lukas en Romeinen.',
+			'planAbout.heartlight_different_topics' => 'Het plan wisselt in een ritme van zeven dagen. De eerste week gaat van Genesis naar Jozua, Psalmen, Job, Jesaja, Mattheüs en Romeinen, en de week erna ga je in elk boek verder waar je gebleven was. Het schema stopt bij Deuteronomium 24, dus de laatste tien hoofdstukken van dat boek zitten er niet in.',
+			'planAbout.heartlight_nt_psalms_proverbs' => 'Op de meeste dagen lees je één hoofdstuk. Het Nieuwe Testament loopt door het hele jaar, met af en toe psalmen en een hoofdstuk uit Spreuken ertussen. Je begint met psalmen en daarna Lukas en Handelingen, dus met het leven van Jezus en de eerste kerk.',
+			'planAbout.navigators_5x5x5_nt' => 'Het Nieuwe Testament heeft 260 hoofdstukken, en dit plan geeft elk hoofdstuk een eigen dag. Het begint met Markus, daarna Handelingen, en verspreidt de andere evangeliën over het jaar. De twee vrije dagen per week zijn om in te halen of terug te gaan naar iets wat je opviel.',
+			'planAbout.esv_gospels_and_epistles' => 'Hoofdstukken zijn vaak opgedeeld in kleinere gedeelten, dus de meeste dagen kosten maar een paar minuten. Lukas en Romeinen lees je twee keer en elk ander boek van het Nieuwe Testament één keer. Je begint met ongeveer vijf weken in Lukas, gaat verder met Handelingen en eindigt het jaar in Openbaring.',
+			'planAbout.esv_pentateuch_and_history_of_israel' => 'Je leest Genesis tot en met 2 Koningen op volgorde, ongeveer een hoofdstuk per dag, en sluit het jaar af met Job. Dat tempo geeft ruimte voor de delen waar mensen vaak snel doorheen gaan, zoals de wetten in Leviticus en de verhalen over de koningen van Israël.',
+			'planAbout.esv_chronicles_and_prophets' => 'Het jaar begint met Kronieken, Ezra, Nehemia en Esther. Als je de koningen en de ballingschap kent, ga je verder met de profeten. Je leest ze allemaal, en Jesaja twee keer: aan het begin van de profeten en nog eens om het jaar af te sluiten.',
+			'planAbout.esv_psalms_and_wisdom_literature' => 'Op de meeste dagen lees je één psalm of een kort gedeelte. De Psalmen lees je twee keer, met Spreuken, Prediker en Hooglied ertussen. Het is het lichtste plan hier, dus makkelijk te combineren met gebed, schrijven in een dagboek of een ander plan. Job hoort er niet bij.',
 			'planTypes.throughTheBible' => 'De Bijbel door',
 			'planTypes.chronological' => 'Chronologisch in één jaar',
 			'planTypes.oldAndNewTestament' => 'Oude en Nieuwe Testament',
@@ -4306,6 +4340,8 @@ extension on TranslationsNl {
 			'morphology.attributes.mood.name' => 'Wijs',
 			'morphology.attributes.mood.description' => 'Hoe de handeling wordt uitgedrukt, bijvoorbeeld als feit, bevel of mogelijkheid.',
 			'morphology.attributes.voice.name' => 'Diathese',
+			_ => null,
+		} ?? switch (path) {
 			'morphology.attributes.voice.description' => 'De diathese: actief, medium of passief.',
 			'morphology.attributes.degree.name' => 'Trap',
 			'morphology.attributes.degree.description' => 'De trap van een bijvoeglijk naamwoord of bijwoord: stellend, vergrotend of overtreffend.',
@@ -4322,8 +4358,6 @@ extension on TranslationsNl {
 			'morphology.types.article.name' => 'Lidwoord',
 			'morphology.types.article.description' => 'Een bepaald lidwoord, "de" of "het".',
 			'morphology.types.article.examples' => 'de koning|de Heer',
-			_ => null,
-		} ?? switch (path) {
 			'morphology.types.conjunction.name' => 'Voegwoord',
 			'morphology.types.conjunction.description' => 'Een woord dat andere woorden of zinnen verbindt.',
 			'morphology.types.conjunction.examples' => 'en|maar|want',

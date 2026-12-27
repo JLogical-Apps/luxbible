@@ -129,6 +129,12 @@ class BiblePlanSearchPage extends HookConsumerWidget implements StyledRoute<Stri
                 onPressed: () => launchUrl(Uri.parse(source.link)),
               ),
             StyledDivider(height: 2),
+            if (BiblePlanType.getById(planId)?.about() case final about?)
+              ...StyledSection.child(
+                padding: .only(top: 24),
+                title: t.biblePlans.aboutThisPlan.toText(),
+                child: Text(about, style: context.textStyle.paragraphMd),
+              ).buildChildren(context),
             ...StyledSection(
               padding: .only(top: 24),
               title: t.labels.days.toText(),

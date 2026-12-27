@@ -83,6 +83,23 @@ class TranslationsDe extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$toolbarPresets$de toolbarPresets = _Translations$toolbarPresets$de._(_root);
 	@override late final _Translations$commentaryTypes$de commentaryTypes = _Translations$commentaryTypes$de._(_root);
 	@override late final _Translations$strongDefinition$de strongDefinition = _Translations$strongDefinition$de._(_root);
+	@override Map<String, String> get planAbout => {
+		'equipping_godly_women_through_the_bible': 'Das ist der einfachste Weg: Beginne bei 1. Mose 1 und lies weiter. Du liest etwa drei Kapitel am Tag und beendest jedes Buch, bevor du das nächste beginnst. An Tag 284 erreichst du Matthäus, sodass du in den letzten rund zwölf Wochen nur im Neuen Testament liest.',
+		'esv_through_the_bible': 'An den meisten Tagen liest du einige Kapitel aus dem Alten Testament und einen kürzeren Abschnitt aus dem Neuen Testament. Tag 1 ist 1. Mose 1-2 und Matthäus 1. Du liest jedes Kapitel einmal, ohne bis zum Jahresende auf die Evangelien zu warten.',
+		'one_year_chronological': 'Die Bücher sind aufgeteilt und stehen dort, wo sie in die Geschichte passen. Viele Psalmen erscheinen bei Ereignissen aus Davids Leben, und die Propheten liest du neben den Königen ihrer Zeit. Die vier Evangelien sind miteinander verflochten, und das Neue Testament beginnt in den letzten hundert Tagen.',
+		'five_day_bible_reading': 'Die meisten Lesetage umfassen vier oder fünf Kapitel und nie mehr als sieben. Die Propheten stehen nahe bei den Königen, zu denen sie sprachen, und die vier Evangelien sind über das Jahr verteilt, statt direkt aufeinander zu folgen. Im Laufe des Jahres liest du jedes Kapitel der Bibel einmal.',
+		'heartlight_ot_and_nt': 'Den größten Teil des Jahres liest du aus beiden Testamenten. Innerhalb jedes Testaments stehen die Bücher nahe bei der Geschichte, zu der sie gehören: Die Briefe des Paulus beginnen, während du die Apostelgeschichte liest, und Jona und Amos kommen während 2. Könige vor. Der Plan liegt zwischen dem Lesen von vorne bis hinten und einem streng chronologischen Plan, denn die meisten Bücher bleiben am Stück.',
+		'esv_every_day_in_word': 'Psalmen und Sprüche gehören vom ersten bis zum letzten Tag dazu. Die Sprüche liest du in kleinen Stücken, oft nur ein paar Verse, und die Psalmen liest du zweimal. Die anderen Lesungen laufen daneben her und führen dich einmal durch den Rest der Bibel.',
+		'mcheyne': 'Robert Murray M\'Cheyne, ein schottischer Pfarrer, stellte diesen Plan 1842 für seine Gemeinde zusammen, und er wird bis heute gelesen. An Tag 1 beginnst du gleichzeitig mit 1. Mose, Esra, Matthäus und der Apostelgeschichte. So bist du immer an mehreren Stellen der Geschichte unterwegs.',
+		'esv_literary_study_bible': 'Jeder Tag verbindet vier Stränge: das Gesetz und die Geschichte Israels, die Chronik und die Propheten, Psalmen und Weisheit sowie die Evangelien und Briefe. Vier Bücher liest du im Laufe des Jahres zweimal: Psalmen, Jesaja, Lukas und Römer.',
+		'heartlight_different_topics': 'Der Plan wechselt in einem Rhythmus von sieben Tagen. Die erste Woche führt von 1. Mose zu Josua, Psalmen, Hiob, Jesaja, Matthäus und Römer, und in der nächsten Woche liest du jeweils dort weiter, wo du aufgehört hast. Der Plan endet bei 5. Mose 24, die letzten zehn Kapitel dieses Buches sind also nicht enthalten.',
+		'heartlight_nt_psalms_proverbs': 'An den meisten Tagen liest du ein einziges Kapitel. Das Neue Testament zieht sich durch das ganze Jahr, unterbrochen von Psalmen und einzelnen Kapiteln aus den Sprüchen. Du beginnst mit Psalmen, dann folgen Lukas und die Apostelgeschichte, also das Leben Jesu und die frühe Kirche.',
+		'navigators_5x5x5_nt': 'Das Neue Testament hat 260 Kapitel, und dieser Plan gibt jedem einen eigenen Tag. Er beginnt mit Markus, dann folgt die Apostelgeschichte, und die anderen Evangelien sind über das Jahr verteilt. Die zwei freien Tage pro Woche sind zum Aufholen da oder um zu etwas zurückzukehren, das dir aufgefallen ist.',
+		'esv_gospels_and_epistles': 'Kapitel sind oft in kleinere Abschnitte aufgeteilt, sodass du an den meisten Tagen nur wenige Minuten brauchst. Lukas und Römer liest du zweimal, jedes andere Buch des Neuen Testaments einmal. Es beginnt mit etwa fünf Wochen in Lukas, geht mit der Apostelgeschichte weiter und endet zum Jahresschluss in der Offenbarung.',
+		'esv_pentateuch_and_history_of_israel': 'Du liest 1. Mose bis 2. Könige der Reihe nach, etwa ein Kapitel am Tag, und das Jahr endet mit Hiob. Dieses Tempo lässt Zeit für die Teile, über die man oft schnell hinweggeht, wie die Gesetze in 3. Mose und die Berichte über die Könige Israels.',
+		'esv_chronicles_and_prophets': 'Das Jahr beginnt mit der Chronik, Esra, Nehemia und Ester. Wenn du die Könige und das Exil kennst, geht es zu den Propheten. Du liest sie alle und Jesaja zweimal: einmal zu Beginn der Propheten und noch einmal zum Abschluss des Jahres.',
+		'esv_psalms_and_wisdom_literature': 'An den meisten Tagen liest du einen Psalm oder einen kurzen Abschnitt. Die Psalmen liest du zweimal, dazwischen Sprüche, Prediger und das Hohelied. Es ist der leichteste Plan hier und lässt sich gut mit Gebet, Tagebuch oder einem anderen Plan verbinden. Hiob gehört nicht dazu.',
+	};
 	@override late final _Translations$planTypes$de planTypes = _Translations$planTypes$de._(_root);
 	@override late final _Translations$onboardingSteps$de onboardingSteps = _Translations$onboardingSteps$de._(_root);
 	@override late final _Translations$dictionary$de dictionary = _Translations$dictionary$de._(_root);
@@ -1006,6 +1023,7 @@ class _Translations$biblePlans$de extends Translations$biblePlans$en {
 	@override String deletePlanConfirmation({required Object name}) => 'Möchtest du „${name}“ wirklich löschen?';
 	@override String get mixed => 'Gemischt';
 	@override String get mixedScopeDescription => 'Liest ausgewählte Bücher aus beiden Testamenten.';
+	@override String get aboutThisPlan => 'Über diesen Plan';
 	@override String get startPlanQuestion => 'Plan starten?';
 	@override String get reviewAndReflect => 'Wiederholen & nachdenken';
 	@override String get startPlan => 'Plan starten';
@@ -3947,6 +3965,7 @@ extension on TranslationsDe {
 			'biblePlans.deletePlanConfirmation' => ({required Object name}) => 'Möchtest du „${name}“ wirklich löschen?',
 			'biblePlans.mixed' => 'Gemischt',
 			'biblePlans.mixedScopeDescription' => 'Liest ausgewählte Bücher aus beiden Testamenten.',
+			'biblePlans.aboutThisPlan' => 'Über diesen Plan',
 			'biblePlans.startPlanQuestion' => 'Plan starten?',
 			'biblePlans.reviewAndReflect' => 'Wiederholen & nachdenken',
 			'biblePlans.startPlan' => 'Plan starten',
@@ -4152,6 +4171,21 @@ extension on TranslationsDe {
 			'strongDefinition.idiomaticRendering' => 'Idiomatische Wiedergabe',
 			'strongDefinition.addedWordDescription' => 'Kennzeichnet ein Wort, das neben dem definierten hebräischen oder griechischen Wort ergänzt wird.',
 			'strongDefinition.idiomaticRenderingDescription' => 'Kennzeichnet eine Wiedergabe, die eine typisch hebräische oder griechische Redewendung widerspiegelt.',
+			'planAbout.equipping_godly_women_through_the_bible' => 'Das ist der einfachste Weg: Beginne bei 1. Mose 1 und lies weiter. Du liest etwa drei Kapitel am Tag und beendest jedes Buch, bevor du das nächste beginnst. An Tag 284 erreichst du Matthäus, sodass du in den letzten rund zwölf Wochen nur im Neuen Testament liest.',
+			'planAbout.esv_through_the_bible' => 'An den meisten Tagen liest du einige Kapitel aus dem Alten Testament und einen kürzeren Abschnitt aus dem Neuen Testament. Tag 1 ist 1. Mose 1-2 und Matthäus 1. Du liest jedes Kapitel einmal, ohne bis zum Jahresende auf die Evangelien zu warten.',
+			'planAbout.one_year_chronological' => 'Die Bücher sind aufgeteilt und stehen dort, wo sie in die Geschichte passen. Viele Psalmen erscheinen bei Ereignissen aus Davids Leben, und die Propheten liest du neben den Königen ihrer Zeit. Die vier Evangelien sind miteinander verflochten, und das Neue Testament beginnt in den letzten hundert Tagen.',
+			'planAbout.five_day_bible_reading' => 'Die meisten Lesetage umfassen vier oder fünf Kapitel und nie mehr als sieben. Die Propheten stehen nahe bei den Königen, zu denen sie sprachen, und die vier Evangelien sind über das Jahr verteilt, statt direkt aufeinander zu folgen. Im Laufe des Jahres liest du jedes Kapitel der Bibel einmal.',
+			'planAbout.heartlight_ot_and_nt' => 'Den größten Teil des Jahres liest du aus beiden Testamenten. Innerhalb jedes Testaments stehen die Bücher nahe bei der Geschichte, zu der sie gehören: Die Briefe des Paulus beginnen, während du die Apostelgeschichte liest, und Jona und Amos kommen während 2. Könige vor. Der Plan liegt zwischen dem Lesen von vorne bis hinten und einem streng chronologischen Plan, denn die meisten Bücher bleiben am Stück.',
+			'planAbout.esv_every_day_in_word' => 'Psalmen und Sprüche gehören vom ersten bis zum letzten Tag dazu. Die Sprüche liest du in kleinen Stücken, oft nur ein paar Verse, und die Psalmen liest du zweimal. Die anderen Lesungen laufen daneben her und führen dich einmal durch den Rest der Bibel.',
+			'planAbout.mcheyne' => 'Robert Murray M\'Cheyne, ein schottischer Pfarrer, stellte diesen Plan 1842 für seine Gemeinde zusammen, und er wird bis heute gelesen. An Tag 1 beginnst du gleichzeitig mit 1. Mose, Esra, Matthäus und der Apostelgeschichte. So bist du immer an mehreren Stellen der Geschichte unterwegs.',
+			'planAbout.esv_literary_study_bible' => 'Jeder Tag verbindet vier Stränge: das Gesetz und die Geschichte Israels, die Chronik und die Propheten, Psalmen und Weisheit sowie die Evangelien und Briefe. Vier Bücher liest du im Laufe des Jahres zweimal: Psalmen, Jesaja, Lukas und Römer.',
+			'planAbout.heartlight_different_topics' => 'Der Plan wechselt in einem Rhythmus von sieben Tagen. Die erste Woche führt von 1. Mose zu Josua, Psalmen, Hiob, Jesaja, Matthäus und Römer, und in der nächsten Woche liest du jeweils dort weiter, wo du aufgehört hast. Der Plan endet bei 5. Mose 24, die letzten zehn Kapitel dieses Buches sind also nicht enthalten.',
+			'planAbout.heartlight_nt_psalms_proverbs' => 'An den meisten Tagen liest du ein einziges Kapitel. Das Neue Testament zieht sich durch das ganze Jahr, unterbrochen von Psalmen und einzelnen Kapiteln aus den Sprüchen. Du beginnst mit Psalmen, dann folgen Lukas und die Apostelgeschichte, also das Leben Jesu und die frühe Kirche.',
+			'planAbout.navigators_5x5x5_nt' => 'Das Neue Testament hat 260 Kapitel, und dieser Plan gibt jedem einen eigenen Tag. Er beginnt mit Markus, dann folgt die Apostelgeschichte, und die anderen Evangelien sind über das Jahr verteilt. Die zwei freien Tage pro Woche sind zum Aufholen da oder um zu etwas zurückzukehren, das dir aufgefallen ist.',
+			'planAbout.esv_gospels_and_epistles' => 'Kapitel sind oft in kleinere Abschnitte aufgeteilt, sodass du an den meisten Tagen nur wenige Minuten brauchst. Lukas und Römer liest du zweimal, jedes andere Buch des Neuen Testaments einmal. Es beginnt mit etwa fünf Wochen in Lukas, geht mit der Apostelgeschichte weiter und endet zum Jahresschluss in der Offenbarung.',
+			'planAbout.esv_pentateuch_and_history_of_israel' => 'Du liest 1. Mose bis 2. Könige der Reihe nach, etwa ein Kapitel am Tag, und das Jahr endet mit Hiob. Dieses Tempo lässt Zeit für die Teile, über die man oft schnell hinweggeht, wie die Gesetze in 3. Mose und die Berichte über die Könige Israels.',
+			'planAbout.esv_chronicles_and_prophets' => 'Das Jahr beginnt mit der Chronik, Esra, Nehemia und Ester. Wenn du die Könige und das Exil kennst, geht es zu den Propheten. Du liest sie alle und Jesaja zweimal: einmal zu Beginn der Propheten und noch einmal zum Abschluss des Jahres.',
+			'planAbout.esv_psalms_and_wisdom_literature' => 'An den meisten Tagen liest du einen Psalm oder einen kurzen Abschnitt. Die Psalmen liest du zweimal, dazwischen Sprüche, Prediger und das Hohelied. Es ist der leichteste Plan hier und lässt sich gut mit Gebet, Tagebuch oder einem anderen Plan verbinden. Hiob gehört nicht dazu.',
 			'planTypes.throughTheBible' => 'Durch die Bibel',
 			'planTypes.chronological' => 'Chronologisch in einem Jahr',
 			'planTypes.oldAndNewTestament' => 'Altes und Neues Testament',
@@ -4304,6 +4338,8 @@ extension on TranslationsDe {
 			'morphology.attributes.voice.name' => 'Diathese',
 			'morphology.attributes.voice.description' => 'Die Diathese: Aktiv, Medium oder Passiv.',
 			'morphology.attributes.degree.name' => 'Steigerung',
+			_ => null,
+		} ?? switch (path) {
 			'morphology.attributes.degree.description' => 'Die Steigerungsstufe eines Adjektivs oder Adverbs: Positiv, Komparativ oder Superlativ.',
 			'morphology.attributes.stem.name' => 'Stamm',
 			'morphology.attributes.stem.description' => 'Der Verbalstamm (Binjan), etwa Qal, Nifal oder Piel.',
@@ -4320,8 +4356,6 @@ extension on TranslationsDe {
 			'morphology.types.article.examples' => 'der König|der Herr',
 			'morphology.types.conjunction.name' => 'Konjunktion',
 			'morphology.types.conjunction.description' => 'Ein Wort, das andere Wörter oder Sätze verbindet.',
-			_ => null,
-		} ?? switch (path) {
 			'morphology.types.conjunction.examples' => 'und|aber|denn',
 			'morphology.types.preposition.name' => 'Präposition',
 			'morphology.types.preposition.description' => 'Setzt ein Substantiv oder Pronomen in Beziehung zu anderen Wörtern.',

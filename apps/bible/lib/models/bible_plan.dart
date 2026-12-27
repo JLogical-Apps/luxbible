@@ -449,6 +449,8 @@ enum BiblePlanType {
     advent => t.planTypes.adventDescription,
   };
 
+  String? about() => t.planAbout[name];
+
   BiblePlanSource? get source => switch (this) {
     equipping_godly_women_through_the_bible => BiblePlanSource(
       name: 'Equipping Godly Women',
