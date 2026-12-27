@@ -62,6 +62,12 @@ class BiblePlanHistory extends _$BiblePlanHistory {
     getFile(instanceId).writeAsStringSync(jsonEncode(entry.toJson()));
   }
 
+  void replaceAll(Map<String, BiblePlanHistoryEntry> entryByInstanceId) {
+    if (directory.existsSync()) directory.deleteSync(recursive: true);
+    entryByInstanceId.forEach(store);
+    state = entryByInstanceId;
+  }
+
   void delete(String instanceId) {
     final file = getFile(instanceId);
     if (file.existsSync()) file.deleteSync();

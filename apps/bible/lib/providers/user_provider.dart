@@ -23,6 +23,8 @@ part 'user_provider.g.dart';
 class UserNotifier extends _$UserNotifier {
   SharedPreferences get sharedPreferences => ref.watch(sharedPreferencesServiceProvider);
 
+  int replacementCount = 0;
+
   @override
   User build() => userOrNull ?? newUser;
 
@@ -67,6 +69,13 @@ class UserNotifier extends _$UserNotifier {
     save();
     if (shouldRequestReview) requestReviewIfEligible();
     return state;
+  }
+
+  // Skips the analytics and review prompt in update, since the user did none of what the new data records.
+  void replace(User user) {
+    replacementCount++;
+    state = user.withActiveDay(DateTime.now());
+    save();
   }
 
   void save() => userFile.writeAsStringSync(jsonEncode(state.toJson()));

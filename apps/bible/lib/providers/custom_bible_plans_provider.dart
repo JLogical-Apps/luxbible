@@ -43,6 +43,12 @@ class CustomBiblePlans extends _$CustomBiblePlans {
     getFile(id).writeAsStringSync(jsonEncode(plan.toJson()));
   }
 
+  void replaceAll(Map<String, BiblePlan> planById) {
+    if (directory.existsSync()) directory.deleteSync(recursive: true);
+    planById.forEach(store);
+    state = planById;
+  }
+
   void delete(String id) {
     final file = getFile(id);
     if (file.existsSync()) file.deleteSync();

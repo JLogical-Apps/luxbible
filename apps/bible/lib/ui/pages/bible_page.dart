@@ -15,6 +15,10 @@ class BiblePage extends HookConsumerWidget implements StyledRoute<void> {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     useMessage(ref.watch(userProvider), .anonymousAnalytics);
-    return StyledPage(backgroundColor: .backgroundPrimary, body: BibleBody());
+    return StyledPage(
+      backgroundColor: .backgroundPrimary,
+      // The reader saves its in-memory position and history, which would overwrite imported or deleted data.
+      body: BibleBody(key: ValueKey(ref.read(userProvider.notifier).replacementCount)),
+    );
   }
 }
