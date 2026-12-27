@@ -7,6 +7,8 @@ const config = {
         destination: '/articles/stop-getting-distracted',
         permanent: false,
       },
+      // Posts and older shared links still point here.
+      { source: '/plans/advent', destination: '/', permanent: false },
     ];
   },
 };

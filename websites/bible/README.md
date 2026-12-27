@@ -35,7 +35,7 @@ Direct messages use `direct_message` as the campaign.
 
 ## Structure
 
-- `app/` — routes (`page.tsx` = home, `privacy-policy/`, `resources/lxbp/`, `resources/lxn/`, `plans/advent/`).
+- `app/` — routes (`page.tsx` = home, `privacy-policy/`, `resources/lxbp/`, `resources/lxn/`).
   Pages are composed by assembling blocks.
 - `components/blocks/` — content blocks (Hero pieces, FeatureShowcase, CtaButton,
   AppStoreButtons).
@@ -43,12 +43,6 @@ Direct messages use `direct_message` as the campaign.
 - `components/backgrounds/` — dots / grid section backgrounds.
 - `components/ui/` — primitives (`Button`, `Carousel`).
 - `lib/site.ts` — central config (URLs, social, store links).
-- `data/advent.json` — the Advent plan's day titles, for the day shown on `/plans/advent`, taken
-  from `content/sources/lux_plans/advent.md`. Refresh it when a day's title changes.
-  Nothing on the site links to the page; it's reached from shared links and the sitemap.
-- `public/media/advent/` — the Advent page's phone recordings, made with the app's
-  [recording tool](../../apps/bible/tool/screenshots/README.md#demo-recordings-for-reels) and
-  encoded to 540px-wide WebM (plus MP4 for the hero loop). `PhoneFrame` lays the bezel over them.
 - `public/media/iphone-frame.webp` — Xcode's iPhone 15 Pro Simulator bezel for `PhoneFrame`,
   rendered with `swift scripts/render-iphone-frame.swift public/media/iphone-frame.webp` (needs
   Xcode and `cwebp`). If the screen rect it prints changes, update `PhoneFrame` to match.
@@ -60,7 +54,7 @@ Deployed on Vercel as a Next.js site.
 
 The `app.luxbible.app` domain serves `/passage/<OSIS selection>` and `/plans/<plan ID>` from
 this project as browser fallbacks for app links. The same routes on the main domain are regular
-pages: `/plans/advent` is the public Advent page, and only the app domain sends Android visitors on
+pages, and only the app domain sends Android visitors on
 to Lux or Google Play. Assign the subdomain to this Vercel project
 and serve the association files in `public/.well-known/` from it. Verify both
 files are reachable over HTTPS without redirects before treating app links as live.
