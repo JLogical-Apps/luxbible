@@ -89,6 +89,8 @@ These choices can look like bugs or gaps but are deliberate.
   Annotations page.
 - Lux asks about a daily Verse of the Day reminder once, ever, and about a plan reminder once per run.
 - Merging a notebook file never changes the existing notebook's name or color, and an invalid file fails as a whole.
+- Importing data replaces everything instead of merging, and can't be undone. The file has no version field, so Lux
+  rejects a file it can't read in full and suggests updating both devices.
 - Shared plans leave out reflection answers, reminders, and completion times. Shared notebooks leave out annotation times
   and plan days.
 - While reading a plan day, the toolbar's long-press shortcut and history swipes are off, and Bookmark and Bible Plans
@@ -99,8 +101,6 @@ These choices can look like bugs or gaps but are deliberate.
 ## Current Limitations
 
 - No accounts, cross-device sync, or cloud backup
-- No export of all user data at once. Notebooks and plans export individually, but bookmarks, settings, and plan history
-  don't
 - No full-text search of annotation notes
 - No complete history page
 - No bookmark folders or tags

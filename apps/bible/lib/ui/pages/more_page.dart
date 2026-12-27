@@ -18,6 +18,9 @@ import 'package:bible/ui/pages/resource_order_settings_page.dart';
 import 'package:bible/ui/pages/text_selection_settings_page.dart';
 import 'package:bible/ui/pages/theme_settings_page.dart';
 import 'package:bible/ui/pages/verse_selection_settings_page.dart';
+import 'package:bible/ui/sheets/user_data_delete_sheet.dart';
+import 'package:bible/ui/sheets/user_data_export_sheet.dart';
+import 'package:bible/ui/sheets/user_data_import_sheet.dart';
 import 'package:bible/ui/sheets/whats_new_sheet.dart';
 import 'package:bible/utils/extensions/ref_extensions.dart';
 import 'package:flutter/material.dart';
@@ -223,6 +226,31 @@ class MorePage extends HookConsumerWidget implements StyledRoute<VerseSelection>
                   title: t.settings.language.toText(),
                   leading: Symbols.language.toIcon(),
                   onPressed: () => AppSettings.openAppSettings(type: .appLocale),
+                ),
+              ],
+            ),
+          ),
+          StyledSection.child(
+            title: t.userData.title.toText(),
+            child: StyledCard(
+              children: [
+                StyledListItem(
+                  title: t.userData.exportData.toText(),
+                  subtitle: t.userData.exportDescription.toText(),
+                  leading: Symbols.ios_share.toIcon(),
+                  onPressed: () => UserDataExportSheet.show(context),
+                ),
+                StyledListItem(
+                  title: t.userData.importData.toText(),
+                  subtitle: t.userData.importDescription.toText(),
+                  leading: Symbols.download.toIcon(),
+                  onPressed: () => UserDataImportSheet.pickFile(context),
+                ),
+                StyledListItem(
+                  title: t.userData.deleteAllData.toText(),
+                  subtitle: t.userData.deleteDescription.toText(),
+                  leading: Symbols.delete.toIcon(),
+                  onPressed: () => UserDataDeleteSheet.show(context),
                 ),
               ],
             ),

@@ -12,7 +12,6 @@ The items in this file are areas Lux may explore. They are not commitments, sche
 - Optional accounts
 - Cross-device sync
 - Cloud backup
-- User-data export
 
 ## Bible Content
 
