@@ -114,20 +114,24 @@ class BiblePlanSearchPage extends HookConsumerWidget implements StyledRoute<Stri
             ),
           ),
           children: [
-            BiblePlanTile(planId: planId, plan: plan, showTags: false),
-            StyledListItem(
-              leading: Symbols.calendar_month.toIcon(),
-              title: t.labels.duration.toText(),
-              subtitle: t.biblePlans.dayCount(count: plan.dayCount).toText(),
+            StyledList(
+              children: [
+                BiblePlanTile(planId: planId, plan: plan, showTags: false),
+                StyledListItem(
+                  leading: Symbols.calendar_month.toIcon(),
+                  title: t.labels.duration.toText(),
+                  subtitle: t.biblePlans.dayCount(count: plan.dayCount).toText(),
+                ),
+                if (BiblePlanType.getById(planId)?.source case final source?)
+                  StyledListItem(
+                    leading: Symbols.source.toIcon(),
+                    title: t.labels.source.toText(),
+                    subtitle: source.name.toText(),
+                    trailing: Symbols.arrow_outward.toIcon(),
+                    onPressed: () => launchUrl(Uri.parse(source.link)),
+                  ),
+              ],
             ),
-            if (BiblePlanType.getById(planId)?.source case final source?)
-              StyledListItem(
-                leading: Symbols.source.toIcon(),
-                title: t.labels.source.toText(),
-                subtitle: source.name.toText(),
-                trailing: Symbols.arrow_outward.toIcon(),
-                onPressed: () => launchUrl(Uri.parse(source.link)),
-              ),
             StyledDivider(height: 2),
             if (BiblePlanType.getById(planId)?.about() case final about?)
               ...StyledSection.child(
