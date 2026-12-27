@@ -3079,8 +3079,8 @@ class Translations$planTypes$en {
 	/// en: 'Psalms and Wisdom Literature'
 	String get psalmsAndWisdom => 'Psalms and Wisdom Literature';
 
-	/// en: 'A classic plan with four short readings a day. You read through the Old Testament once and the New Testament and Psalms twice in a year.'
-	String get mcheyneDescription => 'A classic plan with four short readings a day. You read through the Old Testament once and the New Testament and Psalms twice in a year.';
+	/// en: 'A classic plan with four readings a day. You read through the Old Testament once and the New Testament and Psalms twice in a year.'
+	String get mcheyneDescription => 'A classic plan with four readings a day. You read through the Old Testament once and the New Testament and Psalms twice in a year.';
 
 	/// en: 'Read the whole Bible in a year, arranged in the order the events actually happened.'
 	String get chronologicalDescription => 'Read the whole Bible in a year, arranged in the order the events actually happened.';
@@ -3091,8 +3091,8 @@ class Translations$planTypes$en {
 	/// en: 'Spend the year in the New Testament, journeying through the Gospels and the letters of the apostles.'
 	String get gospelsAndEpistlesDescription => 'Spend the year in the New Testament, journeying through the Gospels and the letters of the apostles.';
 
-	/// en: 'Four readings a day from the Old Testament, New Testament, Psalms, and Proverbs, covering the whole Bible in a year, with Psalms & Proverbs twice.'
-	String get everyDayInTheWordDescription => 'Four readings a day from the Old Testament, New Testament, Psalms, and Proverbs, covering the whole Bible in a year, with Psalms & Proverbs twice.';
+	/// en: 'Four readings a day from the Old Testament, New Testament, Psalms, and Proverbs, covering the whole Bible in a year, with Psalms twice.'
+	String get everyDayInTheWordDescription => 'Four readings a day from the Old Testament, New Testament, Psalms, and Proverbs, covering the whole Bible in a year, with Psalms twice.';
 
 	/// en: 'Experience the Bible over a year grouped by its literary styles, moving through story, poetry, and letters.'
 	String get literaryStudyDescription => 'Experience the Bible over a year grouped by its literary styles, moving through story, poetry, and letters.';
@@ -3103,8 +3103,8 @@ class Translations$planTypes$en {
 	/// en: 'Journey through the five books of Moses and the history of Israel over a year.'
 	String get pentateuchAndHistoryDescription => 'Journey through the five books of Moses and the history of Israel over a year.';
 
-	/// en: 'Spend the year in the Psalms and wisdom books like Proverbs, Job, and Ecclesiastes.'
-	String get psalmsAndWisdomDescription => 'Spend the year in the Psalms and wisdom books like Proverbs, Job, and Ecclesiastes.';
+	/// en: 'Spend the year in the Psalms and wisdom books like Proverbs and Ecclesiastes.'
+	String get psalmsAndWisdomDescription => 'Spend the year in the Psalms and wisdom books like Proverbs and Ecclesiastes.';
 
 	/// en: 'Advent'
 	String get advent => 'Advent';
@@ -6834,15 +6834,15 @@ extension on Translations {
 			'planTypes.pentateuchAndHistory' => 'Pentateuch and History of Israel',
 			'planTypes.chroniclesAndProphets' => 'Chronicles and Prophets',
 			'planTypes.psalmsAndWisdom' => 'Psalms and Wisdom Literature',
-			'planTypes.mcheyneDescription' => 'A classic plan with four short readings a day. You read through the Old Testament once and the New Testament and Psalms twice in a year.',
+			'planTypes.mcheyneDescription' => 'A classic plan with four readings a day. You read through the Old Testament once and the New Testament and Psalms twice in a year.',
 			'planTypes.chronologicalDescription' => 'Read the whole Bible in a year, arranged in the order the events actually happened.',
 			'planTypes.throughTheBibleDescription' => 'Read straight through the whole Bible in a year, from Genesis to Revelation.',
 			'planTypes.gospelsAndEpistlesDescription' => 'Spend the year in the New Testament, journeying through the Gospels and the letters of the apostles.',
-			'planTypes.everyDayInTheWordDescription' => 'Four readings a day from the Old Testament, New Testament, Psalms, and Proverbs, covering the whole Bible in a year, with Psalms & Proverbs twice.',
+			'planTypes.everyDayInTheWordDescription' => 'Four readings a day from the Old Testament, New Testament, Psalms, and Proverbs, covering the whole Bible in a year, with Psalms twice.',
 			'planTypes.literaryStudyDescription' => 'Experience the Bible over a year grouped by its literary styles, moving through story, poetry, and letters.',
 			'planTypes.chroniclesAndProphetsDescription' => 'A year that pairs the history in Chronicles with the messages of the Prophets.',
 			'planTypes.pentateuchAndHistoryDescription' => 'Journey through the five books of Moses and the history of Israel over a year.',
-			'planTypes.psalmsAndWisdomDescription' => 'Spend the year in the Psalms and wisdom books like Proverbs, Job, and Ecclesiastes.',
+			'planTypes.psalmsAndWisdomDescription' => 'Spend the year in the Psalms and wisdom books like Proverbs and Ecclesiastes.',
 			'planTypes.advent' => 'Advent',
 			'planTypes.adventDescription' => 'Read toward Christmas with daily passages and study notes, following the people who waited for and welcomed Jesus.',
 			'planTypes.oldAndNewTestamentDescription' => 'Read the whole Bible in one year, following the Old and New Testaments together in canonical order.',
