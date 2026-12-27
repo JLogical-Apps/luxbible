@@ -11,6 +11,14 @@ import { articles, getArticleHref } from '@/lib/articles';
 import { getPlanHref, plans } from '@/lib/plans';
 import { site } from '@/lib/site';
 
+const footerPlanIds = [
+  'five_day_bible_reading',
+  'mcheyne',
+  'one_year_chronological',
+  'equipping_godly_women_through_the_bible',
+  'navigators_5x5x5_nt',
+];
+
 const footerColumns = [
   {
     title: 'Lux Bible',
@@ -25,8 +33,13 @@ const footerColumns = [
   },
   {
     title: 'Bible Plans',
-    href: undefined,
-    links: plans.map((plan) => ({ name: plan.name, href: getPlanHref(plan) })),
+    href: '/plans',
+    links: [
+      ...plans
+        .filter(({ id }) => footerPlanIds.includes(id))
+        .map((plan) => ({ name: plan.name, href: getPlanHref(plan) })),
+      { name: 'All Plans', href: '/plans' },
+    ],
   },
   {
     title: 'Articles',

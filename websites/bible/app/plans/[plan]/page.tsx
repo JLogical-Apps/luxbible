@@ -1,5 +1,5 @@
-import { IconCheck, IconX } from '@tabler/icons-react';
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ReactNode } from 'react';
 
@@ -21,6 +21,7 @@ import {
   getPlanCampaign,
   getPlanHref,
   getPlanWeeks,
+  hasFullSchedule,
   plans,
 } from '@/lib/plans';
 import { site } from '@/lib/site';
@@ -72,20 +73,12 @@ export default function PlanPage({ params }: Props) {
 
   const campaign = getPlanCampaign(plan);
   const weeks = getPlanWeeks(plan);
-  const fits = [
-    { title: 'A good fit if', items: plan.goodFor, Icon: IconCheck },
-    {
-      title: 'Maybe not if',
-      items: plan.lessSuitedFor,
-      Icon: IconX,
-    },
-  ];
 
   return (
     <Page>
       <div className="container max-w-4xl py-16 lg:py-20 xl:py-24">
         <PageHeader
-          tagline="Bible Reading Plan"
+          tagline={<Link href="/plans">Bible Plans</Link>}
           title={plan.name}
           subtitle={plan.description}
         >
@@ -114,28 +107,10 @@ export default function PlanPage({ params }: Props) {
           </Card>
         </PlanSection>
 
-        <PlanSection title="Is This Plan for You?">
+        <PlanSection title="About This Plan">
           <div className="space-y-4 text-foreground-soft leading-7">
             {plan.overview.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
-            ))}
-          </div>
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
-            {fits.map(({ title, items, Icon }) => (
-              <Card key={title}>
-                <h3 className="font-serif text-lg font-bold">{title}</h3>
-                <ul className="mt-4 space-y-3 text-foreground-soft">
-                  {items.map((item) => (
-                    <li key={item} className="flex gap-3">
-                      <Icon
-                        size={20}
-                        className="mt-0.5 shrink-0 text-foreground-muted"
-                      />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </Card>
             ))}
           </div>
         </PlanSection>
@@ -160,13 +135,18 @@ export default function PlanPage({ params }: Props) {
           </ol>
         </PlanSection>
 
-        <PlanSection
-          title="Full Schedule"
-          subtitle="Every reading, week by week."
-        >
-          <PlanSchedule weeks={weeks} />
-          <p className="mt-8 text-sm text-foreground-muted">
-            {plan.name} is by {plan.source.author}. {plan.source.terms}{' '}
+        {hasFullSchedule(plan) && (
+          <PlanSection
+            title="Full Schedule"
+            subtitle="Every reading, week by week."
+          >
+            <PlanSchedule weeks={weeks} />
+          </PlanSection>
+        )}
+
+        <p className="mt-8 text-sm text-foreground-muted">
+          {plan.name} is by {plan.source.author}. {plan.source.terms}{' '}
+          {plan.source.url && (
             <a
               href={plan.source.url}
               target="_blank"
@@ -174,8 +154,8 @@ export default function PlanPage({ params }: Props) {
             >
               Visit the publisher
             </a>
-          </p>
-        </PlanSection>
+          )}
+        </p>
       </div>
 
       <DownloadSection
@@ -183,7 +163,6 @@ export default function PlanPage({ params }: Props) {
         subtitle={`Follow ${plan.name} in Lux, free and with no ads or account.`}
       />
       <StickyDownloadBar
-        title={plan.name}
         showAfterId="hero-download"
         defaultCampaign={campaign}
       />

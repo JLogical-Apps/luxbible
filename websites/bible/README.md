@@ -48,7 +48,7 @@ more space. Build new pages from the shared pieces before adding styles.
 
 ## Structure
 
-- `app/` — routes (`page.tsx` = home, `privacy-policy/`, `resources/lxbp/`, `resources/lxn/`, `plans/[plan]/`).
+- `app/` — routes (`page.tsx` = home, `privacy-policy/`, `resources/lxbp/`, `resources/lxn/`, `plans/`, `plans/[plan]/`).
   Pages are composed by assembling blocks.
 - `components/blocks/` — content blocks (Hero pieces, FeatureShowcase, CtaButton,
   AppStoreButtons).
@@ -59,8 +59,9 @@ more space. Build new pages from the shared pieces before adding styles.
 - `lib/plans.ts`: the included plans that have a page, with each page's copy. `/plans/[plan]` answers
   to both the plan's app ID and its slug, and the slug is canonical.
 - `data/plans/`: plan readings copied from the app by
-  `tools/content/bin/generate_website_plans_json.dart`. To add a page, add the plan's ID there, run
-  it, then add an entry to `lib/plans.ts`. Check the publisher's terms before showing a full schedule.
+  `tools/content/bin/generate_website_plans_json.dart`. To add a page, run it, then add an entry to
+  `lib/plans.ts`. Plans only get their first week unless the script lists them as shareable in full,
+  so check the publisher's terms before adding one there.
 - `public/media/iphone-frame.webp` — Xcode's iPhone 15 Pro Simulator bezel for `PhoneFrame`,
   rendered with `swift scripts/render-iphone-frame.swift public/media/iphone-frame.webp` (needs
   Xcode and `cwebp`). If the screen rect it prints changes, update `PhoneFrame` to match.

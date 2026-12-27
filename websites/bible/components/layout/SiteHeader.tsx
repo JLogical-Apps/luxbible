@@ -16,6 +16,9 @@ export default function SiteHeader() {
           />
         </Link>
         <nav aria-label="Main navigation" className="flex items-center gap-6">
+          <Link href="/plans" className="text-sm font-semibold">
+            Bible Plans
+          </Link>
           <Link href="/articles" className="text-sm font-semibold">
             Articles
           </Link>
