@@ -9,13 +9,15 @@ the OV text in `html` and the 1888 Statenvertaling in `sv1888`, both in the
 Statenvertaling's own numbering.
 
 OV rendering follows the site's defaults (js/ovTekst.js), except that
-measures aren't converted and notes, cross-references, and added-word marks are
-left out:
+measures aren't converted and commentary notes, cross-references, and added-word
+marks are left out:
   * JAHWEH becomes HEERE with the site's article rules, and "Heer" in section
     headings becomes "Heere", as the verse text already writes it.
   * Section headings (pericopes) become <title type="section">.
-  * Jesus's words in the Gospels (`god-speaks`, minus the Father's voice from
-    heaven) become <q who="Jesus">.
+  * God's words (`god-speaks`), in both testaments, become <q who="God">.
+  * Notes that give another or a literal rendering become <note>. A few have no
+    marker in the text: those that quote the words they explain go at the end of
+    the verse, and the others are left out because nothing says what they explain.
 
 Versification: the Statenvertaling follows the Hebrew chapter breaks in a few
 books and numbers Psalm titles as verses. SEGMENTS maps those to KJV slots;
@@ -57,7 +59,6 @@ SLUGS = (
 KJV_BOOKS = canons["kjv"]["ot"] + canons["kjv"]["nt"]
 KJV_VERSES = {b[1]: b[3] for b in KJV_BOOKS}
 OSIS = [b[1] for b in KJV_BOOKS]
-GOSPELS = {"Matt", "Mark", "Luke", "John"}
 
 # Statenvertaling -> KJV where the chapter or verse breaks part.
 # ((sv_chapter, first_verse, last_verse), (kjv_chapter, first_kjv_verse)); a range
@@ -84,8 +85,9 @@ SEGMENTS = {
 }
 FOLDS = {("1Sam", 20, 43), ("1Kgs", 22, 44), ("John", 1, 39), ("Rom", 7, 26)}
 
-# The Father's voice from heaven is marked like Jesus's words.
-VOICE_FROM_HEAVEN = re.compile(r"stem (?:kwam )?uit de (?:hemel|wolk)")
+# "Of, ...", "Hebreeuws: ...", optionally after the words being explained ("de beek Kidron: Anders, ...").
+TRANSLATION_NOTE = re.compile(
+    r"^(?P<quote>[^:.;]{1,40}: ?)?(?:Of[ :,]|Anders\b|Hebreeuws\b|Hebr\.|Grieks\b|Gr\.)")
 
 
 def resolve(osis, ch, v, psalm_offsets):
@@ -121,35 +123,62 @@ GOD_NAME_RULES = [
 ]
 
 
-def render_names(text, is_heading=False):
-    if is_heading:
-        text = re.sub(r"\bHeer\b", TITEL, text)
+RENDERED_NAMES = {"JAHWEH": NAAM, "HEERE": NAAM, "HEER": NAAM, "Adonai": TITEL}
+
+
+def move_offset(offset, match, replacement):
+    """Where a note marker at `offset` inside a rewritten name phrase ends up within `replacement`."""
+    before = match.group()[:offset]
+    if replacement.startswith(before):
+        return offset
+    name = next((n for n in RENDERED_NAMES if before.endswith(n)), None)
+    return replacement.index(RENDERED_NAMES[name]) + len(RENDERED_NAMES[name]) if name else len(replacement)
+
+
+def render_names_with_offsets(text, offsets):
     for pattern, replacement, flags in GOD_NAME_RULES:
+        matches = [(m, m.expand(replacement)) for m in re.finditer(pattern, text, flags=flags)]
+
+        def moved(offset):
+            shift = 0
+            for match, new in matches:
+                if offset <= match.start():
+                    break
+                if offset < match.end():
+                    return match.start() + shift + move_offset(offset - match.start(), match, new)
+                shift += len(new) - len(match.group())
+            return offset + shift
+
+        offsets = [moved(offset) for offset in offsets]
         text = re.sub(pattern, replacement, text, flags=flags)
-    return text
+    return text, offsets
+
+
+def render_names(text, is_heading_or_note=False):
+    if is_heading_or_note:
+        text = re.sub(r"\bHeer\b", TITEL, text)
+    return render_names_with_offsets(text, [])[0]
 
 
 class VerseHtml(HTMLParser):
-    """Splits a verse's HTML into (text, is_jesus) runs, dropping note markers."""
+    """Splits a verse's HTML into (text, is_god) runs and records where each note marker sits."""
 
-    def __init__(self, is_gospel):
+    def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.is_gospel = is_gospel
         self.runs = []
+        self.markers = {}
         self.stack = []
         self.skip_depth = 0
-        self.since_last_speech = ""
 
     def handle_starttag(self, tag, attrs):
-        classes = dict(attrs).get("class", "") or ""
+        attrs = dict(attrs)
+        if tag == "sup" and "data-note" in attrs:
+            # Offsets count the separator that ov_body puts between runs.
+            self.markers[attrs["data-note"]] = sum(len(text) for text, _ in self.runs) + max(0, len(self.runs) - 1)
         if tag == "sup" or self.skip_depth:
             self.skip_depth += 1
             return
-        is_jesus = (self.is_gospel and "god-speaks" in classes
-                    and not VOICE_FROM_HEAVEN.search(self.since_last_speech))
-        if "god-speaks" in classes:
-            self.since_last_speech = ""
-        self.stack.append(is_jesus)
+        self.stack.append("god-speaks" in (attrs.get("class") or ""))
 
     def handle_endtag(self, tag):
         if self.skip_depth:
@@ -161,28 +190,55 @@ class VerseHtml(HTMLParser):
     def handle_data(self, data):
         if self.skip_depth:
             return
-        is_jesus = any(self.stack)
-        if not is_jesus:
-            self.since_last_speech += data
-        if self.runs and self.runs[-1][1] == is_jesus:
-            self.runs[-1] = (self.runs[-1][0] + data, is_jesus)
+        is_god = any(self.stack)
+        if self.runs and self.runs[-1][1] == is_god:
+            self.runs[-1] = (self.runs[-1][0] + data, is_god)
         else:
-            self.runs.append((data, is_jesus))
+            self.runs.append((data, is_god))
 
 
-def ov_body(verse_html, is_gospel):
-    parser = VerseHtml(is_gospel)
-    parser.feed(verse_html)
+def note_xml(note):
+    # Some notes repeat their own marker number in the text.
+    text = re.sub(rf"^{re.escape(note['marker'])} ", "", note["text"])
+    text = re.sub(r"\s+", " ", render_names(text, is_heading_or_note=True)).strip()
+    return f"<note>{html.escape(text, quote=False)}</note>"
+
+
+def ov_body(verse):
+    parser = VerseHtml()
+    parser.feed(verse["html"])
     parser.close()
     # Names are rendered over the joined text so the article rules see across runs.
-    marker = "\u0001"
-    joined = render_names(marker.join(text for text, _ in parser.runs))
-    texts = joined.split(marker)
+    separator = "\u0001"
+    joined = separator.join(text for text, _ in parser.runs)
+
+    placed, omitted = [], []
+    for note in verse["notes"]:
+        match = TRANSLATION_NOTE.match(note["text"])
+        if note["kind"] != "explanatory" or not match:
+            continue
+        offset = parser.markers.get(note["marker"], len(joined) if match["quote"] else None)
+        if offset is None:
+            omitted.append(note)
+        else:
+            placed.append((offset, note_xml(note)))
+
+    joined, offsets = render_names_with_offsets(joined, [offset for offset, _ in placed])
+    notes = list(zip(offsets, (xml for _, xml in placed)))
+    texts = joined.split(separator)
     assert len(texts) == len(parser.runs), "name rules must not touch run boundaries"
-    return "".join(
-        f'<q who="Jesus">{html.escape(text, quote=False)}</q>' if is_jesus else html.escape(text, quote=False)
-        for text, (_, is_jesus) in zip(texts, parser.runs)
-    ).strip()
+
+    body, start = "", 0
+    for text, (_, is_god) in zip(texts, parser.runs):
+        end = start + len(text)
+        run, cursor = "", start
+        for offset, xml in sorted((n for n in notes if start <= n[0] <= end), key=lambda n: n[0]):
+            run += html.escape(joined[cursor:offset], quote=False) + xml
+            cursor = offset
+        run += html.escape(joined[cursor:end], quote=False)
+        body += f'<q who="God">{run}</q>' if is_god else run
+        start = end + 1
+    return body.strip(), len(placed), len(omitted)
 
 
 def download_missing():
@@ -204,7 +260,7 @@ def download_missing():
 def main():
     download_missing()
     collected = {"ov": {}, "sv": {}}
-    remapped = 0
+    remapped = placed_notes = omitted_notes = 0
     for slug, osis in zip(SLUGS, OSIS):
         with open(os.path.join(SOURCE_DIR, f"{slug}.json"), encoding="utf-8") as fh:
             book = json.load(fh)["book"]
@@ -216,7 +272,7 @@ def main():
             ch = chapter["n"]
             headings = {}
             for p in chapter.get("pericopes", []):
-                headings.setdefault(p["verse"], []).append(render_names(p["title"], is_heading=True))
+                headings.setdefault(p["verse"], []).append(render_names(p["title"], is_heading_or_note=True))
             for verse in chapter["verses"]:
                 v = verse["n"]
                 kc, kv = resolve(osis, ch, v, psalm_offsets)
@@ -227,8 +283,11 @@ def main():
                 titles = "".join(
                     f'<title type="section">{html.escape(t, quote=False)}</title>' for t in headings.get(v, [])
                 )
+                body, placed, omitted = ov_body(verse)
+                placed_notes += placed
+                omitted_notes += omitted
                 rows = {
-                    "ov": titles + ov_body(verse["html"], osis in GOSPELS),
+                    "ov": titles + body,
                     "sv": html.escape(re.sub(r"\s+", " ", verse.get("sv1888") or "").strip(), quote=False),
                 }
                 for name, body in rows.items():
@@ -251,6 +310,7 @@ def main():
             with open(os.path.join(out_dir, f"{osis}.xml"), "w", encoding="utf-8") as fh:
                 fh.write("\n".join(lines) + "\n")
 
+    print(f"ov: {placed_notes} footnotes, {omitted_notes} translation notes without a marker left out")
     for name, books in collected.items():
         filled = {(o, kc, kv) for o, rows in books.items() for kc, kv, _, _ in rows}
         empty = [f"{o} {c}:{v}" for o in OSIS for c, n in enumerate(KJV_VERSES[o], 1) for v in range(1, n + 1)

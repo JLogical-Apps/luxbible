@@ -61,6 +61,9 @@ User data lives only on the device, so a decoding mistake loses it for good.
   verses that share a Lux reference are combined when read. The scripts in `tools/content/python/` hold each mapping.
 - SV and OV come from OpenVertaling rather than CrossWire's DutSVV module, which misplaced Psalm titles and several
   chapters.
+- OV shows everything its source marks as God's words in red, in both testaments, while other Bibles only mark Jesus's
+  words. Its footnotes are only the marginal notes that give another or a literal rendering, because all 59,000 would
+  bury the text.
 - The video catalog, map passages, and links between Tyndale articles and dictionary entries are curated by hand in
   `content/sources/`. BibleProject's Streetlights remixes are left out because they repeat other videos, and its
   localized versions are left out for now.

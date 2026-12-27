@@ -35,6 +35,7 @@ void main() {
               file.readAsStringSync(),
               verseParagraphs: !translation.hasParagraphs,
               redLetters: translation.hasRedLetters,
+              footnotes: translation.hasFootnotes,
             ),
           )
           .sortedBy((book) => book.bookType.index),

@@ -24,7 +24,8 @@ The items in this file are areas Lux may explore. They are not commitments, sche
 - AI-assisted study tools
 - A Dutch commentary from the Statenvertaling's kanttekeningen (marginal notes), using the CC0 modern-Dutch revision
   that [OpenVertaling](https://openvertaling.nl) publishes beside each verse. The data has 1 to 2 notes per verse,
-  each anchored to a word, which fits the Commentary panel better than inline footnotes. Their cross-reference notes
+  each anchored to a word, which fits the Commentary panel better than inline footnotes. The
+  notes that only give another or a literal rendering are already OV footnotes. The cross-reference notes
   would come along as text. The verse-level references next to them would not replace OpenBible: they're
   0.4 to 1.6 per verse, about two thirds already in OpenBible, and some are UBS parallels under CC BY-SA.
 

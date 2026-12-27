@@ -341,7 +341,7 @@ enum BibleTranslation {
   };
 
   bool get hasFootnotes => switch (this) {
-    bsb || msb || kjv || nasb95 || amp || niv11 || csb || nlt || nkjv || asv || web || hfa || ntr || tsi => true,
+    bsb || msb || kjv || nasb95 || amp || niv11 || csb || nlt || nkjv || asv || web || hfa || ntr || tsi || ov => true,
     _ => false,
   };
 

@@ -140,7 +140,7 @@ De OpenVertaling, de Statenvertaling in hedendaags Nederlands. William Carey Mis
 
 The OpenVertaling is dedicated to the public domain under CC0 1.0 Universal.
 
-Text obtained from OpenVertaling's book downloads. Lux transforms it into its bundled Bible data format with the publisher's default display choices (HEERE, Heere, and the source's Jezus, Christus, and dodenrijk), without converting measures and without the marginal notes, cross-references, or added-word markings. Words of Jesus in the Gospels are shown in red. Verse references follow the same mapping to Lux's references as the Statenvertaling (SV) above.
+Text obtained from OpenVertaling's book downloads. Lux transforms it into its bundled Bible data format with the publisher's default display choices (HEERE, Heere, and the source's Jezus, Christus, and dodenrijk), without converting measures and without the cross-references or added-word markings. Marginal notes that give another or a literal rendering are included as footnotes, except those the source doesn't place in the text; the other marginal notes are omitted. The words the source marks as spoken by God are shown in red. Verse references follow the same mapping to Lux's references as the Statenvertaling (SV) above.
 
 Source: https://openvertaling.nl''',
     );
