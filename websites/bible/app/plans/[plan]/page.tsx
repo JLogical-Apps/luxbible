@@ -14,7 +14,7 @@ import Page from '@/components/layout/Page';
 import PageHeader from '@/components/layout/PageHeader';
 import Card from '@/components/ui/Card';
 import ListRow from '@/components/ui/ListRow';
-import Tag from '@/components/ui/Tag';
+import PlanThumbnail from '@/components/ui/PlanThumbnail';
 import {
   getPlan,
   getPlanAppUrl,
@@ -78,15 +78,20 @@ export default function PlanPage({ params }: Props) {
     <Page>
       <div className="container max-w-4xl py-16 lg:py-20 xl:py-24">
         <PageHeader
-          tagline={<Link href="/plans">Bible Plans</Link>}
+          leading={<PlanThumbnail plan={plan} size="lg" />}
+          tagline={
+            <>
+              <Link href="/plans">Bible Plans</Link>
+              <span className="font-normal text-foreground-muted">
+                {' '}
+                / {plan.name}
+              </span>
+            </>
+          }
           title={plan.name}
+          caption={plan.tags.join(' · ')}
           subtitle={plan.description}
         >
-          <div className="mt-6 flex flex-wrap gap-2">
-            {plan.tags.map((tag) => (
-              <Tag key={tag}>{tag}</Tag>
-            ))}
-          </div>
           <div id="hero-download" className="mt-8 flex flex-wrap gap-3">
             <DownloadCtaButton
               appStoreUrl={site.appStoreUrl}

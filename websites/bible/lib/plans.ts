@@ -19,6 +19,14 @@ import { site } from '@/lib/site';
 
 export type PlanCategory = 'wholeBible' | 'newTestament' | 'oldTestament';
 
+export type PlanColor =
+  | 'red'
+  | 'orange'
+  | 'yellow'
+  | 'green'
+  | 'blue'
+  | 'violet';
+
 export type Plan = {
   // The plan's ID in the app, which is the only name app links understand.
   id: string;
@@ -26,6 +34,7 @@ export type Plan = {
   name: string;
   pageTitle: string;
   category: PlanCategory;
+  color: PlanColor;
   description: string;
   tags: string[];
   overview: string[];
@@ -53,6 +62,7 @@ const fiveDayPlan: Plan = {
     terms:
       'All rights reserved. The schedule is free to copy and share, as long as it isn’t altered or sold.',
   },
+  color: five_day_bible_reading.color as PlanColor,
   days: five_day_bible_reading.days,
 };
 
@@ -75,6 +85,7 @@ export const plans: Plan[] = [
       author: 'Robert Murray M’Cheyne',
       terms: 'The plan is in the public domain.',
     },
+    color: mcheyne.color as PlanColor,
     days: mcheyne.days,
   },
   {
@@ -91,6 +102,7 @@ export const plans: Plan[] = [
       'The four Gospels are woven together, so you read their accounts of the same events side by side. The New Testament begins in the last hundred days.',
     ],
     source: { author: 'Tyndale', url: 'https://www.oneyearbibleonline.com' },
+    color: one_year_chronological.color as PlanColor,
     days: one_year_chronological.days,
   },
   {
@@ -110,6 +122,7 @@ export const plans: Plan[] = [
       author: 'Equipping Godly Women',
       url: 'https://equippinggodlywomen.com/faith/read-the-bible-in-a-year/',
     },
+    color: equipping_godly_women_through_the_bible.color as PlanColor,
     days: equipping_godly_women_through_the_bible.days,
   },
   {
@@ -129,6 +142,7 @@ export const plans: Plan[] = [
       author: 'Crossway',
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
+    color: esv_through_the_bible.color as PlanColor,
     days: esv_through_the_bible.days,
   },
   {
@@ -148,6 +162,7 @@ export const plans: Plan[] = [
       author: 'Heartlight',
       url: 'https://www.heartlight.org/devotionals/reading_plans/otandnt/',
     },
+    color: heartlight_ot_and_nt.color as PlanColor,
     days: heartlight_ot_and_nt.days,
   },
   {
@@ -167,6 +182,7 @@ export const plans: Plan[] = [
       author: 'Crossway',
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
+    color: esv_every_day_in_word.color as PlanColor,
     days: esv_every_day_in_word.days,
   },
   {
@@ -186,6 +202,7 @@ export const plans: Plan[] = [
       author: 'Crossway',
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
+    color: esv_literary_study_bible.color as PlanColor,
     days: esv_literary_study_bible.days,
   },
   {
@@ -205,6 +222,7 @@ export const plans: Plan[] = [
       author: 'Heartlight',
       url: 'https://www.heartlight.org/devotionals/reading_plans/topics/',
     },
+    color: heartlight_different_topics.color as PlanColor,
     days: heartlight_different_topics.days,
   },
   {
@@ -226,6 +244,7 @@ export const plans: Plan[] = [
       terms:
         'Copyright © 2005 by The Navigators. All rights reserved. Adapted from the Discipleship Journal 5x5x5 Bible Reading Plan. Permission is granted to reprint unlimited copies for non-commercial use.',
     },
+    color: navigators_5x5x5_nt.color as PlanColor,
     days: navigators_5x5x5_nt.days,
   },
   {
@@ -245,6 +264,7 @@ export const plans: Plan[] = [
       author: 'Heartlight',
       url: 'https://www.heartlight.org/devotionals/reading_plans/ntpp/',
     },
+    color: heartlight_nt_psalms_proverbs.color as PlanColor,
     days: heartlight_nt_psalms_proverbs.days,
   },
   {
@@ -264,6 +284,7 @@ export const plans: Plan[] = [
       author: 'Crossway',
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
+    color: esv_gospels_and_epistles.color as PlanColor,
     days: esv_gospels_and_epistles.days,
   },
   {
@@ -283,6 +304,7 @@ export const plans: Plan[] = [
       author: 'Crossway',
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
+    color: esv_pentateuch_and_history_of_israel.color as PlanColor,
     days: esv_pentateuch_and_history_of_israel.days,
   },
   {
@@ -302,6 +324,7 @@ export const plans: Plan[] = [
       author: 'Crossway',
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
+    color: esv_chronicles_and_prophets.color as PlanColor,
     days: esv_chronicles_and_prophets.days,
   },
   {
@@ -321,6 +344,7 @@ export const plans: Plan[] = [
       author: 'Crossway',
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
+    color: esv_psalms_and_wisdom_literature.color as PlanColor,
     days: esv_psalms_and_wisdom_literature.days,
   },
 ];

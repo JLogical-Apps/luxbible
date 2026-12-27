@@ -6,6 +6,7 @@ import StickyDownloadBar from '@/components/blocks/StickyDownloadBar';
 import Page from '@/components/layout/Page';
 import PageHeader from '@/components/layout/PageHeader';
 import Card from '@/components/ui/Card';
+import PlanThumbnail from '@/components/ui/PlanThumbnail';
 import Tag from '@/components/ui/Tag';
 import { getPlanHref, PlanCategory, plans } from '@/lib/plans';
 
@@ -49,10 +50,11 @@ export default function PlansPage() {
                   <Card
                     key={plan.id}
                     asChild
-                    className="p-4 transition hover:brightness-125"
+                    className="flex gap-4 p-4 transition hover:brightness-125"
                   >
                     <Link href={getPlanHref(plan)}>
-                      <div className="flex h-full flex-col">
+                      <PlanThumbnail plan={plan} />
+                      <div className="flex min-w-0 flex-col">
                         <h3 className="font-medium text-foreground">
                           {plan.name}
                         </h3>

@@ -15,6 +15,14 @@ export const getOgImageOptions = () => ({
       weight: 400 as const,
       style: 'normal' as const,
     },
+    {
+      name: 'Bitter',
+      data: readFileSync(
+        path.join(process.cwd(), 'assets/fonts/Bitter-Black.ttf'),
+      ),
+      weight: 900 as const,
+      style: 'normal' as const,
+    },
   ],
 });
 

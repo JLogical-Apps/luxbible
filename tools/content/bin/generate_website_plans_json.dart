@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:collection/collection.dart';
 import 'package:lux_content_tools/repository_paths.dart';
 
 // The included plans with a page on the website, by their ID in the app.
@@ -7,6 +8,9 @@ final planIds = appAssetDirectory(
   'bible_plans',
   app: .bible,
 ).listSync().map((file) => file.uri.pathSegments.last.replaceAll('.json', '')).where((planId) => planId != 'advent');
+
+// BiblePlanColor in the app, which picks a plan's color from its name in the same way.
+final planColors = ['red', 'orange', 'yellow', 'green', 'blue', 'violet'];
 
 // Only these publishers' terms allow sharing the whole schedule. The others only get their first week.
 final fullSchedulePlanIds = {'five_day_bible_reading', 'mcheyne', 'navigators_5x5x5_nt'};
@@ -27,6 +31,7 @@ void main() => planIds.forEach((planId) {
   );
   (websiteFile('data/plans/$planId.json')..createSync(recursive: true)).writeAsStringSync(
     jsonEncode({
+      'color': plan['color'] ?? planColors[(plan['name'] as String).codeUnits.sum % planColors.length],
       'days': (fullSchedulePlanIds.contains(planId) ? days : days.take(7)).toList(),
     }),
   );

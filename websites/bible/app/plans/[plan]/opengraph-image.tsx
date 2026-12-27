@@ -1,4 +1,5 @@
 import { ImageResponse } from 'next/og';
+import colors from 'tailwindcss/colors';
 
 import OgFrame from '@/components/og/OgFrame';
 import { getOgImageOptions, ogColors, ogImageSize } from '@/lib/og';
@@ -24,6 +25,24 @@ export default function Image({ params }: { params: { plan: string } }) {
             gap: 24,
           }}
         >
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              width: 96,
+              height: 96,
+              borderRadius: 24,
+              backgroundColor: colors[plan.color][900],
+              color: colors[plan.color][300],
+              fontFamily: 'Bitter',
+              fontWeight: 900,
+              fontSize: 72,
+              lineHeight: 1,
+            }}
+          >
+            {plan.name[0]}
+          </div>
           <div style={{ fontSize: 72, lineHeight: 1.1 }}>{plan.name}</div>
           <div style={{ fontSize: 32, color: ogColors.muted }}>
             {plan.tags.join(' · ')}
