@@ -22,7 +22,7 @@ Future<void> main(List<String> args) => Carousel(
           'See how each\nplan works',
           x: 45,
           y: 1185,
-          arrow: Arrow(Point(290, 1205), Point(365, 1165), Point(355, 1010), Point(312, 955)),
+          arrow: Arrow(Point(290, 1205), Point(365, 1165), Point(360, 1035), Point(232, 1014)),
         ),
       ],
     ),
