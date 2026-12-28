@@ -146,9 +146,10 @@ Take on one or two at a time alongside personal videos, in this order.
   makes a plan a giftable object that carries the app with it. A church, youth group, or creator can
   distribute one to a whole group at once, which also gives creator outreach something to offer.
   Advent, Lent, and Holy Week bring predictable annual demand, and a seasonal plan pairs well with a
-  store editorial nomination (see [Store Editorial](#store-editorial)). A plan directory on the site
-  is both a download and an SEO surface. Public domain sources include the M'Cheyne plan, the 1662
-  daily office, and public domain devotionals such as Spurgeon's *Morning and Evening*. Avoid the
+  store editorial nomination (see [Store Editorial](#store-editorial)). The site's plan directory
+  at `/plans` gives every included plan a page to share and find through search. Advent has a page
+  too, but it's seasonal, so `/plans` doesn't list it. Public domain sources include the M'Cheyne
+  plan, the 1662 daily office, and public domain devotionals such as Spurgeon's *Morning and Evening*. Avoid the
   Revised Common Lectionary, which is copyrighted, and never copy plans out of another app's licensed
   catalog. Advent 2026 is the first included seasonal plan; see
   [Seasonal Campaigns](#seasonal-campaigns).

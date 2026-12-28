@@ -8,10 +8,10 @@ import PageHeader from '@/components/layout/PageHeader';
 import Card from '@/components/ui/Card';
 import PlanThumbnail from '@/components/ui/PlanThumbnail';
 import Tag from '@/components/ui/Tag';
-import { getPlanHref, PlanCategory, plans } from '@/lib/plans';
+import { getPlanHref, listedPlans, PlanCategory } from '@/lib/plans';
 
 const title = 'Bible Reading Plans';
-const description = `Compare ${plans.length} free Bible reading plans, see what you’d read in the first week, and follow the one that fits you in Lux.`;
+const description = `Compare ${listedPlans.length} free Bible reading plans, see what you’d read in the first week, and follow the one that fits you in Lux.`;
 
 export const metadata: Metadata = {
   title,
@@ -44,7 +44,7 @@ export default function PlansPage() {
           <section key={category} className="mt-16">
             <h2 className="title">{title}</h2>
             <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {plans
+              {listedPlans
                 .filter((plan) => plan.category === category)
                 .map((plan) => (
                   <Card

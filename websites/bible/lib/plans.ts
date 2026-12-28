@@ -1,3 +1,4 @@
+import advent from '@/data/plans/advent.json';
 import five_day_bible_reading from '@/data/plans/five_day_bible_reading.json';
 import mcheyne from '@/data/plans/mcheyne.json';
 import one_year_chronological from '@/data/plans/one_year_chronological.json';
@@ -34,7 +35,8 @@ export type Plan = {
   slug: string;
   name: string;
   pageTitle: string;
-  category: PlanCategory;
+  // Seasonal plans have no category, which keeps them off /plans while their links still work.
+  category?: PlanCategory;
   color: PlanColor;
   description: string;
   tags: string[];
@@ -304,7 +306,23 @@ export const plans: Plan[] = [
     about: esv_psalms_and_wisdom_literature.about,
     days: esv_psalms_and_wisdom_literature.days,
   },
+  {
+    id: 'advent',
+    slug: 'advent',
+    name: 'Advent',
+    pageTitle: 'Advent Bible Reading Plan',
+    description:
+      'Read toward Christmas with daily passages and study notes, following the people who waited for and welcomed Jesus.',
+    tags: ['Christmas season', '27 days', 'Study notes'],
+    source: { author: 'Lux' },
+    color: advent.color as PlanColor,
+    about:
+      'Most days follow one person in the story, from Eve and Abraham to Mary, the shepherds, and the Magi. The last six days turn to the work of the Father, Son, and Holy Spirit. In Lux, each day also has study notes, a closer look at a Hebrew or Greek word, and a question to reflect on.',
+    days: advent.days,
+  },
 ];
+
+export const listedPlans = plans.filter(({ category }) => category);
 
 export const hasFullSchedule = ({ days }: Plan) => days.length > 7;
 

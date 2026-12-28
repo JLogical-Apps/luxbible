@@ -61,8 +61,8 @@ more space. Build new pages from the shared pieces before adding styles.
   to both the plan's app ID and its slug, and the slug is canonical.
 - `data/plans/`: plan readings copied from the app by
   `tools/content/bin/generate_website_plans_json.dart`. To add a page, run it, then add an entry to
-  `lib/plans.ts`. Plans only get their first week unless the script lists them as shareable in full,
-  so check the publisher's terms before adding one there.
+  `lib/plans.ts`. Leave out `category` to keep a seasonal plan off `/plans`. Plans only get their
+  first week unless the script lists them as shareable in full, so check the publisher's terms before adding one there.
 - `public/media/iphone-frame.webp` — Xcode's iPhone 15 Pro Simulator bezel for `PhoneFrame`,
   rendered with `swift scripts/render-iphone-frame.swift public/media/iphone-frame.webp` (needs
   Xcode and `cwebp`). If the screen rect it prints changes, update `PhoneFrame` to match.

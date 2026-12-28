@@ -8,13 +8,13 @@ import 'package:lux_content_tools/repository_paths.dart';
 final planIds = appAssetDirectory(
   'bible_plans',
   app: .bible,
-).listSync().map((file) => file.uri.pathSegments.last.replaceAll('.json', '')).where((planId) => planId != 'advent');
+).listSync().map((file) => file.uri.pathSegments.last.replaceAll('.json', ''));
 
 // BiblePlanColor in the app, which picks a plan's color from its name in the same way.
 final planColors = ['red', 'orange', 'yellow', 'green', 'blue', 'violet'];
 
-// Only these publishers' terms allow sharing the whole schedule. The others only get their first week.
-final fullSchedulePlanIds = {'five_day_bible_reading', 'mcheyne', 'navigators_5x5x5_nt'};
+// Lux wrote Advent, and the other publishers' terms allow sharing the whole schedule. The rest only get their first week.
+final fullSchedulePlanIds = {'advent', 'five_day_bible_reading', 'mcheyne', 'navigators_5x5x5_nt'};
 
 void main() => planIds.forEach((planId) {
   final plan =
@@ -23,7 +23,7 @@ void main() => planIds.forEach((planId) {
   (websiteFile('data/plans/$planId.json')..createSync(recursive: true)).writeAsStringSync(
     jsonEncode({
       'color': plan['color'] ?? planColors[(plan['name'] as String).codeUnits.sum % planColors.length],
-      'about': t.planAbout[planId]!.replaceAll("'", '’'),
+      'about': ?t.planAbout[planId]?.replaceAll("'", '’'),
       'days': (fullSchedulePlanIds.contains(planId) ? days : days.take(7)).toList(),
     }),
   );
