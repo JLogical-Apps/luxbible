@@ -76,10 +76,13 @@ Each slide has to make sense to someone who hasn't read the caption or heard abo
 - Say what is new in the title when the screens can't show it. "Read the whole Bible five days a week" didn't read as a new plan, and "Listen to the Bible you already read" didn't read as new audio Bibles. "A new plan to read the whole Bible in a year" and "Listen to six new audio Bibles" did. A benefit alone is enough when the screens make the change obvious, as with "Mark what matters your way".
 - Name the thing being shown, such as the plan or translation, in a callout.
 - Point arrows at the exact control or row, without crossing text people should read. A callout that labels a whole screen doesn't need one.
-- Fill the lower part of the slide with large phones, tilted slightly and running off the edges, rather than one small phone beside text. Three work when each shows a different item.
+- Put a callout next to what it describes, but in open space. Wedged between rows with a tiny arrow, it looks squished. Keep each arrow to one simple curve, since an S-shaped one looks wonky.
+- When something moves from one phone to another, show it arriving. Two app screens side by side didn't read as a friend receiving a link or as a new phone importing the old phone's data. A mock chat with the link's real preview did, and so did "Export from your old phone" and "Import on your new phone" with an arrow arcing from one phone to the other.
+- Fill the lower part of the slide with large phones, tilted slightly and running off the edges, rather than one small phone beside text. Three work when each shows a different item. Overlap them like a hand of cards so the left edge of every screen shows, since that's where the icons and names are.
+- Mirror a pair of phones: the same size and height, opposite tilts, equal space at the sides, and nearly touching at the bottom.
 - To show several Bibles at once, set the demo user's `recentBibles`. The Bible picker lists up to five of them with their tags.
 
-The background is Paper's [Warp shader](https://shaders.paper.design/warp), dark enough that the title stays readable, in a different color for each carousel and a different frame for each slide. So far: 1.9 blue, 1.10 olive, 1.11 green, 1.13 violet. The recent carousels are on [Instagram](https://www.instagram.com/luxbible.app/), not in `socials/posted`, so look there before designing a new one.
+The background is Paper's [Warp shader](https://shaders.paper.design/warp), dark enough that the title stays readable, in a different color for each carousel and a different frame for each slide. So far: 1.9 blue, 1.10 olive, 1.11 green, 1.13 violet, 1.14 burgundy. The recent carousels are on [Instagram](https://www.instagram.com/luxbible.app/), not in `socials/posted`, so look there before designing a new one.
 
 The caption opens with one line about the release, then a numbered list matching the slides, then "Lux is free, with no account and no ads. Update or download it from the link in bio."
 

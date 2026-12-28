@@ -24,6 +24,8 @@ dart run lib/carousels/lux_1_13.dart /some/folder  # writes somewhere else
 
 - `Phone.left` and `Phone.right` make a pair, `Phone.outerLeft`, `Phone.outerRight`, and `Phone.center` make a trio, and
   `Phone.single` stands alone. Any of them can be nudged, such as `.left('screen', x: 8)`.
+- The default pair isn't mirrored. For one that is, use `x: 9, width: 500, angle: -3` and `x: 571, width: 500, angle: 3`
+  with the same `y`. `lux_1_14.dart` has that and an overlapping trio.
 - An `Arrow` is a Bézier curve: start, two control points, and end. The arrowhead follows the curve's direction.
 - `backgroundColors` alternate between near-black and one tint. `backgroundFrame` picks a moment of the shader's
   animation, so a different number gives a different pattern.
