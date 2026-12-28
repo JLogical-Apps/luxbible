@@ -48,7 +48,8 @@ more space. Build new pages from the shared pieces before adding styles.
 
 ## Structure
 
-- `app/` — routes (`page.tsx` = home, `privacy-policy/`, `resources/lxbp/`, `resources/lxn/`, `plans/`, `plans/[plan]/`).
+- `app/` — routes (`page.tsx` = home, `privacy-policy/`, `resources/lxbp/`, `resources/lxn/`, `resources/lxu/`, `plans/`,
+  `plans/[plan]/`).
   Pages are composed by assembling blocks.
 - `components/blocks/` — content blocks (Hero pieces, FeatureShowcase, CtaButton,
   AppStoreButtons).

@@ -49,6 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
+      url: `${site.domain}/resources/lxu`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
+    {
       url: `${site.domain}/privacy-policy`,
       lastModified: new Date(),
       changeFrequency: 'yearly',

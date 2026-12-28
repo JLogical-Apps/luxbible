@@ -39,8 +39,9 @@ User data lives only on the device, so a decoding mistake loses it for good.
   field, and older versions of Lux ignore keys they don't know, so changes must be additive.
 - Their reference pages are [`/resources/lxbp`](../../websites/bible/app/resources/lxbp/page.tsx) and
   [`/resources/lxn`](../../websites/bible/app/resources/lxn/page.tsx). Change them together with the format.
-- `.lxu` holds an export of all user data. It's private to Lux and mirrors its models, so it isn't documented for other
-  tools. Annotations carry IDs so sync can later tell that data imported on two devices is the same.
+- `.lxu` holds an export of all user data. It mirrors Lux's models and can change with them, so
+  [`/resources/lxu`](../../websites/bible/app/resources/lxu/page.tsx) explains the file to readers without a full spec.
+  Annotations carry IDs so sync can later tell that data imported on two devices is the same.
 - Android document providers can hand over a Lux file with a generic type and a `.bin` name, so imports validate the
   contents and never the filename.
 - Tyndale commentary and any resource type added later are appended to an existing user's saved order.
