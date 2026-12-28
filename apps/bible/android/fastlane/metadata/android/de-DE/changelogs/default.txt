@@ -1,3 +1,6 @@
-• Five Day Bible Reading: ein neuer Leseplan, der dich in einem Jahr durch die ganze Bibel führt, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken.
-• Mehr Bibeln zum Anhören: Hoffnung für alle, NIV, NASB95, Het Boek (Niederländisch), NTR (Rumänisch) und NRT (Russisch) haben jetzt Audio.
-• Zwei neue Bibeln, die offline funktionieren: Young's Literal Translation (YLT) und die französische Louis Segond 1910 (LSG).
+• Exportiere eine Kopie von allem in Lux als Sicherung oder für ein anderes Gerät. Zu finden unter Deine Daten in Mehr.
+• Teile einen enthaltenen Leseplan per Link, der sich in Lux oder im Web öffnet.
+• Jahrespläne erklären jetzt, wie ihre Lesungen aufgebaut sind.
+• Lesepläne zeigen Bücher mit einem Kapitel, wie Judas, jetzt ganz.
+• Die niederländische OpenVertaling hat jetzt Fußnoten.
+• Große Leseplan- und Notizbuchdateien lassen sich öffnen, und das Widget ist zuverlässiger.

@@ -1,3 +1,6 @@
-• Five Day Bible Reading: a new plan that takes you through the whole Bible in a year, five days a week, with two days to review and reflect.
-• More Bibles to listen to: the NIV, NASB95, Het Boek (Dutch), Hoffnung für alle (German), NTR (Romanian), and NRT (Russian) now have audio.
-• Two new Bibles that work offline: Young's Literal Translation (YLT) and the French Louis Segond 1910 (LSG).
+• Export a copy of everything in Lux to back it up or move it to another device. Find it under Your Data in More.
+• Share an included Bible plan with a link that opens in Lux or on the web.
+• Year-long plans now explain how their readings are arranged.
+• Plans now show all of one-chapter books like Jude.
+• The Dutch OpenVertaling now has footnotes.
+• Large plan and notebook files now open, and the Verse of the Day widget is more reliable.

@@ -1184,12 +1184,12 @@ class _Translations$whatsNew$de extends Translations$whatsNew$en {
 	@override String get rate => 'Bewerten';
 	@override String get haveIdeas => 'Hast du Feedback oder Ideen?';
 	@override String get discordInvitation => 'Teile sie auf Discord mit uns und anderen, die Lux nutzen.';
-	@override String get fiveDayPlanTitle => 'Five Day Bible Reading';
-	@override String get fiveDayPlanDescription => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken. Zu finden unter Leseplan starten.';
-	@override String get audioBiblesTitle => 'Mehr Bibeln zum Anhören';
-	@override String get audioBiblesDescription => 'Hoffnung für alle, NIV, NASB95 und Bibeln auf Niederländisch, Rumänisch und Russisch haben jetzt Audio, das Vers für Vers mitläuft.';
-	@override String get newBiblesTitle => 'Neue Bibeln auf Englisch und Französisch';
-	@override String get newBiblesDescription => 'Young\'s Literal Translation und die Louis Segond 1910 sind jetzt verfügbar und funktionieren beide offline.';
+	@override String get exportDataTitle => 'Behalte eine Kopie deiner Daten';
+	@override String get exportDataDescription => 'Exportiere deine Notizen, Markierungen, Lesepläne und Einstellungen als Sicherung oder für ein anderes Gerät. Zu finden unter Deine Daten in Mehr.';
+	@override String get planLinksTitle => 'Lesepläne per Link teilen';
+	@override String get planLinksDescription => 'Schick jemandem einen enthaltenen Leseplan, und er öffnet sich in Lux oder im Web.';
+	@override String get aboutPlansTitle => 'Wisse, was dich erwartet';
+	@override String get aboutPlansDescription => 'Jahrespläne erklären jetzt, wie ihre Lesungen aufgebaut sind und was dich erwartet.';
 }
 
 // Path: analyticsNotice
@@ -4142,12 +4142,12 @@ extension on TranslationsDe {
 			'whatsNew.rate' => 'Bewerten',
 			'whatsNew.haveIdeas' => 'Hast du Feedback oder Ideen?',
 			'whatsNew.discordInvitation' => 'Teile sie auf Discord mit uns und anderen, die Lux nutzen.',
-			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
-			'whatsNew.fiveDayPlanDescription' => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken. Zu finden unter Leseplan starten.',
-			'whatsNew.audioBiblesTitle' => 'Mehr Bibeln zum Anhören',
-			'whatsNew.audioBiblesDescription' => 'Hoffnung für alle, NIV, NASB95 und Bibeln auf Niederländisch, Rumänisch und Russisch haben jetzt Audio, das Vers für Vers mitläuft.',
-			'whatsNew.newBiblesTitle' => 'Neue Bibeln auf Englisch und Französisch',
-			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation und die Louis Segond 1910 sind jetzt verfügbar und funktionieren beide offline.',
+			'whatsNew.exportDataTitle' => 'Behalte eine Kopie deiner Daten',
+			'whatsNew.exportDataDescription' => 'Exportiere deine Notizen, Markierungen, Lesepläne und Einstellungen als Sicherung oder für ein anderes Gerät. Zu finden unter Deine Daten in Mehr.',
+			'whatsNew.planLinksTitle' => 'Lesepläne per Link teilen',
+			'whatsNew.planLinksDescription' => 'Schick jemandem einen enthaltenen Leseplan, und er öffnet sich in Lux oder im Web.',
+			'whatsNew.aboutPlansTitle' => 'Wisse, was dich erwartet',
+			'whatsNew.aboutPlansDescription' => 'Jahrespläne erklären jetzt, wie ihre Lesungen aufgebaut sind und was dich erwartet.',
 			'analyticsNotice.title' => 'Ein Hinweis zu anonymen Analysen',
 			'analyticsNotice.description' => 'Lux verwendet jetzt anonyme Analysen und Absturzberichte, um zu verstehen, welche Funktionen genutzt werden, und die Zuverlässigkeit zu verbessern.\n\nDiese Berichte enthalten niemals deine Notizen, Namen von Leseplänen oder Lesedetails, Suchbegriffe oder andere private Inhalte und sind nicht mit einem Konto verknüpft.\n\nWenn du Lux weiter nutzt, stimmst du der Übermittlung dieser Informationen zu.',
 			'renamedBiblePlansNotice.title' => 'Lesepläne wurden aktualisiert',

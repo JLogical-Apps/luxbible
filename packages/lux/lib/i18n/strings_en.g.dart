@@ -2683,23 +2683,23 @@ class Translations$whatsNew$en {
 	/// en: 'Share them with us and others using Lux on Discord.'
 	String get discordInvitation => 'Share them with us and others using Lux on Discord.';
 
-	/// en: 'Five Day Bible Reading'
-	String get fiveDayPlanTitle => 'Five Day Bible Reading';
+	/// en: 'Keep A Copy Of Your Data'
+	String get exportDataTitle => 'Keep A Copy Of Your Data';
 
-	/// en: 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.'
-	String get fiveDayPlanDescription => 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.';
+	/// en: 'Export your notes, highlights, plans, and settings to back them up or move to another device. Find it under Your Data in More.'
+	String get exportDataDescription => 'Export your notes, highlights, plans, and settings to back them up or move to another device. Find it under Your Data in More.';
 
-	/// en: 'More Bibles To Listen To'
-	String get audioBiblesTitle => 'More Bibles To Listen To';
+	/// en: 'Share Plans With A Link'
+	String get planLinksTitle => 'Share Plans With A Link';
 
-	/// en: 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.'
-	String get audioBiblesDescription => 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.';
+	/// en: 'Send someone an included plan, and it opens in Lux or on the web.'
+	String get planLinksDescription => 'Send someone an included plan, and it opens in Lux or on the web.';
 
-	/// en: 'New English & French Bibles'
-	String get newBiblesTitle => 'New English & French Bibles';
+	/// en: 'Know A Plan Before You Start'
+	String get aboutPlansTitle => 'Know A Plan Before You Start';
 
-	/// en: 'Young's Literal Translation and the Louis Segond 1910 are now available, and both work offline.'
-	String get newBiblesDescription => 'Young\'s Literal Translation and the Louis Segond 1910 are now available, and both work offline.';
+	/// en: 'Year-long plans now explain how their readings are arranged and what to expect.'
+	String get aboutPlansDescription => 'Year-long plans now explain how their readings are arranged and what to expect.';
 }
 
 // Path: analyticsNotice
@@ -6873,12 +6873,12 @@ extension on Translations {
 			'whatsNew.rate' => 'Rate',
 			'whatsNew.haveIdeas' => 'Have feedback or ideas?',
 			'whatsNew.discordInvitation' => 'Share them with us and others using Lux on Discord.',
-			'whatsNew.fiveDayPlanTitle' => 'Five Day Bible Reading',
-			'whatsNew.fiveDayPlanDescription' => 'Read the whole Bible in a year, five days a week, with two days to review and reflect. Find it in Start A Bible Plan.',
-			'whatsNew.audioBiblesTitle' => 'More Bibles To Listen To',
-			'whatsNew.audioBiblesDescription' => 'The NIV, NASB95, and Bibles in Dutch, German, Romanian, and Russian now have audio that follows along verse by verse.',
-			'whatsNew.newBiblesTitle' => 'New English & French Bibles',
-			'whatsNew.newBiblesDescription' => 'Young\'s Literal Translation and the Louis Segond 1910 are now available, and both work offline.',
+			'whatsNew.exportDataTitle' => 'Keep A Copy Of Your Data',
+			'whatsNew.exportDataDescription' => 'Export your notes, highlights, plans, and settings to back them up or move to another device. Find it under Your Data in More.',
+			'whatsNew.planLinksTitle' => 'Share Plans With A Link',
+			'whatsNew.planLinksDescription' => 'Send someone an included plan, and it opens in Lux or on the web.',
+			'whatsNew.aboutPlansTitle' => 'Know A Plan Before You Start',
+			'whatsNew.aboutPlansDescription' => 'Year-long plans now explain how their readings are arranged and what to expect.',
 			'analyticsNotice.title' => 'A Note About Anonymous Analytics',
 			'analyticsNotice.description' => 'Lux now uses anonymous analytics and crash reports to understand which features are used and improve reliability.\n\nThese reports never include your notes, Bible plan names or reading details, search terms, or other private content, and they are not linked to an account.\n\nBy continuing to use Lux, you agree to this information being sent.',
 			'renamedBiblePlansNotice.title' => 'Bible Plans Have Updated',

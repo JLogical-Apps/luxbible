@@ -882,12 +882,12 @@
     "rate": "Bewerten",
     "haveIdeas": "Hast du Feedback oder Ideen?",
     "discordInvitation": "Teile sie auf Discord mit uns und anderen, die Lux nutzen.",
-    "fiveDayPlanTitle": "Five Day Bible Reading",
-    "fiveDayPlanDescription": "Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, mit zwei Tagen zum Wiederholen und Nachdenken. Zu finden unter Leseplan starten.",
-    "audioBiblesTitle": "Mehr Bibeln zum Anhören",
-    "audioBiblesDescription": "Hoffnung für alle, NIV, NASB95 und Bibeln auf Niederländisch, Rumänisch und Russisch haben jetzt Audio, das Vers für Vers mitläuft.",
-    "newBiblesTitle": "Neue Bibeln auf Englisch und Französisch",
-    "newBiblesDescription": "Young's Literal Translation und die Louis Segond 1910 sind jetzt verfügbar und funktionieren beide offline."
+    "exportDataTitle": "Behalte eine Kopie deiner Daten",
+    "exportDataDescription": "Exportiere deine Notizen, Markierungen, Lesepläne und Einstellungen als Sicherung oder für ein anderes Gerät. Zu finden unter Deine Daten in Mehr.",
+    "planLinksTitle": "Lesepläne per Link teilen",
+    "planLinksDescription": "Schick jemandem einen enthaltenen Leseplan, und er öffnet sich in Lux oder im Web.",
+    "aboutPlansTitle": "Wisse, was dich erwartet",
+    "aboutPlansDescription": "Jahrespläne erklären jetzt, wie ihre Lesungen aufgebaut sind und was dich erwartet."
   },
   "analyticsNotice": {
     "title": "Ein Hinweis zu anonymen Analysen",

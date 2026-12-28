@@ -1,4 +1,6 @@
-• Five Day Bible Reading: een nieuw leesplan waarmee je in een jaar de hele Bijbel leest, vijf dagen per week, in grotendeels chronologische volgorde en met de evangeliën verspreid over het jaar. Elke week eindigt met twee dagen om terug te kijken en te overdenken. Te vinden onder Een Bijbelleesplan starten.
-• Meer Bijbels om te beluisteren: Het Boek, de NIV, NASB95, Hoffnung für alle (Duits), Noua Traducere Românească (Roemeens) en Новый русский перевод (Russisch) hebben nu audio. Lux volgt vers voor vers mee terwijl je luistert, ook in leesplannen. Voor audio is een internetverbinding nodig.
-• Nieuw in het Engels: Young's Literal Translation (YLT), offline beschikbaar, met kopjes uit de Berean Standard Bible.
-• Nieuw in het Frans: de Louis Segond 1910 (LSG), offline beschikbaar, met kopjes en de woorden van Jezus in rood.
+• Bewaar een kopie van je gegevens: exporteer alles in Lux, ook je notities, markeringen, notitieboeken, bladwijzers, leesplannen en instellingen, als back-up of om naar een ander apparaat over te zetten. Importeren vervangt wat er al op dat apparaat staat. Je kunt ook al je gegevens verwijderen en opnieuw beginnen. Te vinden onder Je gegevens in Meer.
+• Deel een leesplan met een link: stuur iemand een bestaand leesplan en het opent in Lux, of op het web als diegene de app niet heeft.
+• Weet waar je aan begint: de bestaande jaarplannen hebben nu een gedeelte Over dit plan, met uitleg over hoe de lezingen zijn ingedeeld en wat je kunt verwachten.
+• Sommige leesplannen toonden alleen het eerste vers van boeken met één hoofdstuk, zoals Judas en Filemon. Nu zie je het hele boek.
+• De OpenVertaling (OV) heeft nu voetnoten met andere en letterlijke vertalingen, en toont Gods woorden in beide Testamenten in rood.
+• De widget met het Vers van de dag bewaart de komende verzen betrouwbaarder.
