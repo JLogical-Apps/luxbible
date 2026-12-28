@@ -71,9 +71,14 @@ sealed class FileOpenBridge(
     openMethod: String,
     private val fileExtension: String,
 ) : LaunchLinkBridge(channelName, launchMethod, openMethod) {
-    val extraContents = "app.luxbible.app.extra.${fileExtension.uppercase()}_CONTENTS"
+    // Held in memory because an intent can't carry more than about 1 MB, which a full export can exceed.
+    private var openedContents: String? = null
 
-    override fun read(context: Context, intent: Intent): String? = intent.getStringExtra(extraContents)
+    fun open(contents: String) {
+        openedContents = contents
+    }
+
+    override fun read(context: Context, intent: Intent): String? = openedContents.also { openedContents = null }
 
     companion object {
         private val bridges by lazy { listOf(BiblePlanOpenBridge, NotebookOpenBridge) }

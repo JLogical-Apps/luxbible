@@ -14,13 +14,8 @@ import android.os.Bundle
 class FileOpenActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val file = FileOpenBridge.readFile(this, intent)
-        startActivity(
-            Intent(this, MainActivity::class.java).apply {
-                flags = Intent.FLAG_ACTIVITY_NEW_TASK
-                if (file != null) putExtra(file.first.extraContents, file.second)
-            },
-        )
+        FileOpenBridge.readFile(this, intent)?.let { (bridge, contents) -> bridge.open(contents) }
+        startActivity(Intent(this, MainActivity::class.java).apply { flags = Intent.FLAG_ACTIVITY_NEW_TASK })
         finish()
     }
 }
