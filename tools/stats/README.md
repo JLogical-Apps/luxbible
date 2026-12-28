@@ -39,6 +39,8 @@ Notes for reading them:
 - App Store rows count impressions and page views as `unique counts` with `event` of `Impression` or `Page view`, and
   downloads as `counts` with `download type` of `First-time download`. Apple hides detailed rows from fewer than 5
   devices.
+- App Store rows in snapshots collected before December 28, 2026 are double or triple counted. Use a newer snapshot for
+  those dates.
 - `reviews.json` ignores `--days` and keeps all reviews. App Store reviews have `rating`, `title`, `body`,
   `reviewerNickname`, `createdDate`, and `territory`. Google Play reviews come from Play's monthly bulk export, which has
   no reviewer names, so they only have `date`, `rating`, `language`, `title`, `text`, `reply`, and `link`. Star-only Play ratings have

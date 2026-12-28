@@ -220,13 +220,16 @@ Future<List<Row>> getAppStoreRows(
     requests.map((request) => getRequestRows(api, request['id'] as String, report, since: since)),
   );
 
-  // Ongoing and snapshot requests overlap, so each date comes from the first request that has it.
-  final rowsByDate = <String, List<Row>>{};
-  for (final rows in rowsByRequest) {
-    groupRows(rows, 'date').forEach((date, dateRows) => rowsByDate.putIfAbsent(date, () => dateRows));
-  }
-  return rowsByDate.values.flattened.toList();
+  // Ongoing and snapshot requests overlap, and ongoing ones come first.
+  return getFirstRowsByDate(rowsByRequest);
 }
+
+List<Row> getFirstRowsByDate(Iterable<List<Row>> tables) => tables
+    .map((rows) => groupRows(rows, 'date'))
+    .fold(<String, List<Row>>{}, (merged, rowsByDate) => {...rowsByDate, ...merged})
+    .values
+    .flattened
+    .toList();
 
 Future<List<Row>> getRequestRows(
   AppStoreConnect api,
@@ -242,20 +245,26 @@ Future<List<Row>> getRequestRows(
         .where((candidate) => report.matches(candidate['attributes']['name'] as String))
         .map((match) => api.getAll('/v1/analyticsReports/${match['id']}/instances?filter[granularity]=DAILY')),
   );
-  final segments = await Future.wait(
+  final tables = await Future.wait(
     instances.flattened
         .where((instance) => (instance['attributes']['processingDate'] as String).compareTo(since) >= 0)
-        .map((instance) => api.getAll('/v1/analyticsReportInstances/${instance['id']}/segments')),
+        .sortedBy((instance) => instance['attributes']['processingDate'] as String)
+        .reversed
+        .map((instance) => getInstanceRows(api, instance['id'] as String, report)),
   );
-  final tables = await Future.wait(
-    segments.flattened.map((segment) => api.download(segment['attributes']['url'] as String)),
-  );
+
+  // Each daily instance restates the previous days in full, so the newest instance with a date replaces the others.
+  return getFirstRowsByDate(tables).where((row) => row['date']!.compareTo(since) >= 0).toList();
+}
+
+Future<List<Row>> getInstanceRows(AppStoreConnect api, String instanceId, AppStoreReport report) async {
+  final segments = await api.getAll('/v1/analyticsReportInstances/$instanceId/segments');
+  final tables = await Future.wait(segments.map((segment) => api.download(segment['attributes']['url'] as String)));
   return tables
       .map((bytes) => parseTable(utf8.decode(gzip.decode(bytes)), separator: '\t'))
       .map((rows) => requireColumns(rows, report.columns, report: report.name))
       .flattened
       .map(normalizeDate)
-      .where((row) => row['date']!.compareTo(since) >= 0)
       .toList();
 }
 
