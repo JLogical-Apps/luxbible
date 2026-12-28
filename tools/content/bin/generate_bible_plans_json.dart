@@ -5,6 +5,17 @@ import 'package:collection/collection.dart';
 import 'package:lux/lux_core.dart';
 import 'package:lux_content_tools/repository_paths.dart';
 
+// Published readings that skip a passage through an apparent typo, by the number of the day they're on.
+final corrections = {
+  BiblePlanType.one_year_chronological: {
+    160: {'2Chronicles 14:9-15': '2Chronicles 14:9-15:19'},
+  },
+  BiblePlanType.heartlight_ot_and_nt: {
+    262: {'Ephesians 5:17-23': 'Ephesians 5:17-33'},
+    351: {'Psalm 90': 'Psalm 91'},
+  },
+};
+
 void main() {
   for (final type in BiblePlanType.values.whereNot((type) => type.isCuratedByLux)) {
     final raw = jsonDecode(sourceFile('reading_plans/${type.name}.json').readAsStringSync()) as Map<String, dynamic>;
@@ -12,9 +23,10 @@ void main() {
       jsonEncode(
         BiblePlan(
           name: type == .esv_literary_study_bible ? 'Literary Study' : (raw['name'] as String).trim(),
-          days: (raw['data2'] as List).map((day) {
+          days: (raw['data2'] as List).mapIndexed((dayIndex, day) {
             final selections = (day as List)
                 .cast<String>()
+                .map((passage) => corrections[type]?[dayIndex + 1]?[passage] ?? passage)
                 .map(
                   (passage) => VerseSelection.parse(
                     passage,
