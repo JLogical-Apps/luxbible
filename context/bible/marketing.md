@@ -67,9 +67,21 @@ The idea is to name a frustration the reader already feels, not to attack anothe
 
 ### Release carousels
 
-A release carousel is for the people who already have Lux, to give them a reason to open it again. Show only the biggest changes an existing user would notice and want to try, usually two to four. Leave out anything aimed at new users, such as onboarding checklists, and niche features most users won't care about, such as sharing a plan with its progress or marking several plan days complete at once. Leave out anything still hidden in the app, such as a seasonal plan before its promotion starts. A short carousel is better than a padded one.
+A release carousel is for the people who already have Lux, to give them a reason to open it again. Show only the biggest changes an existing user would notice and want to try, usually two to four. Leave out anything aimed at new users, such as onboarding checklists, and niche features most users won't care about, such as sharing a plan with its progress or marking several plan days complete at once. Leave out anything still hidden in the app, such as a seasonal plan before its promotion starts. A short carousel is better than a padded one. When recent small releases had something worth showing, cover them together and put the range on the closing card, such as "Lux 1.12.1 - 1.13".
 
 Slides follow the earlier carousels: a short title with its key phrase in yellow, one to three iPhone frames in dark mode, short handwritten callouts with arrows, and a closing card with the app icon, "Lux <version>", "Update or download Lux Bible today", the free-forever line, and the store and link-in-bio line.
+
+Each slide has to make sense to someone who hasn't read the caption or heard about the feature:
+
+- Say what is new in the title when the screens can't show it. "Read the whole Bible five days a week" didn't read as a new plan, and "Listen to the Bible you already read" didn't read as new audio Bibles. "A new plan to read the whole Bible in a year" and "Listen to six new audio Bibles" did. A benefit alone is enough when the screens make the change obvious, as with "Mark what matters your way".
+- Name the thing being shown, such as the plan or translation, in a callout.
+- Point arrows at the exact control or row, without crossing text people should read. A callout that labels a whole screen doesn't need one.
+- Fill the lower part of the slide with large phones, tilted slightly and running off the edges, rather than one small phone beside text. Three work when each shows a different item.
+- To show several Bibles at once, set the demo user's `recentBibles`. The Bible picker lists up to five of them with their tags.
+
+The background is Paper's [Warp shader](https://shaders.paper.design/warp), dark enough that the title stays readable, in a different color for each carousel and a different frame for each slide. So far: 1.9 blue, 1.10 olive, 1.11 green, 1.13 violet. The 1.13 settings were colors `#0b0911`, `#25164a`, `#0f0b17`, `#1d1036`, softness 1, scale 2.2, distortion 0.25, swirl 0.8, 10 swirl iterations, and shape scale 0.1. The recent carousels are on [Instagram](https://www.instagram.com/luxbible.app/), not in `socials/posted`, so look there before designing a new one.
+
+The caption opens with one line about the release, then a numbered list matching the slides, then "Lux is free, with no account and no ads. Update or download it from the link in bio."
 
 Screenshots come from the store screenshot harness in [`apps/bible/tool/screenshots`](../../apps/bible/tool/screenshots/README.md). Write the scenes in a temporary test file limited to `devices: [.iphone]`, copy the PNGs out of `build/screenshots/iphone/`, and delete the test afterward. Carousel scenes are one-offs and aren't committed.
 
