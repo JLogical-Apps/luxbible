@@ -79,9 +79,11 @@ Each slide has to make sense to someone who hasn't read the caption or heard abo
 - Fill the lower part of the slide with large phones, tilted slightly and running off the edges, rather than one small phone beside text. Three work when each shows a different item.
 - To show several Bibles at once, set the demo user's `recentBibles`. The Bible picker lists up to five of them with their tags.
 
-The background is Paper's [Warp shader](https://shaders.paper.design/warp), dark enough that the title stays readable, in a different color for each carousel and a different frame for each slide. So far: 1.9 blue, 1.10 olive, 1.11 green, 1.13 violet. The 1.13 settings were colors `#0b0911`, `#25164a`, `#0f0b17`, `#1d1036`, softness 1, scale 2.2, distortion 0.25, swirl 0.8, 10 swirl iterations, and shape scale 0.1. The recent carousels are on [Instagram](https://www.instagram.com/luxbible.app/), not in `socials/posted`, so look there before designing a new one.
+The background is Paper's [Warp shader](https://shaders.paper.design/warp), dark enough that the title stays readable, in a different color for each carousel and a different frame for each slide. So far: 1.9 blue, 1.10 olive, 1.11 green, 1.13 violet. The recent carousels are on [Instagram](https://www.instagram.com/luxbible.app/), not in `socials/posted`, so look there before designing a new one.
 
 The caption opens with one line about the release, then a numbered list matching the slides, then "Lux is free, with no account and no ads. Update or download it from the link in bio."
+
+Build the slides with [`tools/carousel`](../../tools/carousel/README.md), which holds the layout and shader settings. Each carousel is a file there, so start from the newest one.
 
 Screenshots come from the store screenshot harness in [`apps/bible/tool/screenshots`](../../apps/bible/tool/screenshots/README.md). Write the scenes in a temporary test file limited to `devices: [.iphone]`, copy the PNGs out of `build/screenshots/iphone/`, and delete the test afterward. Carousel scenes are one-offs and aren't committed.
 

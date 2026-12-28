@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "dependencies": {
+    "@paper-design/shaders": "0.0.80"
+  }
+}

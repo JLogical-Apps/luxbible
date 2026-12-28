@@ -1,0 +1,9 @@
+name: lux_carousel
+description: Builds the slides for Lux release carousels.
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+dependencies:
+  collection: ^1.19.0
+  path: ^1.9.1
