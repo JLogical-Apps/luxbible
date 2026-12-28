@@ -155,6 +155,19 @@ final class NotebookOpenBridge: FileOpenBridge {
   }
 }
 
+final class UserDataOpenBridge: FileOpenBridge {
+  static let shared = UserDataOpenBridge()
+
+  private init() {
+    super.init(
+      channelName: "app.luxbible.app/user-data-open",
+      launchMethod: "getLaunchUserData",
+      openMethod: "openUserData",
+      fileExtension: "lxu"
+    )
+  }
+}
+
 /// Connects the Flutter app to the Verse of the Day widget.
 ///
 /// Dart pushes the horizon of verses the widget should show, and the bridge stores it in the shared

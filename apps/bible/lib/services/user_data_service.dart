@@ -10,9 +10,9 @@ import 'package:bible/providers/user_provider.dart';
 import 'package:lux/lux.dart';
 
 class UserDataService {
-  static const fileExtension = 'json';
-  static const mimeType = 'application/json';
-  static const uniformTypeIdentifier = 'public.json';
+  static const fileExtension = 'lxu';
+  static const mimeType = 'application/vnd.luxbible.user+json';
+  static const uniformTypeIdentifier = 'app.luxbible.user-data';
 
   static UserData? decode(String contents) {
     try {

@@ -36,6 +36,7 @@ import 'package:bible/services/bible_plan_open_service.dart';
 import 'package:bible/services/local_notification_service.dart';
 import 'package:bible/services/notebook_open_service.dart';
 import 'package:bible/services/timezone_service.dart';
+import 'package:bible/services/user_data_open_service.dart';
 import 'package:bible/services/verse_of_the_day_widget_service.dart';
 import 'package:bible/ui/bible_reader_configuration.dart';
 import 'package:bible/ui/pages/bible_page.dart';
@@ -167,6 +168,7 @@ Future<void> main() async {
 
       ref.read(biblePlanOpenServiceProvider).initialize();
       ref.read(notebookOpenServiceProvider).initialize();
+      ref.read(userDataOpenServiceProvider).initialize();
       ref.read(appLinkServiceProvider).initialize();
       ref.read(verseOfTheDayWidgetServiceProvider).initialize();
       ref.read(userProvider.notifier).refreshActiveDay();
@@ -205,6 +207,7 @@ class BibleApp extends HookConsumerWidget {
     usePostFrameEffect(() async {
       await ref.read(biblePlanOpenServiceProvider).openLaunchPlan();
       await ref.read(notebookOpenServiceProvider).openLaunchNotebook();
+      await ref.read(userDataOpenServiceProvider).openLaunchUserData();
       await ref.read(appLinkServiceProvider).openLaunchLink();
       final localNotificationService = ref.read(localNotificationServiceProvider);
       final payload = await localNotificationService.getLaunchPayload();

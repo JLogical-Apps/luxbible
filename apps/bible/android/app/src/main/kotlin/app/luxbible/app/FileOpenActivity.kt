@@ -5,8 +5,8 @@ import android.content.Intent
 import android.os.Bundle
 
 /**
- * Receives Lux files, like `.lxbp` plans and `.lxn` notebooks, from other apps and forwards their
- * contents to [MainActivity].
+ * Receives Lux files, like `.lxbp` plans, `.lxn` notebooks, and `.lxu` user data, from other apps
+ * and forwards their contents to [MainActivity].
  *
  * The Files app launches its handler inside its own task, so the file intents land here and Lux is
  * started from its own package, which lets the running Lux task take the file instead.

@@ -77,6 +77,7 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data android:mimeType="application/vnd.luxbible.plan+json"/>
                 <data android:mimeType="application/vnd.luxbible.notebook+json"/>
+                <data android:mimeType="application/vnd.luxbible.user+json"/>
                 <data android:mimeType="application/json"/>
                 <data android:mimeType="application/octet-stream"/>
             </intent-filter>
@@ -85,6 +86,7 @@
                 <category android:name="android.intent.category.DEFAULT"/>
                 <data android:mimeType="application/vnd.luxbible.plan+json"/>
                 <data android:mimeType="application/vnd.luxbible.notebook+json"/>
+                <data android:mimeType="application/vnd.luxbible.user+json"/>
                 <data android:mimeType="application/json"/>
                 <data android:mimeType="application/octet-stream"/>
             </intent-filter>

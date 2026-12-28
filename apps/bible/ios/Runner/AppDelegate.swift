@@ -18,6 +18,7 @@ import UserNotifications
     LuxWidgetBridge.shared.register(with: engineBridge)
     BiblePlanOpenBridge.shared.register(with: engineBridge)
     NotebookOpenBridge.shared.register(with: engineBridge)
+    UserDataOpenBridge.shared.register(with: engineBridge)
     AppLinkBridge.shared.register(with: engineBridge)
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
   }

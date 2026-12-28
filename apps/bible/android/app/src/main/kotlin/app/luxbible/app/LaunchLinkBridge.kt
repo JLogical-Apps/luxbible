@@ -81,7 +81,7 @@ sealed class FileOpenBridge(
     override fun read(context: Context, intent: Intent): String? = openedContents.also { openedContents = null }
 
     companion object {
-        private val bridges by lazy { listOf(BiblePlanOpenBridge, NotebookOpenBridge) }
+        private val bridges by lazy { listOf(BiblePlanOpenBridge, NotebookOpenBridge, UserDataOpenBridge) }
 
         /**
          * The bridge for the Lux file [intent] opens or shares, paired with the file's contents, which
@@ -121,6 +121,9 @@ object BiblePlanOpenBridge :
 
 object NotebookOpenBridge :
     FileOpenBridge("app.luxbible.app/notebook-open", "getLaunchNotebook", "openNotebook", fileExtension = "lxn")
+
+object UserDataOpenBridge :
+    FileOpenBridge("app.luxbible.app/user-data-open", "getLaunchUserData", "openUserData", fileExtension = "lxu")
 
 /**
  * Connects the Flutter app to the Verse of the Day widget.

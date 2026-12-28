@@ -11,27 +11,32 @@ import 'package:style/style.dart';
 
 class UserDataImportSheet {
   static Future<void> pickFile(BuildContext context) async {
-    final UserData? data;
+    final String contents;
     try {
       final file = await openFile(
         acceptedTypeGroups: [
           XTypeGroup(
             extensions: [UserDataService.fileExtension],
-            mimeTypes: [UserDataService.mimeType, 'application/octet-stream'],
+            mimeTypes: [UserDataService.mimeType, 'application/json', 'application/octet-stream'],
             uniformTypeIdentifiers: [UserDataService.uniformTypeIdentifier],
           ),
         ],
       );
       if (file == null) return;
-      data = UserDataService.decode(await file.readAsString());
+      contents = await file.readAsString();
     } catch (_) {
       if (context.mounted) await showInvalidFileDialog(context);
       return;
     }
 
-    if (!context.mounted) return;
-    await (data == null ? showInvalidFileDialog(context) : show(context, data: data));
+    if (context.mounted) await showForContents(context, contents);
   }
+
+  static Future<void> showForContents(BuildContext context, String contents) =>
+      switch (UserDataService.decode(contents)) {
+        final data? => show(context, data: data),
+        null => showInvalidFileDialog(context),
+      };
 
   static Future<void> showInvalidFileDialog(BuildContext context) => context.showStyledDialog(
     (context) =>
