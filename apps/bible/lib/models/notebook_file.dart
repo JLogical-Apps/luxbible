@@ -53,6 +53,7 @@ class NotebookFile {
           .cast<Map<String, dynamic>>()
           .map(
             (annotationJson) => Annotation(
+              id: Uuid().v4(),
               selection: getSelection(annotationJson),
               style: HighlightStyle.fromJson(annotationJson['style'] as Map<String, dynamic>),
               note: annotationJson['note'] as String? ?? '',

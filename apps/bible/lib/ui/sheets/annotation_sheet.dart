@@ -15,6 +15,7 @@ import 'package:lux/lux.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:port/port.dart';
 import 'package:style/style.dart';
+import 'package:uuid/uuid.dart';
 
 class AnnotationSheet {
   static Future<Annotation?> show(
@@ -31,6 +32,8 @@ class AnnotationSheet {
     final initialStyle = annotation?.style ?? user.defaultAnnotationStyle;
     final planDay = annotation == null ? ref.read(viewedBiblePlanDayProvider) : annotation.planDay;
 
+    final newId = Uuid().v4();
+
     final port =
         Port.of({
           'style': SimplePortField<HighlightStyle>(value: initialStyle),
@@ -38,6 +41,7 @@ class AnnotationSheet {
           'notebookId': SimplePortField<String?>(value: initialNotebookId),
         }).map(
           (values, port) => Annotation(
+            id: annotation?.id ?? newId,
             createdAt: annotation?.createdAt ?? .now(),
             selection: selection,
             style: values['style'],

@@ -29,6 +29,7 @@ class AnnotationPreview extends ConsumerWidget {
           user.copyWith(
             annotations: [
               Annotation(
+                id: 'preview',
                 selection: .text(textSelection: selection),
                 style: style,
                 note: t.themeSettings.previewAnnotationNote,

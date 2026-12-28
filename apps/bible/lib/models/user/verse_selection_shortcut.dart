@@ -16,6 +16,7 @@ import 'package:lux/lux.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:style/style.dart';
 import 'package:utils_core/utils_core.dart';
+import 'package:uuid/uuid.dart';
 
 enum VerseSelectionShortcut {
   study,
@@ -98,6 +99,7 @@ enum VerseSelectionShortcut {
           }
 
           final annotation = Annotation(
+            id: Uuid().v4(),
             createdAt: .now(),
             style: user.lastHighlightStyle,
             notebookId: user.lastNotebookId,

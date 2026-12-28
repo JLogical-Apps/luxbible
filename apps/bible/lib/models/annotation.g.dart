@@ -7,6 +7,7 @@ part of 'annotation.dart';
 // **************************************************************************
 
 _Annotation _$AnnotationFromJson(Map<String, dynamic> json) => _Annotation(
+  id: _readId(json, 'id') as String,
   selection: AnnotationSelection.fromJson(
     _readAnnotationSelection(json, 'selection') as Map<String, dynamic>,
   ),
@@ -25,6 +26,7 @@ _Annotation _$AnnotationFromJson(Map<String, dynamic> json) => _Annotation(
 
 Map<String, dynamic> _$AnnotationToJson(_Annotation instance) =>
     <String, dynamic>{
+      'id': instance.id,
       'selection': instance.selection.toJson(),
       'style': instance.style.toJson(),
       'note': instance.note,

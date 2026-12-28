@@ -16,6 +16,7 @@ import 'package:bible/providers/root_ref.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:lux/lux.dart';
+import 'package:uuid/uuid.dart';
 
 final sundaySermons = Notebook(id: 'sunday-sermons', name: 'Sunday Sermons', color: .red);
 final romansStudy = Notebook(id: 'romans-study', name: 'Romans Study', color: .blue);
@@ -140,6 +141,7 @@ Annotation verseAnnotation(
   Notebook? notebook,
   String note = '',
 }) => Annotation(
+  id: Uuid().v4(),
   selection: .verses(verseSelection: VerseSelection.fromReferences(VerseSelection.parse(passage).references)),
   style: style,
   note: note,
@@ -168,6 +170,7 @@ Future<Annotation> phraseAnnotation(
       BibleTextSelectionWordAnchor.fromReference(reference: reference, characterOffset: offset);
 
   return Annotation(
+    id: Uuid().v4(),
     selection: .text(
       textSelection: BibleTextSelection(
         start: anchor(start),

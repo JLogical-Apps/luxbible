@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:bible/models/bible_plan.dart';
 import 'package:bible/models/color_enum.dart';
 import 'package:bible/models/highlight_style.dart';
@@ -7,6 +9,7 @@ import 'package:lux/i18n.dart';
 import 'package:lux/lux.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:utils_core/utils_core.dart';
+import 'package:uuid/uuid.dart';
 
 part 'annotation.freezed.dart';
 part 'annotation.g.dart';
@@ -18,6 +21,7 @@ sealed class Annotation with _$Annotation {
   const Annotation._();
 
   const factory Annotation({
+    @JsonKey(readValue: _readId) required String id,
     @JsonKey(readValue: _readAnnotationSelection) required AnnotationSelection selection,
     @Default(HighlightStyle.fallback) @JsonKey(readValue: _readHighlightStyle) HighlightStyle style,
     @Default('') String note,
@@ -73,6 +77,9 @@ sealed class AnnotationSelection with _$AnnotationSelection, ComparableOperators
   @override
   int compareTo(AnnotationSelection other) => startingReference.compareTo(other.startingReference);
 }
+
+// Derived from the content for annotations saved before IDs, so every copy of the same data gets the same IDs.
+Object _readId(Map data, String key) => data[key] ?? Uuid().v5(Namespace.oid.value, jsonEncode(data));
 
 Map<String, dynamic> _readAnnotationSelection(Map data, String key) {
   final selection = data['selection'];
