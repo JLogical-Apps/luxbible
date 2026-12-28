@@ -57,7 +57,7 @@ const fullExample = `{
     {
       "text": {
         "start": "Ps.91.1.0",
-        "end": "Ps.91.1.28",
+        "end": "Ps.91.1.27",
         "translation": "bsb"
       },
       "style": { "type": "highlight", "color": "green" }
@@ -162,9 +162,8 @@ export default function LxnFormatPage() {
                 at 0.
               </li>
               <li>
-                <code>end</code>: where they stop, in the same form. The
-                character at the end offset isn&apos;t included, and the end can
-                be in a later verse.
+                <code>end</code>: the last marked character, in the same form.
+                It can be in a later verse.
               </li>
             </ul>
 
