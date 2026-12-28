@@ -133,11 +133,28 @@ class BiblePlanSearchPage extends HookConsumerWidget implements StyledRoute<Stri
               ],
             ),
             StyledDivider(height: 2),
-            if (BiblePlanType.getById(planId)?.about() case final about?)
-              ...StyledSection.child(
+            if (BiblePlanType.getById(planId) case final type?)
+              ...StyledSection(
                 padding: .only(top: 24),
                 title: t.biblePlans.aboutThisPlan.toText(),
-                child: Text(about, style: context.textStyle.paragraphMd),
+                children: [
+                  StyledListItem(
+                    leading: Symbols.view_agenda.toIcon(),
+                    title: t.biblePlans.dailyReadingStructure.toText(),
+                    subtitle: type.dailyReading().toText(),
+                  ),
+                  StyledListItem(
+                    leading: Symbols.menu_book.toIcon(),
+                    title: t.biblePlans.whatsCovered.toText(),
+                    subtitle: type.coverage().toText(),
+                  ),
+                  if (type.omissions() case final omissions?)
+                    StyledListItem(
+                      leading: Symbols.do_not_disturb_on.toIcon(),
+                      title: t.biblePlans.whatsNotCovered.toText(),
+                      subtitle: omissions.toText(),
+                    ),
+                ],
               ).buildChildren(context),
             ...StyledSection(
               padding: .only(top: 24),

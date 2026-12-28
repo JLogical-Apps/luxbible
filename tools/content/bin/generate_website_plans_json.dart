@@ -23,7 +23,9 @@ void main() => planIds.forEach((planId) {
   (websiteFile('data/plans/$planId.json')..createSync(recursive: true)).writeAsStringSync(
     jsonEncode({
       'color': plan['color'] ?? planColors[(plan['name'] as String).codeUnits.sum % planColors.length],
-      'about': ?t.planAbout[planId]?.replaceAll("'", '’'),
+      'dailyReading': t.planDailyReading[planId],
+      'coverage': t.planCoverage[planId],
+      'omissions': ?t.planOmissions[planId],
       'days': (fullSchedulePlanIds.contains(planId) ? days : days.take(7)).toList(),
     }),
   );

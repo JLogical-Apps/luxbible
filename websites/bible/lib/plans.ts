@@ -41,7 +41,7 @@ export type Plan = {
   description: string;
   tags: string[];
   // From the app's translations, so both say the same thing.
-  about: string;
+  details: { dailyReading: string; coverage: string; omissions?: string };
   source: { author: string; url?: string; terms?: string };
   // Only the first week when the publisher's terms don't allow sharing the whole schedule.
   days: { passages: string[] }[];
@@ -63,7 +63,7 @@ const fiveDayPlan: Plan = {
       'All rights reserved. The schedule is free to copy and share, as long as it isn’t altered or sold.',
   },
   color: five_day_bible_reading.color as PlanColor,
-  about: five_day_bible_reading.about,
+  details: five_day_bible_reading,
   days: five_day_bible_reading.days,
 };
 
@@ -83,7 +83,7 @@ export const plans: Plan[] = [
       terms: 'The plan is in the public domain.',
     },
     color: mcheyne.color as PlanColor,
-    about: mcheyne.about,
+    details: mcheyne,
     days: mcheyne.days,
   },
   {
@@ -97,7 +97,7 @@ export const plans: Plan[] = [
     tags: ['Whole Bible', '365 days', 'Chronological'],
     source: { author: 'Tyndale', url: 'https://www.oneyearbibleonline.com' },
     color: one_year_chronological.color as PlanColor,
-    about: one_year_chronological.about,
+    details: one_year_chronological,
     days: one_year_chronological.days,
   },
   {
@@ -114,7 +114,7 @@ export const plans: Plan[] = [
       url: 'https://equippinggodlywomen.com/faith/read-the-bible-in-a-year/',
     },
     color: equipping_godly_women_through_the_bible.color as PlanColor,
-    about: equipping_godly_women_through_the_bible.about,
+    details: equipping_godly_women_through_the_bible,
     days: equipping_godly_women_through_the_bible.days,
   },
   {
@@ -131,7 +131,7 @@ export const plans: Plan[] = [
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
     color: esv_through_the_bible.color as PlanColor,
-    about: esv_through_the_bible.about,
+    details: esv_through_the_bible,
     days: esv_through_the_bible.days,
   },
   {
@@ -148,7 +148,7 @@ export const plans: Plan[] = [
       url: 'https://www.heartlight.org/devotionals/reading_plans/otandnt/',
     },
     color: heartlight_ot_and_nt.color as PlanColor,
-    about: heartlight_ot_and_nt.about,
+    details: heartlight_ot_and_nt,
     days: heartlight_ot_and_nt.days,
   },
   {
@@ -165,7 +165,7 @@ export const plans: Plan[] = [
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
     color: esv_every_day_in_word.color as PlanColor,
-    about: esv_every_day_in_word.about,
+    details: esv_every_day_in_word,
     days: esv_every_day_in_word.days,
   },
   {
@@ -182,7 +182,7 @@ export const plans: Plan[] = [
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
     color: esv_literary_study_bible.color as PlanColor,
-    about: esv_literary_study_bible.about,
+    details: esv_literary_study_bible,
     days: esv_literary_study_bible.days,
   },
   {
@@ -199,7 +199,7 @@ export const plans: Plan[] = [
       url: 'https://www.heartlight.org/devotionals/reading_plans/topics/',
     },
     color: heartlight_different_topics.color as PlanColor,
-    about: heartlight_different_topics.about,
+    details: heartlight_different_topics,
     days: heartlight_different_topics.days,
   },
   {
@@ -218,7 +218,7 @@ export const plans: Plan[] = [
         'Copyright © 2005 by The Navigators. All rights reserved. Adapted from the Discipleship Journal 5x5x5 Bible Reading Plan. Permission is granted to reprint unlimited copies for non-commercial use.',
     },
     color: navigators_5x5x5_nt.color as PlanColor,
-    about: navigators_5x5x5_nt.about,
+    details: navigators_5x5x5_nt,
     days: navigators_5x5x5_nt.days,
   },
   {
@@ -235,7 +235,7 @@ export const plans: Plan[] = [
       url: 'https://www.heartlight.org/devotionals/reading_plans/ntpp/',
     },
     color: heartlight_nt_psalms_proverbs.color as PlanColor,
-    about: heartlight_nt_psalms_proverbs.about,
+    details: heartlight_nt_psalms_proverbs,
     days: heartlight_nt_psalms_proverbs.days,
   },
   {
@@ -252,7 +252,7 @@ export const plans: Plan[] = [
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
     color: esv_gospels_and_epistles.color as PlanColor,
-    about: esv_gospels_and_epistles.about,
+    details: esv_gospels_and_epistles,
     days: esv_gospels_and_epistles.days,
   },
   {
@@ -269,7 +269,7 @@ export const plans: Plan[] = [
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
     color: esv_pentateuch_and_history_of_israel.color as PlanColor,
-    about: esv_pentateuch_and_history_of_israel.about,
+    details: esv_pentateuch_and_history_of_israel,
     days: esv_pentateuch_and_history_of_israel.days,
   },
   {
@@ -286,7 +286,7 @@ export const plans: Plan[] = [
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
     color: esv_chronicles_and_prophets.color as PlanColor,
-    about: esv_chronicles_and_prophets.about,
+    details: esv_chronicles_and_prophets,
     days: esv_chronicles_and_prophets.days,
   },
   {
@@ -303,7 +303,7 @@ export const plans: Plan[] = [
       url: 'https://www.esv.org/learn-more/reading-plans/',
     },
     color: esv_psalms_and_wisdom_literature.color as PlanColor,
-    about: esv_psalms_and_wisdom_literature.about,
+    details: esv_psalms_and_wisdom_literature,
     days: esv_psalms_and_wisdom_literature.days,
   },
   {
@@ -316,8 +316,7 @@ export const plans: Plan[] = [
     tags: ['Christmas season', '27 days', 'Study notes'],
     source: { author: 'Lux' },
     color: advent.color as PlanColor,
-    about:
-      'Most days follow one person in the story, from Eve and Abraham to Mary, the shepherds, and the Magi. The last six days turn to the work of the Father, Son, and Holy Spirit. In Lux, each day also has study notes, a closer look at a Hebrew or Greek word, and a question to reflect on.',
+    details: advent,
     days: advent.days,
   },
 ];

@@ -475,7 +475,11 @@ enum BiblePlanType {
     advent => t.planTypes.adventDescription,
   };
 
-  String? about() => t.planAbout[name];
+  String dailyReading() => t.planDailyReading[name]!;
+
+  String coverage() => t.planCoverage[name]!;
+
+  String? omissions() => t.planOmissions[name];
 
   BiblePlanSource? get source => switch (this) {
     equipping_godly_women_through_the_bible => BiblePlanSource(

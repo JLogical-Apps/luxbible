@@ -113,7 +113,19 @@ export default function PlanPage({ params }: Props) {
         </PlanSection>
 
         <PlanSection title="About This Plan">
-          <p className="leading-7 text-foreground-soft">{plan.about}</p>
+          <ul>
+            <ListRow
+              title="Daily Reading Structure"
+              subtitle={plan.details.dailyReading}
+            />
+            <ListRow title="What’s Covered" subtitle={plan.details.coverage} />
+            {plan.details.omissions && (
+              <ListRow
+                title="What’s Not Covered"
+                subtitle={plan.details.omissions}
+              />
+            )}
+          </ul>
         </PlanSection>
 
         <PlanSection title="Start It in Lux">

@@ -27,7 +27,7 @@ There is one generator per asset in [`bin/`](bin/).
 - Run `generate_navigators_5x5x5_source.dart` before `generate_bible_plans_json.dart`, which reads its output.
 - `generate_bible_plans_json.dart` fails under plain `dart run` because `BiblePlan` imports Flutter. Call its `main` from a temporary test in `test/`, run that with `flutter test`, then delete it.
 - Rerun [`rasterize_tyndale_maps.py`](python/maps/rasterize_tyndale_maps.py) only when the map PDFs or the IDs in `maps.json` change.
-- `generate_website_plans_json.dart` copies plans and their `planAbout` text from the app to the marketing site, so run it after `generate_bible_plans_json.dart` or after changing that text.
+- `generate_website_plans_json.dart` copies plans and their `planDailyReading`, `planCoverage`, and `planOmissions` text from the app to the marketing site, so run it after `generate_bible_plans_json.dart` or after changing that text.
 - `generate_website_bsb_json.dart` writes to the marketing site, not the app. Omitted verses are empty strings so array positions match verse numbers.
 
 ## Bible sources
