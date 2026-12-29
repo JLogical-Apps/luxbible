@@ -390,22 +390,33 @@ sealed class BiblePlanDayProgress with _$BiblePlanDayProgress {
 
 // ignore_for_file: constant_identifier_names
 enum BiblePlanType {
-  equipping_godly_women_through_the_bible,
-  esv_through_the_bible,
+  cover_to_cover,
+  old_and_new_testament_in_a_year,
+  whole_bible_in_four_parts,
   one_year_chronological,
   five_day_bible_reading,
   heartlight_ot_and_nt,
-  esv_every_day_in_word,
   mcheyne,
-  esv_literary_study_bible,
   heartlight_different_topics,
-  heartlight_nt_psalms_proverbs,
+  new_testament_with_psalms_and_proverbs,
+  new_testament_in_a_year,
   navigators_5x5x5_nt,
+  new_testament_in_90_days,
+  gospels_in_30_days,
+  old_testament_in_a_year,
+  psalms_in_30_days,
+  proverbs_in_31_days,
+  advent,
+
+  equipping_godly_women_through_the_bible,
+  esv_through_the_bible,
+  esv_every_day_in_word,
+  esv_literary_study_bible,
+  heartlight_nt_psalms_proverbs,
   esv_gospels_and_epistles,
   esv_pentateuch_and_history_of_israel,
   esv_chronicles_and_prophets,
-  esv_psalms_and_wisdom_literature,
-  advent;
+  esv_psalms_and_wisdom_literature;
 
   static BiblePlanType? getById(String id) => values.firstWhereOrNull((type) => type.name == id);
 
@@ -421,11 +432,8 @@ enum BiblePlanType {
   String get slug => switch (this) {
     equipping_godly_women_through_the_bible => 'through-the-bible',
     esv_through_the_bible => 'old-and-new-testament',
-    one_year_chronological => 'one-year-chronological',
-    five_day_bible_reading => 'five-day-bible-reading',
     heartlight_ot_and_nt => 'historically-blended',
     esv_every_day_in_word => 'every-day-in-the-word',
-    mcheyne => 'mcheyne',
     esv_literary_study_bible => 'literary-study',
     heartlight_different_topics => 'different-topics',
     heartlight_nt_psalms_proverbs => 'new-testament-psalms-proverbs',
@@ -434,10 +442,20 @@ enum BiblePlanType {
     esv_pentateuch_and_history_of_israel => 'pentateuch-and-history-of-israel',
     esv_chronicles_and_prophets => 'chronicles-and-prophets',
     esv_psalms_and_wisdom_literature => 'psalms-and-wisdom-literature',
-    advent => 'advent',
+    _ => name.replaceAll('_', '-'),
   };
 
   String title() => switch (this) {
+    cover_to_cover => t.planTypes.coverToCover,
+    old_and_new_testament_in_a_year => t.planTypes.oldAndNewTestamentInAYear,
+    whole_bible_in_four_parts => t.planTypes.wholeBibleInFourParts,
+    new_testament_with_psalms_and_proverbs => t.planTypes.newTestamentWithPsalmsAndProverbs,
+    new_testament_in_a_year => t.planTypes.newTestamentInAYear,
+    old_testament_in_a_year => t.planTypes.oldTestamentInAYear,
+    new_testament_in_90_days => t.planTypes.newTestamentIn90Days,
+    gospels_in_30_days => t.planTypes.gospelsIn30Days,
+    psalms_in_30_days => t.planTypes.psalmsIn30Days,
+    proverbs_in_31_days => t.planTypes.proverbsIn31Days,
     equipping_godly_women_through_the_bible => t.planTypes.throughTheBible,
     esv_through_the_bible => t.planTypes.oldAndNewTestament,
     one_year_chronological => t.planTypes.chronological,
@@ -457,6 +475,16 @@ enum BiblePlanType {
   };
 
   String description() => switch (this) {
+    cover_to_cover => t.planTypes.coverToCoverDescription,
+    old_and_new_testament_in_a_year => t.planTypes.oldAndNewTestamentInAYearDescription,
+    whole_bible_in_four_parts => t.planTypes.wholeBibleInFourPartsDescription,
+    new_testament_with_psalms_and_proverbs => t.planTypes.newTestamentWithPsalmsAndProverbsDescription,
+    new_testament_in_a_year => t.planTypes.newTestamentInAYearDescription,
+    old_testament_in_a_year => t.planTypes.oldTestamentInAYearDescription,
+    new_testament_in_90_days => t.planTypes.newTestamentIn90DaysDescription,
+    gospels_in_30_days => t.planTypes.gospelsIn30DaysDescription,
+    psalms_in_30_days => t.planTypes.psalmsIn30DaysDescription,
+    proverbs_in_31_days => t.planTypes.proverbsIn31DaysDescription,
     equipping_godly_women_through_the_bible => t.planTypes.throughTheBibleDescription,
     mcheyne => t.planTypes.mcheyneDescription,
     one_year_chronological => t.planTypes.chronologicalDescription,
@@ -518,10 +546,20 @@ enum BiblePlanType {
       name: 'The Navigators',
       link: 'https://www.navigators.org/resource/bible-reading-plans/',
     ),
-    advent => BiblePlanSource(name: 'Lux', link: 'https://www.luxbible.app'),
+    advent ||
+    cover_to_cover ||
+    old_and_new_testament_in_a_year ||
+    whole_bible_in_four_parts ||
+    new_testament_with_psalms_and_proverbs ||
+    new_testament_in_a_year ||
+    old_testament_in_a_year ||
+    new_testament_in_90_days ||
+    gospels_in_30_days ||
+    psalms_in_30_days ||
+    proverbs_in_31_days => BiblePlanSource(name: 'Lux', link: 'https://www.luxbible.app'),
   };
 
-  bool get isCuratedByLux => this == advent;
+  bool get isCuratedByLux => source?.name == 'Lux';
 
   BiblePlanSeason? get season => switch (this) {
     advent => .advent,

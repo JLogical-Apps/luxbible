@@ -84,6 +84,16 @@ class TranslationsDe extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$commentaryTypes$de commentaryTypes = _Translations$commentaryTypes$de._(_root);
 	@override late final _Translations$strongDefinition$de strongDefinition = _Translations$strongDefinition$de._(_root);
 	@override Map<String, String> get planDailyReading => {
+		'cover_to_cover': 'Etwa 3 Kapitel, ein Buch nach dem anderen',
+		'old_and_new_testament_in_a_year': 'Meist 2-3 Kapitel aus dem Alten Testament und bis zu 1 Kapitel aus dem Neuen Testament',
+		'whole_bible_in_four_parts': '4 Lesungen: Altes Testament, Psalmen, Evangelien und Apostelgeschichte sowie Briefe und Offenbarung',
+		'new_testament_with_psalms_and_proverbs': 'Bis zu 1 Kapitel aus dem Neuen Testament, dazu im täglichen Wechsel Psalmen oder Sprüche',
+		'new_testament_in_a_year': 'Bis zu 1 Kapitel',
+		'old_testament_in_a_year': 'Etwa 2-3 Kapitel, ein Buch nach dem anderen',
+		'new_testament_in_90_days': 'Etwa 3 Kapitel',
+		'gospels_in_30_days': 'Etwa 3 Kapitel',
+		'psalms_in_30_days': 'Etwa 5 Psalmen, mit Psalm 119 in Abschnitten',
+		'proverbs_in_31_days': '1 Kapitel',
 		'equipping_godly_women_through_the_bible': 'Etwa 3 Kapitel, ein Buch nach dem anderen',
 		'esv_through_the_bible': 'Meist 2-3 Kapitel aus dem Alten Testament und bis zu 1 Kapitel aus dem Neuen Testament',
 		'one_year_chronological': 'Etwa 3 Kapitel, manchmal aus mehreren Büchern',
@@ -102,6 +112,16 @@ class TranslationsDe extends Translations with BaseTranslations<AppLocale, Trans
 		'advent': '1-3 kurze Abschnitte, mit Studiennotizen und einer Reflexionsfrage',
 	};
 	@override Map<String, String> get planCoverage => {
+		'cover_to_cover': 'Die ganze Bibel einmal',
+		'old_and_new_testament_in_a_year': 'Die ganze Bibel einmal',
+		'whole_bible_in_four_parts': 'Die ganze Bibel einmal, die Psalmen zweimal',
+		'new_testament_with_psalms_and_proverbs': 'Das Neue Testament und die Psalmen einmal, die Sprüche zweimal',
+		'new_testament_in_a_year': 'Das Neue Testament einmal',
+		'old_testament_in_a_year': 'Das Alte Testament einmal',
+		'new_testament_in_90_days': 'Das Neue Testament einmal',
+		'gospels_in_30_days': 'Die vier Evangelien einmal',
+		'psalms_in_30_days': 'Die Psalmen einmal',
+		'proverbs_in_31_days': 'Die Sprüche einmal',
 		'equipping_godly_women_through_the_bible': 'Die ganze Bibel einmal',
 		'esv_through_the_bible': 'Die ganze Bibel einmal',
 		'one_year_chronological': 'Die ganze Bibel einmal',
@@ -1428,6 +1448,26 @@ class _Translations$planTypes$de extends Translations$planTypes$en {
 	final TranslationsDe _root; // ignore: unused_field
 
 	// Translations
+	@override String get coverToCover => 'Von Anfang bis Ende';
+	@override String get oldAndNewTestamentInAYear => 'Altes und Neues Testament in einem Jahr';
+	@override String get wholeBibleInFourParts => 'Die ganze Bibel in vier Teilen';
+	@override String get newTestamentWithPsalmsAndProverbs => 'Neues Testament mit Psalmen und Sprüchen';
+	@override String get newTestamentInAYear => 'Neues Testament in einem Jahr';
+	@override String get oldTestamentInAYear => 'Altes Testament in einem Jahr';
+	@override String get newTestamentIn90Days => 'Neues Testament in 90 Tagen';
+	@override String get gospelsIn30Days => 'Evangelien in 30 Tagen';
+	@override String get psalmsIn30Days => 'Psalmen in 30 Tagen';
+	@override String get proverbsIn31Days => 'Sprüche in 31 Tagen';
+	@override String get coverToCoverDescription => 'Lies die ganze Bibel in einem Jahr, von 1. Mose bis Offenbarung.';
+	@override String get oldAndNewTestamentInAYearDescription => 'Lies die ganze Bibel in einem Jahr, jeden Tag mit einer Lesung aus beiden Testamenten.';
+	@override String get wholeBibleInFourPartsDescription => 'Lies die ganze Bibel in einem Jahr, mit vier Lesungen am Tag aus dem Alten Testament, den Psalmen, den Evangelien und der Apostelgeschichte sowie den Briefen und der Offenbarung.';
+	@override String get newTestamentWithPsalmsAndProverbsDescription => 'Lies das Neue Testament in einem Jahr, jeden Tag mit einem Psalm oder einem Abschnitt aus den Sprüchen.';
+	@override String get newTestamentInAYearDescription => 'Lies das Neue Testament in einem Jahr, von Matthäus bis Offenbarung.';
+	@override String get oldTestamentInAYearDescription => 'Lies das Alte Testament in einem Jahr, von 1. Mose bis Maleachi.';
+	@override String get newTestamentIn90DaysDescription => 'Lies das ganze Neue Testament in etwa drei Monaten.';
+	@override String get gospelsIn30DaysDescription => 'Lies Matthäus, Markus, Lukas und Johannes in einem Monat.';
+	@override String get psalmsIn30DaysDescription => 'Lies alle 150 Psalmen in einem Monat.';
+	@override String get proverbsIn31DaysDescription => 'Lies einen Monat lang jeden Tag ein Kapitel aus den Sprüchen.';
 	@override String get throughTheBible => 'Durch die Bibel';
 	@override String get chronological => 'Chronologisch in einem Jahr';
 	@override String get oldAndNewTestament => 'Altes und Neues Testament';
@@ -4254,6 +4294,16 @@ extension on TranslationsDe {
 			'strongDefinition.idiomaticRendering' => 'Idiomatische Wiedergabe',
 			'strongDefinition.addedWordDescription' => 'Kennzeichnet ein Wort, das neben dem definierten hebräischen oder griechischen Wort ergänzt wird.',
 			'strongDefinition.idiomaticRenderingDescription' => 'Kennzeichnet eine Wiedergabe, die eine typisch hebräische oder griechische Redewendung widerspiegelt.',
+			'planDailyReading.cover_to_cover' => 'Etwa 3 Kapitel, ein Buch nach dem anderen',
+			'planDailyReading.old_and_new_testament_in_a_year' => 'Meist 2-3 Kapitel aus dem Alten Testament und bis zu 1 Kapitel aus dem Neuen Testament',
+			'planDailyReading.whole_bible_in_four_parts' => '4 Lesungen: Altes Testament, Psalmen, Evangelien und Apostelgeschichte sowie Briefe und Offenbarung',
+			'planDailyReading.new_testament_with_psalms_and_proverbs' => 'Bis zu 1 Kapitel aus dem Neuen Testament, dazu im täglichen Wechsel Psalmen oder Sprüche',
+			'planDailyReading.new_testament_in_a_year' => 'Bis zu 1 Kapitel',
+			'planDailyReading.old_testament_in_a_year' => 'Etwa 2-3 Kapitel, ein Buch nach dem anderen',
+			'planDailyReading.new_testament_in_90_days' => 'Etwa 3 Kapitel',
+			'planDailyReading.gospels_in_30_days' => 'Etwa 3 Kapitel',
+			'planDailyReading.psalms_in_30_days' => 'Etwa 5 Psalmen, mit Psalm 119 in Abschnitten',
+			'planDailyReading.proverbs_in_31_days' => '1 Kapitel',
 			'planDailyReading.equipping_godly_women_through_the_bible' => 'Etwa 3 Kapitel, ein Buch nach dem anderen',
 			'planDailyReading.esv_through_the_bible' => 'Meist 2-3 Kapitel aus dem Alten Testament und bis zu 1 Kapitel aus dem Neuen Testament',
 			'planDailyReading.one_year_chronological' => 'Etwa 3 Kapitel, manchmal aus mehreren Büchern',
@@ -4270,6 +4320,16 @@ extension on TranslationsDe {
 			'planDailyReading.esv_chronicles_and_prophets' => 'Etwa 1 Kapitel',
 			'planDailyReading.esv_psalms_and_wisdom_literature' => '1 Psalm oder ein kurzer Abschnitt',
 			'planDailyReading.advent' => '1-3 kurze Abschnitte, mit Studiennotizen und einer Reflexionsfrage',
+			'planCoverage.cover_to_cover' => 'Die ganze Bibel einmal',
+			'planCoverage.old_and_new_testament_in_a_year' => 'Die ganze Bibel einmal',
+			'planCoverage.whole_bible_in_four_parts' => 'Die ganze Bibel einmal, die Psalmen zweimal',
+			'planCoverage.new_testament_with_psalms_and_proverbs' => 'Das Neue Testament und die Psalmen einmal, die Sprüche zweimal',
+			'planCoverage.new_testament_in_a_year' => 'Das Neue Testament einmal',
+			'planCoverage.old_testament_in_a_year' => 'Das Alte Testament einmal',
+			'planCoverage.new_testament_in_90_days' => 'Das Neue Testament einmal',
+			'planCoverage.gospels_in_30_days' => 'Die vier Evangelien einmal',
+			'planCoverage.psalms_in_30_days' => 'Die Psalmen einmal',
+			'planCoverage.proverbs_in_31_days' => 'Die Sprüche einmal',
 			'planCoverage.equipping_godly_women_through_the_bible' => 'Die ganze Bibel einmal',
 			'planCoverage.esv_through_the_bible' => 'Die ganze Bibel einmal',
 			'planCoverage.one_year_chronological' => 'Die ganze Bibel einmal',
@@ -4288,6 +4348,26 @@ extension on TranslationsDe {
 			'planCoverage.advent' => 'Ausgewählte Abschnitte aus beiden Testamenten',
 			'planOmissions.heartlight_different_topics' => '5. Mose 25-34',
 			'planOmissions.esv_psalms_and_wisdom_literature' => 'Hiob',
+			'planTypes.coverToCover' => 'Von Anfang bis Ende',
+			'planTypes.oldAndNewTestamentInAYear' => 'Altes und Neues Testament in einem Jahr',
+			'planTypes.wholeBibleInFourParts' => 'Die ganze Bibel in vier Teilen',
+			'planTypes.newTestamentWithPsalmsAndProverbs' => 'Neues Testament mit Psalmen und Sprüchen',
+			'planTypes.newTestamentInAYear' => 'Neues Testament in einem Jahr',
+			'planTypes.oldTestamentInAYear' => 'Altes Testament in einem Jahr',
+			'planTypes.newTestamentIn90Days' => 'Neues Testament in 90 Tagen',
+			'planTypes.gospelsIn30Days' => 'Evangelien in 30 Tagen',
+			'planTypes.psalmsIn30Days' => 'Psalmen in 30 Tagen',
+			'planTypes.proverbsIn31Days' => 'Sprüche in 31 Tagen',
+			'planTypes.coverToCoverDescription' => 'Lies die ganze Bibel in einem Jahr, von 1. Mose bis Offenbarung.',
+			'planTypes.oldAndNewTestamentInAYearDescription' => 'Lies die ganze Bibel in einem Jahr, jeden Tag mit einer Lesung aus beiden Testamenten.',
+			'planTypes.wholeBibleInFourPartsDescription' => 'Lies die ganze Bibel in einem Jahr, mit vier Lesungen am Tag aus dem Alten Testament, den Psalmen, den Evangelien und der Apostelgeschichte sowie den Briefen und der Offenbarung.',
+			'planTypes.newTestamentWithPsalmsAndProverbsDescription' => 'Lies das Neue Testament in einem Jahr, jeden Tag mit einem Psalm oder einem Abschnitt aus den Sprüchen.',
+			'planTypes.newTestamentInAYearDescription' => 'Lies das Neue Testament in einem Jahr, von Matthäus bis Offenbarung.',
+			'planTypes.oldTestamentInAYearDescription' => 'Lies das Alte Testament in einem Jahr, von 1. Mose bis Maleachi.',
+			'planTypes.newTestamentIn90DaysDescription' => 'Lies das ganze Neue Testament in etwa drei Monaten.',
+			'planTypes.gospelsIn30DaysDescription' => 'Lies Matthäus, Markus, Lukas und Johannes in einem Monat.',
+			'planTypes.psalmsIn30DaysDescription' => 'Lies alle 150 Psalmen in einem Monat.',
+			'planTypes.proverbsIn31DaysDescription' => 'Lies einen Monat lang jeden Tag ein Kapitel aus den Sprüchen.',
 			'planTypes.throughTheBible' => 'Durch die Bibel',
 			'planTypes.chronological' => 'Chronologisch in einem Jahr',
 			'planTypes.oldAndNewTestament' => 'Altes und Neues Testament',
@@ -4374,6 +4454,8 @@ extension on TranslationsDe {
 			'maps.noMatchingMaps' => 'Keine passenden Karten',
 			'creeds.creeds' => 'Glaubensbekenntnisse',
 			'creeds.confessions' => 'Bekenntnisschriften',
+			_ => null,
+		} ?? switch (path) {
 			'creeds.catechisms' => 'Katechismen',
 			'creeds.creedsDescription' => 'Kurze Zusammenfassungen des Kerns des Glaubens, oft gemeinsam gesprochen',
 			'creeds.confessionsDescription' => 'Ausführliche Darlegungen dessen, was eine Kirche glaubt, nach Themen geordnet',
@@ -4414,8 +4496,6 @@ extension on TranslationsDe {
 			'passageSelection.findInBible' => 'In der Bibel finden',
 			'passageSelection.selectEntireChapter' => 'Ganzes Kapitel auswählen',
 			'passageSelection.selectVerses' => 'Verse auswählen',
-			_ => null,
-		} ?? switch (path) {
 			'passageSelection.addPassage' => ({required Object reference}) => '${reference} hinzufügen',
 			'selectionUi.selected' => 'Ausgewählt: ',
 			'selectionUi.sourceApiBible' => 'Quelle: [https://api.bible](https://api.bible)',

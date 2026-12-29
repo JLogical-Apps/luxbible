@@ -18,14 +18,15 @@ There is one generator per asset in [`bin/`](bin/).
 - `content/sources/commentary/tyndale/dictionary_links.json` links people profiles and theme articles to dictionary entries on the same subject.
 - `content/sources/dictionary/tyndale/maps.json` has one entry per map image: its title, the Maps.xml names that use it as aliases (articles embed maps by these), a caption checked against the image, and the passages it illustrates.
 - `content/sources/videos/bibleproject.json` lists BibleProject's collections and videos. It came from `bibleproject.com/en/sitemap.xml` and the `/videos/collections/<slug>/` pages, whose embedded page data holds each video's playback ID and 16:9 artwork.
-- `content/sources/lux_plans/` holds the plans Lux writes itself, one Markdown file per plan.
+- `content/sources/lux_plans/` holds the plans Lux writes itself, one Markdown file per plan. Plans that are only a schedule have no source file. `generate_lux_schedules_json.dart` builds them from the BSB's chapters, sections, and paragraphs, with hand-picked breaks for Psalms and Proverbs.
 - Creed fixes go in the vendored files, and [their README](../../content/sources/creeds/README.md) lists them along with the translations' sources.
 
 ## Before regenerating
 
 - [`lib/tyndale.dart`](lib/tyndale.dart) is shared by the commentary, article, and dictionary generators. After changing it, regenerate all three and confirm that only the assets you meant to change did.
 - Run `generate_navigators_5x5x5_source.dart` before `generate_bible_plans_json.dart`, which reads its output.
-- `generate_bible_plans_json.dart` fails under plain `dart run` because `BiblePlan` imports Flutter. Call its `main` from a temporary test in `test/`, run that with `flutter test`, then delete it.
+- `generate_bible_plans_json.dart` and `generate_lux_schedules_json.dart` fail under plain `dart run` because `BiblePlan` imports Flutter. Call their `main` from a temporary test in `test/`, run that with `flutter test`, then delete it.
+- Don't regenerate a schedule after it ships. Progress is stored by day, so changed readings would leave readers with the wrong ones marked complete.
 - Rerun [`rasterize_tyndale_maps.py`](python/maps/rasterize_tyndale_maps.py) only when the map PDFs or the IDs in `maps.json` change.
 - `generate_website_plans_json.dart` copies plans and their `planDailyReading`, `planCoverage`, and `planOmissions` text from the app to the marketing site, so run it after `generate_bible_plans_json.dart` or after changing that text.
 - `generate_website_bsb_json.dart` writes to the marketing site, not the app. Omitted verses are empty strings so array positions match verse numbers.

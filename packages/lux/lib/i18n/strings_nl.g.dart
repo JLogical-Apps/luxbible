@@ -84,6 +84,16 @@ class TranslationsNl extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$commentaryTypes$nl commentaryTypes = _Translations$commentaryTypes$nl._(_root);
 	@override late final _Translations$strongDefinition$nl strongDefinition = _Translations$strongDefinition$nl._(_root);
 	@override Map<String, String> get planDailyReading => {
+		'cover_to_cover': 'Ongeveer 3 hoofdstukken, één boek tegelijk',
+		'old_and_new_testament_in_a_year': 'Meestal 2-3 hoofdstukken uit het Oude Testament en hooguit 1 hoofdstuk uit het Nieuwe Testament',
+		'whole_bible_in_four_parts': '4 lezingen: Oude Testament, Psalmen, de evangeliën en Handelingen, en de brieven en Openbaring',
+		'new_testament_with_psalms_and_proverbs': 'Hooguit 1 hoofdstuk uit het Nieuwe Testament, met om de dag Psalmen of Spreuken',
+		'new_testament_in_a_year': 'Hooguit 1 hoofdstuk',
+		'old_testament_in_a_year': 'Ongeveer 2-3 hoofdstukken, één boek tegelijk',
+		'new_testament_in_90_days': 'Ongeveer 3 hoofdstukken',
+		'gospels_in_30_days': 'Ongeveer 3 hoofdstukken',
+		'psalms_in_30_days': 'Ongeveer 5 psalmen, met Psalm 119 in delen',
+		'proverbs_in_31_days': '1 hoofdstuk',
 		'equipping_godly_women_through_the_bible': 'Ongeveer 3 hoofdstukken, één boek tegelijk',
 		'esv_through_the_bible': 'Meestal 2-3 hoofdstukken uit het Oude Testament en hooguit 1 hoofdstuk uit het Nieuwe Testament',
 		'one_year_chronological': 'Ongeveer 3 hoofdstukken, soms uit meerdere boeken',
@@ -102,6 +112,16 @@ class TranslationsNl extends Translations with BaseTranslations<AppLocale, Trans
 		'advent': '1-3 korte gedeelten, met studienotities en een reflectievraag',
 	};
 	@override Map<String, String> get planCoverage => {
+		'cover_to_cover': 'De hele Bijbel één keer',
+		'old_and_new_testament_in_a_year': 'De hele Bijbel één keer',
+		'whole_bible_in_four_parts': 'De hele Bijbel één keer, met Psalmen twee keer',
+		'new_testament_with_psalms_and_proverbs': 'Het Nieuwe Testament en Psalmen één keer, en Spreuken twee keer',
+		'new_testament_in_a_year': 'Het Nieuwe Testament één keer',
+		'old_testament_in_a_year': 'Het Oude Testament één keer',
+		'new_testament_in_90_days': 'Het Nieuwe Testament één keer',
+		'gospels_in_30_days': 'De vier evangeliën één keer',
+		'psalms_in_30_days': 'Psalmen één keer',
+		'proverbs_in_31_days': 'Spreuken één keer',
 		'equipping_godly_women_through_the_bible': 'De hele Bijbel één keer',
 		'esv_through_the_bible': 'De hele Bijbel één keer',
 		'one_year_chronological': 'De hele Bijbel één keer',
@@ -1430,6 +1450,26 @@ class _Translations$planTypes$nl extends Translations$planTypes$en {
 	final TranslationsNl _root; // ignore: unused_field
 
 	// Translations
+	@override String get coverToCover => 'Van begin tot eind';
+	@override String get oldAndNewTestamentInAYear => 'Oude en Nieuwe Testament in een jaar';
+	@override String get wholeBibleInFourParts => 'De hele Bijbel in vier delen';
+	@override String get newTestamentWithPsalmsAndProverbs => 'Nieuwe Testament met Psalmen en Spreuken';
+	@override String get newTestamentInAYear => 'Nieuwe Testament in een jaar';
+	@override String get oldTestamentInAYear => 'Oude Testament in een jaar';
+	@override String get newTestamentIn90Days => 'Nieuwe Testament in 90 dagen';
+	@override String get gospelsIn30Days => 'Evangeliën in 30 dagen';
+	@override String get psalmsIn30Days => 'Psalmen in 30 dagen';
+	@override String get proverbsIn31Days => 'Spreuken in 31 dagen';
+	@override String get coverToCoverDescription => 'Lees de hele Bijbel in één jaar, van Genesis tot Openbaring.';
+	@override String get oldAndNewTestamentInAYearDescription => 'Lees de hele Bijbel in één jaar, met elke dag een lezing uit beide Testamenten.';
+	@override String get wholeBibleInFourPartsDescription => 'Lees de hele Bijbel in één jaar, met vier lezingen per dag uit het Oude Testament, de Psalmen, de evangeliën en Handelingen, en de brieven en Openbaring.';
+	@override String get newTestamentWithPsalmsAndProverbsDescription => 'Lees het Nieuwe Testament in één jaar, met elke dag een psalm of een deel van Spreuken.';
+	@override String get newTestamentInAYearDescription => 'Lees het Nieuwe Testament in één jaar, van Mattheüs tot Openbaring.';
+	@override String get oldTestamentInAYearDescription => 'Lees het Oude Testament in één jaar, van Genesis tot Maleachi.';
+	@override String get newTestamentIn90DaysDescription => 'Lees het hele Nieuwe Testament in ongeveer drie maanden.';
+	@override String get gospelsIn30DaysDescription => 'Lees Mattheüs, Markus, Lukas en Johannes in een maand.';
+	@override String get psalmsIn30DaysDescription => 'Lees alle 150 psalmen in een maand.';
+	@override String get proverbsIn31DaysDescription => 'Lees een maand lang elke dag een hoofdstuk uit Spreuken.';
 	@override String get throughTheBible => 'De Bijbel door';
 	@override String get chronological => 'Chronologisch in één jaar';
 	@override String get oldAndNewTestament => 'Oude en Nieuwe Testament';
@@ -4258,6 +4298,16 @@ extension on TranslationsNl {
 			'strongDefinition.idiomaticRendering' => 'Idiomatische weergave',
 			'strongDefinition.addedWordDescription' => 'Geeft een woord aan dat naast het gedefinieerde Hebreeuwse of Griekse woord is aangevuld.',
 			'strongDefinition.idiomaticRenderingDescription' => 'Geeft een vertaling aan die een Hebreeuwse of Griekse uitdrukking weergeeft.',
+			'planDailyReading.cover_to_cover' => 'Ongeveer 3 hoofdstukken, één boek tegelijk',
+			'planDailyReading.old_and_new_testament_in_a_year' => 'Meestal 2-3 hoofdstukken uit het Oude Testament en hooguit 1 hoofdstuk uit het Nieuwe Testament',
+			'planDailyReading.whole_bible_in_four_parts' => '4 lezingen: Oude Testament, Psalmen, de evangeliën en Handelingen, en de brieven en Openbaring',
+			'planDailyReading.new_testament_with_psalms_and_proverbs' => 'Hooguit 1 hoofdstuk uit het Nieuwe Testament, met om de dag Psalmen of Spreuken',
+			'planDailyReading.new_testament_in_a_year' => 'Hooguit 1 hoofdstuk',
+			'planDailyReading.old_testament_in_a_year' => 'Ongeveer 2-3 hoofdstukken, één boek tegelijk',
+			'planDailyReading.new_testament_in_90_days' => 'Ongeveer 3 hoofdstukken',
+			'planDailyReading.gospels_in_30_days' => 'Ongeveer 3 hoofdstukken',
+			'planDailyReading.psalms_in_30_days' => 'Ongeveer 5 psalmen, met Psalm 119 in delen',
+			'planDailyReading.proverbs_in_31_days' => '1 hoofdstuk',
 			'planDailyReading.equipping_godly_women_through_the_bible' => 'Ongeveer 3 hoofdstukken, één boek tegelijk',
 			'planDailyReading.esv_through_the_bible' => 'Meestal 2-3 hoofdstukken uit het Oude Testament en hooguit 1 hoofdstuk uit het Nieuwe Testament',
 			'planDailyReading.one_year_chronological' => 'Ongeveer 3 hoofdstukken, soms uit meerdere boeken',
@@ -4274,6 +4324,16 @@ extension on TranslationsNl {
 			'planDailyReading.esv_chronicles_and_prophets' => 'Ongeveer 1 hoofdstuk',
 			'planDailyReading.esv_psalms_and_wisdom_literature' => '1 psalm of een kort gedeelte',
 			'planDailyReading.advent' => '1-3 korte gedeelten, met studienotities en een reflectievraag',
+			'planCoverage.cover_to_cover' => 'De hele Bijbel één keer',
+			'planCoverage.old_and_new_testament_in_a_year' => 'De hele Bijbel één keer',
+			'planCoverage.whole_bible_in_four_parts' => 'De hele Bijbel één keer, met Psalmen twee keer',
+			'planCoverage.new_testament_with_psalms_and_proverbs' => 'Het Nieuwe Testament en Psalmen één keer, en Spreuken twee keer',
+			'planCoverage.new_testament_in_a_year' => 'Het Nieuwe Testament één keer',
+			'planCoverage.old_testament_in_a_year' => 'Het Oude Testament één keer',
+			'planCoverage.new_testament_in_90_days' => 'Het Nieuwe Testament één keer',
+			'planCoverage.gospels_in_30_days' => 'De vier evangeliën één keer',
+			'planCoverage.psalms_in_30_days' => 'Psalmen één keer',
+			'planCoverage.proverbs_in_31_days' => 'Spreuken één keer',
 			'planCoverage.equipping_godly_women_through_the_bible' => 'De hele Bijbel één keer',
 			'planCoverage.esv_through_the_bible' => 'De hele Bijbel één keer',
 			'planCoverage.one_year_chronological' => 'De hele Bijbel één keer',
@@ -4292,6 +4352,26 @@ extension on TranslationsNl {
 			'planCoverage.advent' => 'Geselecteerde gedeelten uit beide Testamenten',
 			'planOmissions.heartlight_different_topics' => 'Deuteronomium 25-34',
 			'planOmissions.esv_psalms_and_wisdom_literature' => 'Job',
+			'planTypes.coverToCover' => 'Van begin tot eind',
+			'planTypes.oldAndNewTestamentInAYear' => 'Oude en Nieuwe Testament in een jaar',
+			'planTypes.wholeBibleInFourParts' => 'De hele Bijbel in vier delen',
+			'planTypes.newTestamentWithPsalmsAndProverbs' => 'Nieuwe Testament met Psalmen en Spreuken',
+			'planTypes.newTestamentInAYear' => 'Nieuwe Testament in een jaar',
+			'planTypes.oldTestamentInAYear' => 'Oude Testament in een jaar',
+			'planTypes.newTestamentIn90Days' => 'Nieuwe Testament in 90 dagen',
+			'planTypes.gospelsIn30Days' => 'Evangeliën in 30 dagen',
+			'planTypes.psalmsIn30Days' => 'Psalmen in 30 dagen',
+			'planTypes.proverbsIn31Days' => 'Spreuken in 31 dagen',
+			'planTypes.coverToCoverDescription' => 'Lees de hele Bijbel in één jaar, van Genesis tot Openbaring.',
+			'planTypes.oldAndNewTestamentInAYearDescription' => 'Lees de hele Bijbel in één jaar, met elke dag een lezing uit beide Testamenten.',
+			'planTypes.wholeBibleInFourPartsDescription' => 'Lees de hele Bijbel in één jaar, met vier lezingen per dag uit het Oude Testament, de Psalmen, de evangeliën en Handelingen, en de brieven en Openbaring.',
+			'planTypes.newTestamentWithPsalmsAndProverbsDescription' => 'Lees het Nieuwe Testament in één jaar, met elke dag een psalm of een deel van Spreuken.',
+			'planTypes.newTestamentInAYearDescription' => 'Lees het Nieuwe Testament in één jaar, van Mattheüs tot Openbaring.',
+			'planTypes.oldTestamentInAYearDescription' => 'Lees het Oude Testament in één jaar, van Genesis tot Maleachi.',
+			'planTypes.newTestamentIn90DaysDescription' => 'Lees het hele Nieuwe Testament in ongeveer drie maanden.',
+			'planTypes.gospelsIn30DaysDescription' => 'Lees Mattheüs, Markus, Lukas en Johannes in een maand.',
+			'planTypes.psalmsIn30DaysDescription' => 'Lees alle 150 psalmen in een maand.',
+			'planTypes.proverbsIn31DaysDescription' => 'Lees een maand lang elke dag een hoofdstuk uit Spreuken.',
 			'planTypes.throughTheBible' => 'De Bijbel door',
 			'planTypes.chronological' => 'Chronologisch in één jaar',
 			'planTypes.oldAndNewTestament' => 'Oude en Nieuwe Testament',
@@ -4376,6 +4456,8 @@ extension on TranslationsNl {
 			'articles.onlinePassagesExplanation' => 'Omdat de geselecteerde vertaling alleen online beschikbaar is, worden passages voor verdere studie getoond met de meest recent gebruikte studiebijbel om prestaties en kosten te besparen. Overal elders in de app wordt de geselecteerde vertaling gebruikt.',
 			'maps.searchHint' => 'Zoek naar een kaart',
 			'maps.noMatchingMaps' => 'Geen overeenkomende kaarten',
+			_ => null,
+		} ?? switch (path) {
 			'creeds.creeds' => 'Geloofsbelijdenissen',
 			'creeds.confessions' => 'Belijdenisgeschriften',
 			'creeds.catechisms' => 'Catechismussen',
@@ -4416,8 +4498,6 @@ extension on TranslationsNl {
 			'bibleSheet.wantAnotherTranslation' => 'Wil je een andere vertaling?',
 			'bibleSheet.proposeOnDiscord' => 'Word lid van onze Discord om een nieuwe voor te stellen',
 			'passageSelection.findInBible' => 'Zoeken in de Bijbel',
-			_ => null,
-		} ?? switch (path) {
 			'passageSelection.selectEntireChapter' => 'Heel hoofdstuk selecteren',
 			'passageSelection.selectVerses' => 'Verzen selecteren',
 			'passageSelection.addPassage' => ({required Object reference}) => '${reference} toevoegen',

@@ -84,6 +84,16 @@ class TranslationsRu extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$commentaryTypes$ru commentaryTypes = _Translations$commentaryTypes$ru._(_root);
 	@override late final _Translations$strongDefinition$ru strongDefinition = _Translations$strongDefinition$ru._(_root);
 	@override Map<String, String> get planDailyReading => {
+		'cover_to_cover': 'Около 3 глав, книга за книгой',
+		'old_and_new_testament_in_a_year': 'Обычно 2-3 главы Ветхого Завета и до 1 главы Нового Завета',
+		'whole_bible_in_four_parts': '4 чтения: Ветхий Завет, Псалмы, Евангелия и Деяния, послания и Откровение',
+		'new_testament_with_psalms_and_proverbs': 'До 1 главы Нового Завета, а также Псалмы и Притчи через день',
+		'new_testament_in_a_year': 'До 1 главы',
+		'old_testament_in_a_year': 'Около 2-3 глав, книга за книгой',
+		'new_testament_in_90_days': 'Около 3 глав',
+		'gospels_in_30_days': 'Около 3 глав',
+		'psalms_in_30_days': 'Около 5 псалмов, Псалом 119 разделён на части',
+		'proverbs_in_31_days': '1 глава',
 		'equipping_godly_women_through_the_bible': 'Около 3 глав, книга за книгой',
 		'esv_through_the_bible': 'Обычно 2-3 главы Ветхого Завета и до 1 главы Нового Завета',
 		'one_year_chronological': 'Около 3 глав, иногда из нескольких книг',
@@ -102,6 +112,16 @@ class TranslationsRu extends Translations with BaseTranslations<AppLocale, Trans
 		'advent': '1-3 коротких отрывка с заметками для изучения и вопросом для размышления',
 	};
 	@override Map<String, String> get planCoverage => {
+		'cover_to_cover': 'Вся Библия один раз',
+		'old_and_new_testament_in_a_year': 'Вся Библия один раз',
+		'whole_bible_in_four_parts': 'Вся Библия один раз, Псалмы дважды',
+		'new_testament_with_psalms_and_proverbs': 'Новый Завет и Псалмы один раз, Притчи дважды',
+		'new_testament_in_a_year': 'Новый Завет один раз',
+		'old_testament_in_a_year': 'Ветхий Завет один раз',
+		'new_testament_in_90_days': 'Новый Завет один раз',
+		'gospels_in_30_days': 'Четыре Евангелия один раз',
+		'psalms_in_30_days': 'Псалмы один раз',
+		'proverbs_in_31_days': 'Притчи один раз',
 		'equipping_godly_women_through_the_bible': 'Вся Библия один раз',
 		'esv_through_the_bible': 'Вся Библия один раз',
 		'one_year_chronological': 'Вся Библия один раз',
@@ -1450,6 +1470,26 @@ class _Translations$planTypes$ru extends Translations$planTypes$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
+	@override String get coverToCover => 'От начала до конца';
+	@override String get oldAndNewTestamentInAYear => 'Ветхий и Новый Завет за год';
+	@override String get wholeBibleInFourParts => 'Вся Библия в четырёх частях';
+	@override String get newTestamentWithPsalmsAndProverbs => 'Новый Завет с Псалмами и Притчами';
+	@override String get newTestamentInAYear => 'Новый Завет за год';
+	@override String get oldTestamentInAYear => 'Ветхий Завет за год';
+	@override String get newTestamentIn90Days => 'Новый Завет за 90 дней';
+	@override String get gospelsIn30Days => 'Евангелия за 30 дней';
+	@override String get psalmsIn30Days => 'Псалмы за 30 дней';
+	@override String get proverbsIn31Days => 'Притчи за 31 день';
+	@override String get coverToCoverDescription => 'Прочитайте всю Библию за год, от Бытия до Откровения.';
+	@override String get oldAndNewTestamentInAYearDescription => 'Прочитайте всю Библию за год, каждый день читая отрывок из каждого Завета.';
+	@override String get wholeBibleInFourPartsDescription => 'Прочитайте всю Библию за год: четыре чтения в день из Ветхого Завета, Псалмов, Евангелий и Деяний, а также посланий и Откровения.';
+	@override String get newTestamentWithPsalmsAndProverbsDescription => 'Прочитайте Новый Завет за год, каждый день читая псалом или отрывок из Притчей.';
+	@override String get newTestamentInAYearDescription => 'Прочитайте Новый Завет за год, от Матфея до Откровения.';
+	@override String get oldTestamentInAYearDescription => 'Прочитайте Ветхий Завет за год, от Бытия до Малахии.';
+	@override String get newTestamentIn90DaysDescription => 'Прочитайте весь Новый Завет примерно за три месяца.';
+	@override String get gospelsIn30DaysDescription => 'Прочитайте Евангелия от Матфея, Марка, Луки и Иоанна за месяц.';
+	@override String get psalmsIn30DaysDescription => 'Прочитайте все 150 псалмов за месяц.';
+	@override String get proverbsIn31DaysDescription => 'Читайте по одной главе Притчей в день в течение месяца.';
 	@override String get throughTheBible => 'Через Библию';
 	@override String get chronological => 'Один год в хронологическом порядке';
 	@override String get oldAndNewTestament => 'Ветхий и Новый Завет';
@@ -4288,6 +4328,16 @@ extension on TranslationsRu {
 			'strongDefinition.idiomaticRendering' => 'Идиоматический рендеринг',
 			'strongDefinition.addedWordDescription' => 'Отмечает слово, указанное рядом с определяемым еврейским или греческим словом.',
 			'strongDefinition.idiomaticRenderingDescription' => 'Отмечает перевод, который отражает выражение, характерное для иврита или греческого языка.',
+			'planDailyReading.cover_to_cover' => 'Около 3 глав, книга за книгой',
+			'planDailyReading.old_and_new_testament_in_a_year' => 'Обычно 2-3 главы Ветхого Завета и до 1 главы Нового Завета',
+			'planDailyReading.whole_bible_in_four_parts' => '4 чтения: Ветхий Завет, Псалмы, Евангелия и Деяния, послания и Откровение',
+			'planDailyReading.new_testament_with_psalms_and_proverbs' => 'До 1 главы Нового Завета, а также Псалмы и Притчи через день',
+			'planDailyReading.new_testament_in_a_year' => 'До 1 главы',
+			'planDailyReading.old_testament_in_a_year' => 'Около 2-3 глав, книга за книгой',
+			'planDailyReading.new_testament_in_90_days' => 'Около 3 глав',
+			'planDailyReading.gospels_in_30_days' => 'Около 3 глав',
+			'planDailyReading.psalms_in_30_days' => 'Около 5 псалмов, Псалом 119 разделён на части',
+			'planDailyReading.proverbs_in_31_days' => '1 глава',
 			'planDailyReading.equipping_godly_women_through_the_bible' => 'Около 3 глав, книга за книгой',
 			'planDailyReading.esv_through_the_bible' => 'Обычно 2-3 главы Ветхого Завета и до 1 главы Нового Завета',
 			'planDailyReading.one_year_chronological' => 'Около 3 глав, иногда из нескольких книг',
@@ -4304,6 +4354,16 @@ extension on TranslationsRu {
 			'planDailyReading.esv_chronicles_and_prophets' => 'Около 1 главы',
 			'planDailyReading.esv_psalms_and_wisdom_literature' => '1 псалом или короткий отрывок',
 			'planDailyReading.advent' => '1-3 коротких отрывка с заметками для изучения и вопросом для размышления',
+			'planCoverage.cover_to_cover' => 'Вся Библия один раз',
+			'planCoverage.old_and_new_testament_in_a_year' => 'Вся Библия один раз',
+			'planCoverage.whole_bible_in_four_parts' => 'Вся Библия один раз, Псалмы дважды',
+			'planCoverage.new_testament_with_psalms_and_proverbs' => 'Новый Завет и Псалмы один раз, Притчи дважды',
+			'planCoverage.new_testament_in_a_year' => 'Новый Завет один раз',
+			'planCoverage.old_testament_in_a_year' => 'Ветхий Завет один раз',
+			'planCoverage.new_testament_in_90_days' => 'Новый Завет один раз',
+			'planCoverage.gospels_in_30_days' => 'Четыре Евангелия один раз',
+			'planCoverage.psalms_in_30_days' => 'Псалмы один раз',
+			'planCoverage.proverbs_in_31_days' => 'Притчи один раз',
 			'planCoverage.equipping_godly_women_through_the_bible' => 'Вся Библия один раз',
 			'planCoverage.esv_through_the_bible' => 'Вся Библия один раз',
 			'planCoverage.one_year_chronological' => 'Вся Библия один раз',
@@ -4322,6 +4382,26 @@ extension on TranslationsRu {
 			'planCoverage.advent' => 'Избранные отрывки из обоих Заветов',
 			'planOmissions.heartlight_different_topics' => 'Второзаконие 25-34',
 			'planOmissions.esv_psalms_and_wisdom_literature' => 'Иов',
+			'planTypes.coverToCover' => 'От начала до конца',
+			'planTypes.oldAndNewTestamentInAYear' => 'Ветхий и Новый Завет за год',
+			'planTypes.wholeBibleInFourParts' => 'Вся Библия в четырёх частях',
+			'planTypes.newTestamentWithPsalmsAndProverbs' => 'Новый Завет с Псалмами и Притчами',
+			'planTypes.newTestamentInAYear' => 'Новый Завет за год',
+			'planTypes.oldTestamentInAYear' => 'Ветхий Завет за год',
+			'planTypes.newTestamentIn90Days' => 'Новый Завет за 90 дней',
+			'planTypes.gospelsIn30Days' => 'Евангелия за 30 дней',
+			'planTypes.psalmsIn30Days' => 'Псалмы за 30 дней',
+			'planTypes.proverbsIn31Days' => 'Притчи за 31 день',
+			'planTypes.coverToCoverDescription' => 'Прочитайте всю Библию за год, от Бытия до Откровения.',
+			'planTypes.oldAndNewTestamentInAYearDescription' => 'Прочитайте всю Библию за год, каждый день читая отрывок из каждого Завета.',
+			'planTypes.wholeBibleInFourPartsDescription' => 'Прочитайте всю Библию за год: четыре чтения в день из Ветхого Завета, Псалмов, Евангелий и Деяний, а также посланий и Откровения.',
+			'planTypes.newTestamentWithPsalmsAndProverbsDescription' => 'Прочитайте Новый Завет за год, каждый день читая псалом или отрывок из Притчей.',
+			'planTypes.newTestamentInAYearDescription' => 'Прочитайте Новый Завет за год, от Матфея до Откровения.',
+			'planTypes.oldTestamentInAYearDescription' => 'Прочитайте Ветхий Завет за год, от Бытия до Малахии.',
+			'planTypes.newTestamentIn90DaysDescription' => 'Прочитайте весь Новый Завет примерно за три месяца.',
+			'planTypes.gospelsIn30DaysDescription' => 'Прочитайте Евангелия от Матфея, Марка, Луки и Иоанна за месяц.',
+			'planTypes.psalmsIn30DaysDescription' => 'Прочитайте все 150 псалмов за месяц.',
+			'planTypes.proverbsIn31DaysDescription' => 'Читайте по одной главе Притчей в день в течение месяца.',
 			'planTypes.throughTheBible' => 'Через Библию',
 			'planTypes.chronological' => 'Один год в хронологическом порядке',
 			'planTypes.oldAndNewTestament' => 'Ветхий и Новый Завет',
@@ -4406,6 +4486,8 @@ extension on TranslationsRu {
 			'articles.onlinePassagesExplanation' => 'Поскольку выбранный вами перевод доступен только в Интернете, отрывки для дальнейшего изучения показаны с использованием последней версии Учебной Библии, которую вы использовали, чтобы сэкономить на производительности и затратах. Выбранный вами перевод используется повсюду в приложении.',
 			'maps.searchHint' => 'Поиск карты',
 			'maps.noMatchingMaps' => 'Нет подходящих карт',
+			_ => null,
+		} ?? switch (path) {
 			'creeds.creeds' => 'Символы веры',
 			'creeds.confessions' => 'Исповедания',
 			'creeds.catechisms' => 'Катехизисы',
@@ -4446,8 +4528,6 @@ extension on TranslationsRu {
 			'bibleSheet.wantAnotherTranslation' => 'Хотите другой перевод?',
 			'bibleSheet.proposeOnDiscord' => 'Присоединяйтесь к нашему Discord, чтобы предложить новый',
 			'passageSelection.findInBible' => 'Найти в Библии',
-			_ => null,
-		} ?? switch (path) {
 			'passageSelection.selectEntireChapter' => 'Выбрать всю главу',
 			'passageSelection.selectVerses' => 'Выбрать стихи',
 			'passageSelection.addPassage' => ({required Object reference}) => 'Добавить ${reference}',
