@@ -1236,12 +1236,12 @@ class _Translations$whatsNew$de extends Translations$whatsNew$en {
 	@override String get rate => 'Bewerten';
 	@override String get haveIdeas => 'Hast du Feedback oder Ideen?';
 	@override String get discordInvitation => 'Teile sie auf Discord mit uns und anderen, die Lux nutzen.';
-	@override String get exportDataTitle => 'Behalte eine Kopie deiner Daten';
-	@override String get exportDataDescription => 'Exportiere deine Notizen, Markierungen, Lesepläne und Einstellungen als Sicherung oder für ein anderes Gerät. Zu finden unter Deine Daten in Mehr.';
-	@override String get planLinksTitle => 'Lesepläne per Link teilen';
-	@override String get planLinksDescription => 'Schick jemandem einen enthaltenen Leseplan, und er öffnet sich in Lux oder im Web.';
-	@override String get aboutPlansTitle => 'Wisse, was dich erwartet';
-	@override String get aboutPlansDescription => 'Jahrespläne erklären jetzt, wie ihre Lesungen aufgebaut sind und was dich erwartet.';
+	@override String get newPlansTitle => 'Zehn neue Lesepläne';
+	@override String get newPlansDescription => 'Lies die ganze Bibel, das Alte oder das Neue Testament in einem Jahr, mit neuen Plänen von Lux.';
+	@override String get shortPlansTitle => 'Fertig in einem Monat oder drei';
+	@override String get shortPlansDescription => 'Lies die Evangelien, Psalmen oder Sprüche in einem Monat oder das Neue Testament in 90 Tagen.';
+	@override String get planDurationTitle => 'Finde einen Plan, der zu dir passt';
+	@override String get planDurationDescription => 'Filtere Lesepläne nach ihrer Dauer, von höchstens einem Monat bis etwa einem Jahr.';
 }
 
 // Path: analyticsNotice
@@ -4223,12 +4223,12 @@ extension on TranslationsDe {
 			'whatsNew.rate' => 'Bewerten',
 			'whatsNew.haveIdeas' => 'Hast du Feedback oder Ideen?',
 			'whatsNew.discordInvitation' => 'Teile sie auf Discord mit uns und anderen, die Lux nutzen.',
-			'whatsNew.exportDataTitle' => 'Behalte eine Kopie deiner Daten',
-			'whatsNew.exportDataDescription' => 'Exportiere deine Notizen, Markierungen, Lesepläne und Einstellungen als Sicherung oder für ein anderes Gerät. Zu finden unter Deine Daten in Mehr.',
-			'whatsNew.planLinksTitle' => 'Lesepläne per Link teilen',
-			'whatsNew.planLinksDescription' => 'Schick jemandem einen enthaltenen Leseplan, und er öffnet sich in Lux oder im Web.',
-			'whatsNew.aboutPlansTitle' => 'Wisse, was dich erwartet',
-			'whatsNew.aboutPlansDescription' => 'Jahrespläne erklären jetzt, wie ihre Lesungen aufgebaut sind und was dich erwartet.',
+			'whatsNew.newPlansTitle' => 'Zehn neue Lesepläne',
+			'whatsNew.newPlansDescription' => 'Lies die ganze Bibel, das Alte oder das Neue Testament in einem Jahr, mit neuen Plänen von Lux.',
+			'whatsNew.shortPlansTitle' => 'Fertig in einem Monat oder drei',
+			'whatsNew.shortPlansDescription' => 'Lies die Evangelien, Psalmen oder Sprüche in einem Monat oder das Neue Testament in 90 Tagen.',
+			'whatsNew.planDurationTitle' => 'Finde einen Plan, der zu dir passt',
+			'whatsNew.planDurationDescription' => 'Filtere Lesepläne nach ihrer Dauer, von höchstens einem Monat bis etwa einem Jahr.',
 			'analyticsNotice.title' => 'Ein Hinweis zu anonymen Analysen',
 			'analyticsNotice.description' => 'Lux verwendet jetzt anonyme Analysen und Absturzberichte, um zu verstehen, welche Funktionen genutzt werden, und die Zuverlässigkeit zu verbessern.\n\nDiese Berichte enthalten niemals deine Notizen, Namen von Leseplänen oder Lesedetails, Suchbegriffe oder andere private Inhalte und sind nicht mit einem Konto verknüpft.\n\nWenn du Lux weiter nutzt, stimmst du der Übermittlung dieser Informationen zu.',
 			'renamedBiblePlansNotice.title' => 'Lesepläne wurden aktualisiert',

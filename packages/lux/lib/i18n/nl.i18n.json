@@ -893,12 +893,12 @@
     "rate": "Beoordelen",
     "haveIdeas": "Heb je feedback of ideeën?",
     "discordInvitation": "Deel ze op Discord met ons en anderen die Lux gebruiken.",
-    "exportDataTitle": "Bewaar een kopie van je gegevens",
-    "exportDataDescription": "Exporteer je notities, markeringen, leesplannen en instellingen als back-up of voor een ander apparaat. Te vinden onder Je gegevens in Meer.",
-    "planLinksTitle": "Deel leesplannen met een link",
-    "planLinksDescription": "Stuur iemand een bestaand leesplan, en het opent in Lux of op het web.",
-    "aboutPlansTitle": "Weet waar je aan begint",
-    "aboutPlansDescription": "Jaarplannen leggen nu uit hoe de lezingen zijn ingedeeld en wat je kunt verwachten."
+    "newPlansTitle": "Tien nieuwe leesplannen",
+    "newPlansDescription": "Lees de hele Bijbel, het Oude Testament of het Nieuwe Testament in een jaar met nieuwe plannen van Lux.",
+    "shortPlansTitle": "Klaar in een maand of drie",
+    "shortPlansDescription": "Lees de evangeliën, Psalmen of Spreuken in een maand, of het Nieuwe Testament in 90 dagen.",
+    "planDurationTitle": "Vind een plan dat bij je past",
+    "planDurationDescription": "Filter leesplannen op hoelang ze duren, van hooguit een maand tot ongeveer een jaar."
   },
   "analyticsNotice": {
     "title": "Een opmerking over anonieme statistieken",

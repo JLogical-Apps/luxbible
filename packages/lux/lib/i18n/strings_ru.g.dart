@@ -1258,12 +1258,12 @@ class _Translations$whatsNew$ru extends Translations$whatsNew$en {
 	@override String get rate => 'Оценить';
 	@override String get haveIdeas => 'Есть отзывы или идеи?';
 	@override String get discordInvitation => 'Поделитесь ими с нами и другими пользователями Lux в Discord.';
-	@override String get exportDataTitle => 'Сохраните копию своих данных';
-	@override String get exportDataDescription => 'Экспортируйте заметки, выделения, планы и настройки для резервной копии или другого устройства. Ищите это в разделе «Ваши данные» на странице «Ещё».';
-	@override String get planLinksTitle => 'Делитесь планами по ссылке';
-	@override String get planLinksDescription => 'Отправьте готовый план, и он откроется в Lux или в браузере.';
-	@override String get aboutPlansTitle => 'Узнайте о плане заранее';
-	@override String get aboutPlansDescription => 'Планы на год теперь объясняют, как построены чтения и чего ожидать.';
+	@override String get newPlansTitle => 'Десять новых библейских планов';
+	@override String get newPlansDescription => 'Прочитайте всю Библию, Ветхий Завет или Новый Завет за год с новыми планами от Lux.';
+	@override String get shortPlansTitle => 'За месяц или за три';
+	@override String get shortPlansDescription => 'Прочитайте Евангелия, Псалмы или Притчи за месяц либо Новый Завет за 90 дней.';
+	@override String get planDurationTitle => 'Найдите подходящий план';
+	@override String get planDurationDescription => 'Фильтруйте планы по продолжительности, от месяца и меньше до примерно года.';
 }
 
 // Path: analyticsNotice
@@ -4257,12 +4257,12 @@ extension on TranslationsRu {
 			'whatsNew.rate' => 'Оценить',
 			'whatsNew.haveIdeas' => 'Есть отзывы или идеи?',
 			'whatsNew.discordInvitation' => 'Поделитесь ими с нами и другими пользователями Lux в Discord.',
-			'whatsNew.exportDataTitle' => 'Сохраните копию своих данных',
-			'whatsNew.exportDataDescription' => 'Экспортируйте заметки, выделения, планы и настройки для резервной копии или другого устройства. Ищите это в разделе «Ваши данные» на странице «Ещё».',
-			'whatsNew.planLinksTitle' => 'Делитесь планами по ссылке',
-			'whatsNew.planLinksDescription' => 'Отправьте готовый план, и он откроется в Lux или в браузере.',
-			'whatsNew.aboutPlansTitle' => 'Узнайте о плане заранее',
-			'whatsNew.aboutPlansDescription' => 'Планы на год теперь объясняют, как построены чтения и чего ожидать.',
+			'whatsNew.newPlansTitle' => 'Десять новых библейских планов',
+			'whatsNew.newPlansDescription' => 'Прочитайте всю Библию, Ветхий Завет или Новый Завет за год с новыми планами от Lux.',
+			'whatsNew.shortPlansTitle' => 'За месяц или за три',
+			'whatsNew.shortPlansDescription' => 'Прочитайте Евангелия, Псалмы или Притчи за месяц либо Новый Завет за 90 дней.',
+			'whatsNew.planDurationTitle' => 'Найдите подходящий план',
+			'whatsNew.planDurationDescription' => 'Фильтруйте планы по продолжительности, от месяца и меньше до примерно года.',
 			'analyticsNotice.title' => 'Об анонимной аналитике',
 			'analyticsNotice.description' => 'Lux теперь использует анонимную аналитику и отчёты о сбоях, чтобы понимать, какие функции востребованы, и повышать надёжность. Эти отчёты никогда не содержат ваши заметки, названия планов чтения или сведения о ходе чтения, поисковые запросы либо другой личный контент и не связаны с учётной записью. Продолжая пользоваться Lux, вы соглашаетесь на отправку этой информации.',
 			'renamedBiblePlansNotice.title' => 'Планы чтения Библии обновлены',

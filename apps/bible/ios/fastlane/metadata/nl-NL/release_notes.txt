@@ -1,6 +1,4 @@
-• Bewaar een kopie van je gegevens: exporteer alles in Lux, ook je notities, markeringen, notitieboeken, bladwijzers, leesplannen en instellingen, als back-up of om naar een ander apparaat over te zetten. Importeren vervangt wat er al op dat apparaat staat. Je kunt ook al je gegevens verwijderen en opnieuw beginnen. Te vinden onder Je gegevens in Meer.
-• Deel een leesplan met een link: stuur iemand een bestaand leesplan en het opent in Lux, of op het web als diegene de app niet heeft.
-• Weet waar je aan begint: de bestaande jaarplannen hebben nu een gedeelte Over dit plan, met uitleg over hoe de lezingen zijn ingedeeld en wat je kunt verwachten.
-• Sommige leesplannen toonden alleen het eerste vers van boeken met één hoofdstuk, zoals Judas en Filemon. Nu zie je het hele boek.
-• De OpenVertaling (OV) heeft nu voetnoten met andere en letterlijke vertalingen, en toont Gods woorden in beide Testamenten in rood.
-• De widget met het Vers van de dag bewaart de komende verzen betrouwbaarder.
+• Tien nieuwe leesplannen, gemaakt door Lux. Lees de hele Bijbel in een jaar van Genesis tot Openbaring, met elke dag een lezing uit beide Testamenten, of in vier delen. Er zijn ook jaarplannen voor het Oude Testament, het Nieuwe Testament en het Nieuwe Testament met Psalmen en Spreuken.
+• Minder tijd? Lees de evangeliën, Psalmen of Spreuken in een maand, of het Nieuwe Testament in 90 dagen.
+• Vind een plan dat bij je past: filter leesplannen op hoelang ze duren, van hooguit een maand tot ongeveer een jaar.
+• De nieuwe plannen vervangen negen oudere in de lijst. Ben je al met een daarvan begonnen, dan kun je gewoon verder lezen.

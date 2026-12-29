@@ -1,6 +1,4 @@
-• Export a copy of everything in Lux to back it up or move it to another device. Find it under Your Data in More.
-• Share an included Bible plan with a link that opens in Lux or on the web.
-• Year-long plans now explain how their readings are arranged.
-• Plans now show all of one-chapter books like Jude.
-• The Dutch OpenVertaling now has footnotes.
-• Large plan and notebook files now open, and the Verse of the Day widget is more reliable.
+• Ten new Bible plans, made by Lux. Read the whole Bible, the Old Testament, or the New Testament in a year.
+• Have less time? Read the Gospels, Psalms, or Proverbs in a month, or the New Testament in 90 days.
+• Filter plans by how long they take.
+• The new plans replace nine older ones in the list. If you've already started one, you can keep reading it.

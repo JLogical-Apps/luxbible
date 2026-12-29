@@ -3,29 +3,29 @@ import 'package:lux/i18n.dart';
 import 'package:material_symbols_icons/symbols.dart';
 
 enum WhatsNewHighlight {
-  exportData,
-  planLinks,
-  aboutPlans;
+  newPlans,
+  shortPlans,
+  planDuration;
 
   // Bumped by hand only for releases worth announcing, so bug-fix updates don't show the dot.
-  static const releaseVersion = '1.14.0';
+  static const releaseVersion = '1.14.1';
 
   String title() => switch (this) {
-    exportData => t.whatsNew.exportDataTitle,
-    planLinks => t.whatsNew.planLinksTitle,
-    aboutPlans => t.whatsNew.aboutPlansTitle,
+    newPlans => t.whatsNew.newPlansTitle,
+    shortPlans => t.whatsNew.shortPlansTitle,
+    planDuration => t.whatsNew.planDurationTitle,
   };
 
   String description() => switch (this) {
-    exportData => t.whatsNew.exportDataDescription,
-    planLinks => t.whatsNew.planLinksDescription,
-    aboutPlans => t.whatsNew.aboutPlansDescription,
+    newPlans => t.whatsNew.newPlansDescription,
+    shortPlans => t.whatsNew.shortPlansDescription,
+    planDuration => t.whatsNew.planDurationDescription,
   };
 
   IconData get icon => switch (this) {
-    exportData => Symbols.ios_share,
-    planLinks => Symbols.link,
-    aboutPlans => Symbols.info,
+    newPlans => Symbols.menu_book,
+    shortPlans => Symbols.timer,
+    planDuration => Symbols.calendar_month,
   };
 
   Uri? get learnMoreUri => null;

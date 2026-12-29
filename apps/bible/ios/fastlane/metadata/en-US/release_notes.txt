@@ -1,6 +1,4 @@
-• Keep a copy of your data: export everything in Lux, including your notes, highlights, notebooks, bookmarks, plans, and settings, to back it up or move it to another device. Importing replaces what's already on that device. You can also delete all your data and start fresh. Find it under Your Data in More.
-• Share a Bible plan with a link: send someone an included plan and it opens in Lux, or on the web if they don't have the app.
-• Know a plan before you start it: the included year-long plans now have an About This Plan section that explains how the readings are arranged and what to expect.
-• Some plans only showed the first verse of one-chapter books like Jude and Philemon. They now show the whole book.
-• The Dutch OpenVertaling (OV) now has footnotes with other and literal renderings, and shows God's words in red in both Testaments.
-• The Verse of the Day widget is more reliable at keeping its upcoming verses.
+• Ten new Bible plans, made by Lux. Read the whole Bible in a year from Genesis to Revelation, with a reading from each Testament every day, or in four parts. There are also year-long plans for the Old Testament, the New Testament, and the New Testament with Psalms and Proverbs.
+• Have less time? Read the Gospels, Psalms, or Proverbs in a month, or the New Testament in 90 days.
+• Find a plan that fits: filter plans by how long they take, from up to a month to about a year.
+• The new plans replace nine older ones in the list. If you've already started one of those, you can keep reading it.

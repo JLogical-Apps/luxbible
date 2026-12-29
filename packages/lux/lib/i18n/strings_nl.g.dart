@@ -1238,12 +1238,12 @@ class _Translations$whatsNew$nl extends Translations$whatsNew$en {
 	@override String get rate => 'Beoordelen';
 	@override String get haveIdeas => 'Heb je feedback of ideeën?';
 	@override String get discordInvitation => 'Deel ze op Discord met ons en anderen die Lux gebruiken.';
-	@override String get exportDataTitle => 'Bewaar een kopie van je gegevens';
-	@override String get exportDataDescription => 'Exporteer je notities, markeringen, leesplannen en instellingen als back-up of voor een ander apparaat. Te vinden onder Je gegevens in Meer.';
-	@override String get planLinksTitle => 'Deel leesplannen met een link';
-	@override String get planLinksDescription => 'Stuur iemand een bestaand leesplan, en het opent in Lux of op het web.';
-	@override String get aboutPlansTitle => 'Weet waar je aan begint';
-	@override String get aboutPlansDescription => 'Jaarplannen leggen nu uit hoe de lezingen zijn ingedeeld en wat je kunt verwachten.';
+	@override String get newPlansTitle => 'Tien nieuwe leesplannen';
+	@override String get newPlansDescription => 'Lees de hele Bijbel, het Oude Testament of het Nieuwe Testament in een jaar met nieuwe plannen van Lux.';
+	@override String get shortPlansTitle => 'Klaar in een maand of drie';
+	@override String get shortPlansDescription => 'Lees de evangeliën, Psalmen of Spreuken in een maand, of het Nieuwe Testament in 90 dagen.';
+	@override String get planDurationTitle => 'Vind een plan dat bij je past';
+	@override String get planDurationDescription => 'Filter leesplannen op hoelang ze duren, van hooguit een maand tot ongeveer een jaar.';
 }
 
 // Path: analyticsNotice
@@ -4227,12 +4227,12 @@ extension on TranslationsNl {
 			'whatsNew.rate' => 'Beoordelen',
 			'whatsNew.haveIdeas' => 'Heb je feedback of ideeën?',
 			'whatsNew.discordInvitation' => 'Deel ze op Discord met ons en anderen die Lux gebruiken.',
-			'whatsNew.exportDataTitle' => 'Bewaar een kopie van je gegevens',
-			'whatsNew.exportDataDescription' => 'Exporteer je notities, markeringen, leesplannen en instellingen als back-up of voor een ander apparaat. Te vinden onder Je gegevens in Meer.',
-			'whatsNew.planLinksTitle' => 'Deel leesplannen met een link',
-			'whatsNew.planLinksDescription' => 'Stuur iemand een bestaand leesplan, en het opent in Lux of op het web.',
-			'whatsNew.aboutPlansTitle' => 'Weet waar je aan begint',
-			'whatsNew.aboutPlansDescription' => 'Jaarplannen leggen nu uit hoe de lezingen zijn ingedeeld en wat je kunt verwachten.',
+			'whatsNew.newPlansTitle' => 'Tien nieuwe leesplannen',
+			'whatsNew.newPlansDescription' => 'Lees de hele Bijbel, het Oude Testament of het Nieuwe Testament in een jaar met nieuwe plannen van Lux.',
+			'whatsNew.shortPlansTitle' => 'Klaar in een maand of drie',
+			'whatsNew.shortPlansDescription' => 'Lees de evangeliën, Psalmen of Spreuken in een maand, of het Nieuwe Testament in 90 dagen.',
+			'whatsNew.planDurationTitle' => 'Vind een plan dat bij je past',
+			'whatsNew.planDurationDescription' => 'Filter leesplannen op hoelang ze duren, van hooguit een maand tot ongeveer een jaar.',
 			'analyticsNotice.title' => 'Een opmerking over anonieme statistieken',
 			'analyticsNotice.description' => 'Lux gebruikt nu anonieme gebruiksstatistieken en crashrapporten om te begrijpen welke functies worden gebruikt en de betrouwbaarheid te verbeteren. Deze rapporten bevatten nooit je notities, namen of leesdetails van Bijbelplannen, zoektermen of andere privé-inhoud en zijn niet gekoppeld aan een account. Door Lux te blijven gebruiken, ga je ermee akkoord dat deze informatie wordt verzonden.',
 			'renamedBiblePlansNotice.title' => 'Bijbelplannen zijn bijgewerkt',

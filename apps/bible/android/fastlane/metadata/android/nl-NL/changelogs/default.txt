@@ -1,6 +1,4 @@
-• Exporteer een kopie van alles in Lux als back-up of voor een ander apparaat. Te vinden onder Je gegevens in Meer.
-• Deel een bestaand leesplan met een link die opent in Lux of op het web.
-• Jaarplannen leggen nu uit hoe de lezingen zijn ingedeeld.
-• Leesplannen tonen nu boeken met één hoofdstuk, zoals Judas, helemaal.
-• De OpenVertaling heeft nu voetnoten.
-• Grote leesplan- en notitieboekbestanden openen nu, en de widget met het Vers van de dag is betrouwbaarder.
+• Tien nieuwe leesplannen, gemaakt door Lux. Lees de hele Bijbel, het Oude Testament of het Nieuwe Testament in een jaar.
+• Minder tijd? Lees de evangeliën, Psalmen of Spreuken in een maand, of het Nieuwe Testament in 90 dagen.
+• Filter leesplannen op hoelang ze duren.
+• De nieuwe plannen vervangen negen oudere in de lijst. Ben je al met een daarvan begonnen, dan kun je gewoon verder lezen.

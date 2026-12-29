@@ -1,6 +1,4 @@
-• Behalte eine Kopie deiner Daten: Exportiere alles in Lux, auch deine Notizen, Markierungen, Notizbücher, Lesezeichen, Lesepläne und Einstellungen, als Sicherung oder für ein anderes Gerät. Beim Importieren wird ersetzt, was auf diesem Gerät schon vorhanden ist. Du kannst auch alle Daten löschen und neu beginnen. Zu finden unter Deine Daten in Mehr.
-• Teile einen Leseplan per Link: Schick jemandem einen enthaltenen Leseplan. Er öffnet sich in Lux oder im Web, falls die App nicht installiert ist.
-• Wisse, was dich erwartet: Die enthaltenen Jahrespläne haben jetzt einen Abschnitt Über diesen Plan, der erklärt, wie die Lesungen aufgebaut sind.
-• Einige Lesepläne zeigten bei Büchern mit nur einem Kapitel, wie Judas und Philemon, nur den ersten Vers. Jetzt siehst du das ganze Buch.
-• Die niederländische OpenVertaling (OV) hat jetzt Fußnoten mit anderen und wörtlichen Übersetzungen und zeigt Gottes Worte in beiden Testamenten in Rot.
-• Das Widget mit dem Vers des Tages behält die kommenden Verse zuverlässiger.
+• Zehn neue Lesepläne, erstellt von Lux. Lies die ganze Bibel in einem Jahr von 1. Mose bis Offenbarung, jeden Tag mit einer Lesung aus beiden Testamenten oder in vier Teilen. Außerdem gibt es Jahrespläne für das Alte Testament, das Neue Testament und das Neue Testament mit Psalmen und Sprüchen.
+• Weniger Zeit? Lies die Evangelien, die Psalmen oder die Sprüche in einem Monat oder das Neue Testament in 90 Tagen.
+• Finde einen Plan, der zu dir passt: Filtere Lesepläne nach ihrer Dauer, von höchstens einem Monat bis etwa einem Jahr.
+• Die neuen Pläne ersetzen neun ältere in der Liste. Wenn du einen davon schon begonnen hast, kannst du ihn weiterlesen.

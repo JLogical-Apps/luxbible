@@ -891,12 +891,12 @@
     "rate": "Bewerten",
     "haveIdeas": "Hast du Feedback oder Ideen?",
     "discordInvitation": "Teile sie auf Discord mit uns und anderen, die Lux nutzen.",
-    "exportDataTitle": "Behalte eine Kopie deiner Daten",
-    "exportDataDescription": "Exportiere deine Notizen, Markierungen, Lesepläne und Einstellungen als Sicherung oder für ein anderes Gerät. Zu finden unter Deine Daten in Mehr.",
-    "planLinksTitle": "Lesepläne per Link teilen",
-    "planLinksDescription": "Schick jemandem einen enthaltenen Leseplan, und er öffnet sich in Lux oder im Web.",
-    "aboutPlansTitle": "Wisse, was dich erwartet",
-    "aboutPlansDescription": "Jahrespläne erklären jetzt, wie ihre Lesungen aufgebaut sind und was dich erwartet."
+    "newPlansTitle": "Zehn neue Lesepläne",
+    "newPlansDescription": "Lies die ganze Bibel, das Alte oder das Neue Testament in einem Jahr, mit neuen Plänen von Lux.",
+    "shortPlansTitle": "Fertig in einem Monat oder drei",
+    "shortPlansDescription": "Lies die Evangelien, Psalmen oder Sprüche in einem Monat oder das Neue Testament in 90 Tagen.",
+    "planDurationTitle": "Finde einen Plan, der zu dir passt",
+    "planDurationDescription": "Filtere Lesepläne nach ihrer Dauer, von höchstens einem Monat bis etwa einem Jahr."
   },
   "analyticsNotice": {
     "title": "Ein Hinweis zu anonymen Analysen",
