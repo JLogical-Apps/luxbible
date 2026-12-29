@@ -19,9 +19,11 @@ import {
   getPlan,
   getPlanAppUrl,
   getPlanCampaign,
+  getPlanFileHref,
   getPlanHref,
   getPlanWeeks,
   hasFullSchedule,
+  hasPlanFile,
   plans,
 } from '@/lib/plans';
 import { site } from '@/lib/site';
@@ -154,6 +156,24 @@ export default function PlanPage({ params }: Props) {
             subtitle="Every reading, week by week."
           >
             <PlanSchedule weeks={weeks} />
+            {hasPlanFile(plan) && (
+              <p className="mt-6 text-sm text-foreground-muted">
+                Want to change this plan or share it with a group?{' '}
+                <a
+                  href={getPlanFileHref(plan)}
+                  className="text-foreground-soft underline"
+                >
+                  Download it as a .lxbp file
+                </a>
+                , edit it with any text editor or AI, and import it into Lux.{' '}
+                <Link
+                  href="/resources/lxbp"
+                  className="text-foreground-soft underline"
+                >
+                  How the format works
+                </Link>
+              </p>
+            )}
           </PlanSection>
         )}
 

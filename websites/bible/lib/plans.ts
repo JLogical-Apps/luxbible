@@ -307,6 +307,13 @@ export const listedPlans = plans.filter(({ category }) => category);
 
 export const hasFullSchedule = ({ days }: Plan) => days.length > 7;
 
+// People can edit these files, so they're only for plans that Lux made or that are in the public domain. Advent's page
+// data leaves out its study notes, so a file made from it would be incomplete.
+export const hasPlanFile = ({ id, category, source }: Plan) =>
+  id === 'mcheyne' || (source.author === 'Lux' && !!category);
+
+export const getPlanFileHref = ({ slug }: Plan) => `/files/plans/${slug}.lxbp`;
+
 export const getPlan = (idOrSlug: string) =>
   plans.find(({ id, slug }) => id === idOrSlug || slug === idOrSlug);
 

@@ -63,6 +63,8 @@ more space. Build new pages from the shared pieces before adding styles.
   `tools/content/bin/generate_website_plans_json.dart`. To add a page, run it, then add an entry to
   `lib/plans.ts`. Leave out `category` to keep a seasonal plan off `/plans`. Plans only get their
   first week unless the script lists them as shareable in full, so check the publisher's terms before adding one there.
+- `app/files/plans/[file]/` serves plans as `.lxbp` files built from the same data. `hasPlanFile` limits them to plans
+  people may change.
 - `next.config.mjs` redirects plans the app no longer lists (`BiblePlanType.isReplaced`) to the plan that took over.
   Deploy plan changes once the app version that has them is out, since each page tells readers to find the plan in Lux.
 - `public/media/iphone-frame.webp` — Xcode's iPhone 15 Pro Simulator bezel for `PhoneFrame`,
