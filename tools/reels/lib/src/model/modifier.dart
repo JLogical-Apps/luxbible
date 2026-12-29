@@ -23,6 +23,31 @@ class Title extends Modifier {
   final double opacity;
 }
 
+/// A red ellipse that draws itself on over [frames] from [start], to point something out, and holds until [end].
+class Circle extends Modifier {
+  const Circle({
+    required this.x,
+    required this.y,
+    required this.width,
+    required this.height,
+    this.start = .clipStart,
+    this.end = .clipEnd,
+    this.frames = 10,
+  });
+
+  /// Center, as fractions of the frame's width and height.
+  final double x;
+  final double y;
+
+  /// Size, as fractions of the frame's width and height.
+  final double width;
+  final double height;
+
+  final ClipTime start;
+  final ClipTime end;
+  final int frames;
+}
+
 /// A video or image from the video's `media` folder, shown above the head.
 ///
 /// Consecutive clips showing the same video form a run, and its playhead carries across their cuts. A run with no

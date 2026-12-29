@@ -235,6 +235,19 @@ Clip('solution_built_it', modifiers: [Media('lux_512.png', effect: .pixelate())]
 Clip('solution_lux_bible', modifiers: [Media('lux_512.png')]),
 ```
 
+## Circle
+
+`Circle` draws a red ellipse around something, stroked on over `frames` (10) from `start` and holding until `end`. `x`
+and `y` are its center and `width` and `height` its size, all as fractions of the frame. It doesn't follow what's under
+it, so use it while the media holds still.
+
+```dart
+Clip('new_testament', modifiers: [
+  Media('plan.mp4'),
+  Circle(x: 0.45, y: 0.39, width: 0.26, height: 0.05, start: .word('New')),
+]),
+```
+
 ## Speed
 
 `speed:` plays a clip faster than it was recorded, voice included, without changing its pitch:
@@ -393,7 +406,7 @@ with frame numbers at 30fps and `"text": ""` on every take so ingest doesn't tra
 ## Scope
 
 Minimal on purpose: clips, trimming, captions, titles, media, voice processing, framing, preview, render. Captions are
-always on, in one fixed style, and come from each clip's `text` in `clips.json`. Titles, media, zooms and
-scatters are the only visual modifiers so far, each in one fixed style. Media shows videos and still images, and `Scatter` piles up
+always on, in one fixed style, and come from each clip's `text` in `clips.json`. Titles, media, zooms, scatters
+and circles are the only visual modifiers so far, each in one fixed style. Media shows videos and still images, and `Scatter` piles up
 images. The voice gets one fixed processing chain, and music and sound effects a fixed gain each. See
 [`CONTEXT.md`](CONTEXT.md) for how captions, titles and media are drawn and what that means for the rest.

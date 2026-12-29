@@ -61,6 +61,8 @@ class ResolvedClip {
 
   Iterable<Title> get titles => modifiers.whereType<Title>();
 
+  Iterable<Circle> get circles => modifiers.whereType<Circle>();
+
   Iterable<Media> get media => modifiers.whereType<Media>();
 
   Iterable<Scatter> get scatters => modifiers.whereType<Scatter>();

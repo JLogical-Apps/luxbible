@@ -6,6 +6,7 @@ import 'package:reels/src/model/clip.dart';
 import 'package:reels/src/model/video.dart';
 import 'package:reels/src/paths.dart';
 import 'package:reels/src/render/captions.dart';
+import 'package:reels/src/render/circles.dart';
 import 'package:reels/src/render/titles.dart';
 
 const canvasWidth = 1080;
@@ -25,6 +26,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Caption,$captionFont,$captionFontSize,&H00FFFFFF,&H00FFFFFF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,$captionOutline,0,5,0,0,0,1
 Style: TitleCard,$titleFont,$titleFontSize,$titleCardColor,$titleCardColor,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 Style: Title,$titleFont,$titleFontSize,$titleTextColor,$titleTextColor,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Circle,$titleFont,$titleFontSize,$circleColor,$circleColor,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -32,14 +34,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 Directory get fontsDir => Directory(p.join(projectRoot.path, 'fonts'));
 
-/// Everything libass draws over the video: captions and titles, on the output timeline.
+/// Everything libass draws over the video: captions, titles and circles, on the output timeline.
 Future<File> writeSubtitles(
   Video video,
   List<ResolvedClip> clips, {
   required List<Transcript> transcripts,
   required int fps,
 }) async {
-  final events = [...getCaptionEvents(clips, transcripts, fps: fps), ...getTitleEvents(clips, transcripts, fps: fps)];
+  final events = [
+    ...getCaptionEvents(clips, transcripts, fps: fps),
+    ...getTitleEvents(clips, transcripts, fps: fps),
+    ...getCircleEvents(clips, transcripts, fps: fps),
+  ];
   final ass = '$assHeader${events.join('\n')}\n';
 
   return cached(
