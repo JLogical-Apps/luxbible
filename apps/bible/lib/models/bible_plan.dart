@@ -561,6 +561,20 @@ enum BiblePlanType {
 
   bool get isCuratedByLux => source?.name == 'Lux';
 
+  // Plans that a Lux plan took over from. They stay bundled for readers who started them and for shared links.
+  bool get isReplaced => switch (this) {
+    equipping_godly_women_through_the_bible ||
+    esv_through_the_bible ||
+    esv_every_day_in_word ||
+    esv_literary_study_bible ||
+    heartlight_nt_psalms_proverbs ||
+    esv_gospels_and_epistles ||
+    esv_pentateuch_and_history_of_israel ||
+    esv_chronicles_and_prophets ||
+    esv_psalms_and_wisdom_literature => true,
+    _ => false,
+  };
+
   BiblePlanSeason? get season => switch (this) {
     advent => .advent,
     _ => null,
@@ -568,6 +582,7 @@ enum BiblePlanType {
 
   // Seasonal plans stay out of search until their promotion so they can ship quietly, while their links still open them.
   bool isListedOn(DateTime date) => switch (season) {
+    _ when isReplaced => false,
     final season? => !date.isBefore(season.promotionStartDate),
     null => true,
   };

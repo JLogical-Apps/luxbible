@@ -265,8 +265,8 @@ Future<User> buildDemoUser() async {
     highlightStyleOverrides: highlightStyles,
     annotations: [...featuredAnnotations, ...backgroundAnnotations],
     planProgressById: {
-      'esv_through_the_bible': planProgress('esv_through_the_bible', completedDays: 196),
-      'esv_psalms_and_wisdom_literature': planProgress('esv_psalms_and_wisdom_literature', completedDays: 202),
+      'old_and_new_testament_in_a_year': planProgress('old_and_new_testament_in_a_year', completedDays: 196),
+      'psalms_in_30_days': planProgress('psalms_in_30_days', completedDays: 12),
       'navigators_5x5x5_nt': planProgress('navigators_5x5x5_nt', completedDays: 24),
     },
   );
