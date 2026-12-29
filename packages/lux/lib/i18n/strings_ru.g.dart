@@ -978,8 +978,8 @@ class _Translations$biblePlans$ru extends Translations$biblePlans$en {
 	// Translations
 	@override String get startABiblePlan => 'Начните библейский план';
 	@override String get includedPlans => 'Включённые планы';
-	@override String get includedPlansDescription => 'Планы, включённые в Lux.';
-	@override String get customPlansDescription => 'Планы, созданные вами.';
+	@override String get includedPlansDescription => 'Планы, включённые в Lux';
+	@override String get customPlansDescription => 'Планы, созданные вами';
 	@override String get createCustomPlan => 'Создать свой план';
 	@override String get creationMethodQuestion => 'Как вы хотите создать свой план?';
 	@override String get createWithAi => 'Создать с помощью ИИ';
@@ -1082,7 +1082,13 @@ class _Translations$biblePlans$ru extends Translations$biblePlans$en {
 	@override String get deletePlanQuestion => 'Удалить этот план?';
 	@override String deletePlanConfirmation({required Object name}) => 'Вы уверены, что хотите удалить «${name}»?';
 	@override String get mixed => 'Смешанный';
-	@override String get mixedScopeDescription => 'Чтение выбранных книг из обоих Заветов.';
+	@override String get mixedScopeDescription => 'Чтение выбранных книг из обоих Заветов';
+	@override String get monthDuration => 'До месяца';
+	@override String get monthsDuration => 'Несколько месяцев';
+	@override String get yearDuration => 'Около года';
+	@override String get monthDurationDescription => '31 день или меньше';
+	@override String get monthsDurationDescription => 'От 32 до 180 дней';
+	@override String get yearDurationDescription => 'Более 180 дней';
 	@override String get aboutThisPlan => 'Об этом плане';
 	@override String get dailyReadingStructure => 'Чтение на каждый день';
 	@override String get whatsCovered => 'Что вы прочитаете';
@@ -1522,9 +1528,9 @@ class _Translations$planTypes$ru extends Translations$planTypes$en {
 	@override String get newTestamentPsalmsProverbsDescription => 'Читайте Новый Завет вместе с Псалмами и Притчами в течение года.';
 	@override String get fiveByFiveByFiveDescription => 'Читайте по одной главе Нового Завета в день, пять дней в неделю, а затем два дня для повторения и размышления.';
 	@override String get fiveDayBibleReadingDescription => 'Прочитайте всю Библию за год, пять дней в неделю, в основном в хронологическом порядке, с Евангелиями, распределёнными по всему году. Каждая неделя завершается двумя днями для повторения и размышления.';
-	@override String get oldScopeDescription => 'Читает книги Ветхого Завета.';
-	@override String get newScopeDescription => 'Читает книги Нового Завета.';
-	@override String get wholeScopeDescription => 'Читает все книги Ветхого и Нового Заветов.';
+	@override String get oldScopeDescription => 'Читает книги Ветхого Завета';
+	@override String get newScopeDescription => 'Читает книги Нового Завета';
+	@override String get wholeScopeDescription => 'Читает все книги Ветхого и Нового Заветов';
 	@override String get focused => 'Сосредоточенный';
 	@override String get comprehensive => 'Всесторонний';
 	@override String get focusedDescription => 'Охватывает определенный раздел или коллекцию в пределах своей области действия.';
@@ -4019,8 +4025,8 @@ extension on TranslationsRu {
 			'themeSettings.previewAnnotationNote' => 'Иисус находит того, кого изгнали.',
 			'biblePlans.startABiblePlan' => 'Начните библейский план',
 			'biblePlans.includedPlans' => 'Включённые планы',
-			'biblePlans.includedPlansDescription' => 'Планы, включённые в Lux.',
-			'biblePlans.customPlansDescription' => 'Планы, созданные вами.',
+			'biblePlans.includedPlansDescription' => 'Планы, включённые в Lux',
+			'biblePlans.customPlansDescription' => 'Планы, созданные вами',
 			'biblePlans.createCustomPlan' => 'Создать свой план',
 			'biblePlans.creationMethodQuestion' => 'Как вы хотите создать свой план?',
 			'biblePlans.createWithAi' => 'Создать с помощью ИИ',
@@ -4118,7 +4124,13 @@ extension on TranslationsRu {
 			'biblePlans.deletePlanQuestion' => 'Удалить этот план?',
 			'biblePlans.deletePlanConfirmation' => ({required Object name}) => 'Вы уверены, что хотите удалить «${name}»?',
 			'biblePlans.mixed' => 'Смешанный',
-			'biblePlans.mixedScopeDescription' => 'Чтение выбранных книг из обоих Заветов.',
+			'biblePlans.mixedScopeDescription' => 'Чтение выбранных книг из обоих Заветов',
+			'biblePlans.monthDuration' => 'До месяца',
+			'biblePlans.monthsDuration' => 'Несколько месяцев',
+			'biblePlans.yearDuration' => 'Около года',
+			'biblePlans.monthDurationDescription' => '31 день или меньше',
+			'biblePlans.monthsDurationDescription' => 'От 32 до 180 дней',
+			'biblePlans.yearDurationDescription' => 'Более 180 дней',
 			'biblePlans.aboutThisPlan' => 'Об этом плане',
 			'biblePlans.dailyReadingStructure' => 'Чтение на каждый день',
 			'biblePlans.whatsCovered' => 'Что вы прочитаете',
@@ -4434,9 +4446,9 @@ extension on TranslationsRu {
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Читайте Новый Завет вместе с Псалмами и Притчами в течение года.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Читайте по одной главе Нового Завета в день, пять дней в неделю, а затем два дня для повторения и размышления.',
 			'planTypes.fiveDayBibleReadingDescription' => 'Прочитайте всю Библию за год, пять дней в неделю, в основном в хронологическом порядке, с Евангелиями, распределёнными по всему году. Каждая неделя завершается двумя днями для повторения и размышления.',
-			'planTypes.oldScopeDescription' => 'Читает книги Ветхого Завета.',
-			'planTypes.newScopeDescription' => 'Читает книги Нового Завета.',
-			'planTypes.wholeScopeDescription' => 'Читает все книги Ветхого и Нового Заветов.',
+			'planTypes.oldScopeDescription' => 'Читает книги Ветхого Завета',
+			'planTypes.newScopeDescription' => 'Читает книги Нового Завета',
+			'planTypes.wholeScopeDescription' => 'Читает все книги Ветхого и Нового Заветов',
 			'planTypes.focused' => 'Сосредоточенный',
 			'planTypes.comprehensive' => 'Всесторонний',
 			'planTypes.focusedDescription' => 'Охватывает определенный раздел или коллекцию в пределах своей области действия.',
@@ -4480,14 +4492,14 @@ extension on TranslationsRu {
 			'articles.noMatchingThemes' => 'Нет подходящих тем',
 			'articles.passagesForFurtherStudy' => 'Отрывки для дальнейшего изучения',
 			'articles.relatedDictionaryEntry' => 'Полная статья из библейского словаря, с более подробным контекстом',
+			_ => null,
+		} ?? switch (path) {
 			'articles.relatedProfile' => 'Краткий очерк из Tyndale Study Notes, с отрывками для дальнейшего изучения',
 			'articles.relatedTheme' => 'Краткая статья из Tyndale Study Notes, с отрывками для дальнейшего изучения',
 			'articles.usingTranslation' => ({required Object translation}) => 'Использование ${translation} для отрывков',
 			'articles.onlinePassagesExplanation' => 'Поскольку выбранный вами перевод доступен только в Интернете, отрывки для дальнейшего изучения показаны с использованием последней версии Учебной Библии, которую вы использовали, чтобы сэкономить на производительности и затратах. Выбранный вами перевод используется повсюду в приложении.',
 			'maps.searchHint' => 'Поиск карты',
 			'maps.noMatchingMaps' => 'Нет подходящих карт',
-			_ => null,
-		} ?? switch (path) {
 			'creeds.creeds' => 'Символы веры',
 			'creeds.confessions' => 'Исповедания',
 			'creeds.catechisms' => 'Катехизисы',

@@ -974,8 +974,8 @@ class _Translations$biblePlans$nl extends Translations$biblePlans$en {
 	// Translations
 	@override String get startABiblePlan => 'Een Bijbelleesplan starten';
 	@override String get includedPlans => 'Inbegrepen leesplannen';
-	@override String get includedPlansDescription => 'Leesplannen die met Lux worden meegeleverd.';
-	@override String get customPlansDescription => 'Leesplannen die je zelf hebt gemaakt.';
+	@override String get includedPlansDescription => 'Leesplannen die met Lux worden meegeleverd';
+	@override String get customPlansDescription => 'Leesplannen die je zelf hebt gemaakt';
 	@override String get createCustomPlan => 'Aangepast leesplan maken';
 	@override String get creationMethodQuestion => 'Hoe wil je je leesplan maken?';
 	@override String get createWithAi => 'Maken met AI';
@@ -1072,7 +1072,13 @@ class _Translations$biblePlans$nl extends Translations$biblePlans$en {
 	@override String get deletePlanQuestion => 'Dit leesplan verwijderen?';
 	@override String deletePlanConfirmation({required Object name}) => 'Weet je zeker dat je "${name}" wilt verwijderen?';
 	@override String get mixed => 'Gemengd';
-	@override String get mixedScopeDescription => 'Leest uit geselecteerde boeken in beide Testamenten.';
+	@override String get mixedScopeDescription => 'Leest uit geselecteerde boeken in beide Testamenten';
+	@override String get monthDuration => 'Tot een maand';
+	@override String get monthsDuration => 'Een paar maanden';
+	@override String get yearDuration => 'Ongeveer een jaar';
+	@override String get monthDurationDescription => '31 dagen of minder';
+	@override String get monthsDurationDescription => '32 tot 180 dagen';
+	@override String get yearDurationDescription => 'Meer dan 180 dagen';
 	@override String get aboutThisPlan => 'Over dit plan';
 	@override String get dailyReadingStructure => 'Dagelijkse opbouw';
 	@override String get whatsCovered => 'Wat je leest';
@@ -1502,9 +1508,9 @@ class _Translations$planTypes$nl extends Translations$planTypes$en {
 	@override String get newTestamentPsalmsProverbsDescription => 'Lees in één jaar het Nieuwe Testament naast Psalmen en Spreuken.';
 	@override String get fiveByFiveByFiveDescription => 'Lees vijf dagen per week één hoofdstuk uit het Nieuwe Testament, gevolgd door twee dagen om terug te kijken en te overdenken.';
 	@override String get fiveDayBibleReadingDescription => 'Lees de hele Bijbel in één jaar, vijf dagen per week, in grotendeels chronologische volgorde en met de evangeliën verspreid over het jaar. Elke week eindigt met twee dagen om terug te kijken en te overdenken.';
-	@override String get oldScopeDescription => 'Leest uit boeken van het Oude Testament.';
-	@override String get newScopeDescription => 'Leest uit boeken van het Nieuwe Testament.';
-	@override String get wholeScopeDescription => 'Leest elk boek in het Oude en Nieuwe Testament.';
+	@override String get oldScopeDescription => 'Leest uit boeken van het Oude Testament';
+	@override String get newScopeDescription => 'Leest uit boeken van het Nieuwe Testament';
+	@override String get wholeScopeDescription => 'Leest elk boek in het Oude en Nieuwe Testament';
 	@override String get focused => 'Gericht';
 	@override String get comprehensive => 'Volledig';
 	@override String get focusedDescription => 'Behandelt een specifiek gedeelte of een specifieke verzameling binnen het bereik.';
@@ -3989,8 +3995,8 @@ extension on TranslationsNl {
 			'themeSettings.previewAnnotationNote' => 'Jezus zoekt degene op die verstoten was.',
 			'biblePlans.startABiblePlan' => 'Een Bijbelleesplan starten',
 			'biblePlans.includedPlans' => 'Inbegrepen leesplannen',
-			'biblePlans.includedPlansDescription' => 'Leesplannen die met Lux worden meegeleverd.',
-			'biblePlans.customPlansDescription' => 'Leesplannen die je zelf hebt gemaakt.',
+			'biblePlans.includedPlansDescription' => 'Leesplannen die met Lux worden meegeleverd',
+			'biblePlans.customPlansDescription' => 'Leesplannen die je zelf hebt gemaakt',
 			'biblePlans.createCustomPlan' => 'Aangepast leesplan maken',
 			'biblePlans.creationMethodQuestion' => 'Hoe wil je je leesplan maken?',
 			'biblePlans.createWithAi' => 'Maken met AI',
@@ -4088,7 +4094,13 @@ extension on TranslationsNl {
 			'biblePlans.deletePlanQuestion' => 'Dit leesplan verwijderen?',
 			'biblePlans.deletePlanConfirmation' => ({required Object name}) => 'Weet je zeker dat je "${name}" wilt verwijderen?',
 			'biblePlans.mixed' => 'Gemengd',
-			'biblePlans.mixedScopeDescription' => 'Leest uit geselecteerde boeken in beide Testamenten.',
+			'biblePlans.mixedScopeDescription' => 'Leest uit geselecteerde boeken in beide Testamenten',
+			'biblePlans.monthDuration' => 'Tot een maand',
+			'biblePlans.monthsDuration' => 'Een paar maanden',
+			'biblePlans.yearDuration' => 'Ongeveer een jaar',
+			'biblePlans.monthDurationDescription' => '31 dagen of minder',
+			'biblePlans.monthsDurationDescription' => '32 tot 180 dagen',
+			'biblePlans.yearDurationDescription' => 'Meer dan 180 dagen',
 			'biblePlans.aboutThisPlan' => 'Over dit plan',
 			'biblePlans.dailyReadingStructure' => 'Dagelijkse opbouw',
 			'biblePlans.whatsCovered' => 'Wat je leest',
@@ -4404,9 +4416,9 @@ extension on TranslationsNl {
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Lees in één jaar het Nieuwe Testament naast Psalmen en Spreuken.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Lees vijf dagen per week één hoofdstuk uit het Nieuwe Testament, gevolgd door twee dagen om terug te kijken en te overdenken.',
 			'planTypes.fiveDayBibleReadingDescription' => 'Lees de hele Bijbel in één jaar, vijf dagen per week, in grotendeels chronologische volgorde en met de evangeliën verspreid over het jaar. Elke week eindigt met twee dagen om terug te kijken en te overdenken.',
-			'planTypes.oldScopeDescription' => 'Leest uit boeken van het Oude Testament.',
-			'planTypes.newScopeDescription' => 'Leest uit boeken van het Nieuwe Testament.',
-			'planTypes.wholeScopeDescription' => 'Leest elk boek in het Oude en Nieuwe Testament.',
+			'planTypes.oldScopeDescription' => 'Leest uit boeken van het Oude Testament',
+			'planTypes.newScopeDescription' => 'Leest uit boeken van het Nieuwe Testament',
+			'planTypes.wholeScopeDescription' => 'Leest elk boek in het Oude en Nieuwe Testament',
 			'planTypes.focused' => 'Gericht',
 			'planTypes.comprehensive' => 'Volledig',
 			'planTypes.focusedDescription' => 'Behandelt een specifiek gedeelte of een specifieke verzameling binnen het bereik.',
@@ -4450,14 +4462,14 @@ extension on TranslationsNl {
 			'articles.noMatchingThemes' => 'Geen overeenkomende thema\'s',
 			'articles.passagesForFurtherStudy' => 'Passages voor verdere studie',
 			'articles.relatedDictionaryEntry' => 'Het volledige artikel uit het bijbelwoordenboek, met meer achtergrond en details',
+			_ => null,
+		} ?? switch (path) {
 			'articles.relatedProfile' => 'Een korter profiel uit de Tyndale Study Notes, met passages voor verdere studie',
 			'articles.relatedTheme' => 'Een korter artikel uit de Tyndale Study Notes, met passages voor verdere studie',
 			'articles.usingTranslation' => ({required Object translation}) => '${translation} wordt gebruikt voor passages',
 			'articles.onlinePassagesExplanation' => 'Omdat de geselecteerde vertaling alleen online beschikbaar is, worden passages voor verdere studie getoond met de meest recent gebruikte studiebijbel om prestaties en kosten te besparen. Overal elders in de app wordt de geselecteerde vertaling gebruikt.',
 			'maps.searchHint' => 'Zoek naar een kaart',
 			'maps.noMatchingMaps' => 'Geen overeenkomende kaarten',
-			_ => null,
-		} ?? switch (path) {
 			'creeds.creeds' => 'Geloofsbelijdenissen',
 			'creeds.confessions' => 'Belijdenisgeschriften',
 			'creeds.catechisms' => 'Catechismussen',

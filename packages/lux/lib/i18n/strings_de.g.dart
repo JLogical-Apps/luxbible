@@ -972,8 +972,8 @@ class _Translations$biblePlans$de extends Translations$biblePlans$en {
 	// Translations
 	@override String get startABiblePlan => 'Leseplan starten';
 	@override String get includedPlans => 'Enthaltene Pläne';
-	@override String get includedPlansDescription => 'Pläne, die in Lux enthalten sind.';
-	@override String get customPlansDescription => 'Pläne, die du erstellt hast.';
+	@override String get includedPlansDescription => 'Pläne, die in Lux enthalten sind';
+	@override String get customPlansDescription => 'Pläne, die du erstellt hast';
 	@override String get createCustomPlan => 'Eigenen Plan erstellen';
 	@override String get creationMethodQuestion => 'Wie möchtest du deinen Plan erstellen?';
 	@override String get createWithAi => 'Mit KI erstellen';
@@ -1070,7 +1070,13 @@ class _Translations$biblePlans$de extends Translations$biblePlans$en {
 	@override String get deletePlanQuestion => 'Diesen Plan löschen?';
 	@override String deletePlanConfirmation({required Object name}) => 'Möchtest du „${name}“ wirklich löschen?';
 	@override String get mixed => 'Gemischt';
-	@override String get mixedScopeDescription => 'Liest ausgewählte Bücher aus beiden Testamenten.';
+	@override String get mixedScopeDescription => 'Liest ausgewählte Bücher aus beiden Testamenten';
+	@override String get monthDuration => 'Bis zu einem Monat';
+	@override String get monthsDuration => 'Einige Monate';
+	@override String get yearDuration => 'Etwa ein Jahr';
+	@override String get monthDurationDescription => '31 Tage oder weniger';
+	@override String get monthsDurationDescription => '32 bis 180 Tage';
+	@override String get yearDurationDescription => 'Mehr als 180 Tage';
 	@override String get aboutThisPlan => 'Über diesen Plan';
 	@override String get dailyReadingStructure => 'Tägliche Lesungen';
 	@override String get whatsCovered => 'Was du liest';
@@ -1500,9 +1506,9 @@ class _Translations$planTypes$de extends Translations$planTypes$en {
 	@override String get newTestamentPsalmsProverbsDescription => 'Lies im Laufe eines Jahres das Neue Testament zusammen mit Psalmen und Sprüchen.';
 	@override String get fiveByFiveByFiveDescription => 'Lies an fünf Tagen pro Woche ein Kapitel aus dem Neuen Testament, gefolgt von zwei Tagen zum Wiederholen und Nachdenken.';
 	@override String get fiveDayBibleReadingDescription => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, in weitgehend chronologischer Reihenfolge und mit den Evangelien über das Jahr verteilt. Jede Woche endet mit zwei Tagen zum Wiederholen und Nachdenken.';
-	@override String get oldScopeDescription => 'Liest Bücher aus dem Alten Testament.';
-	@override String get newScopeDescription => 'Liest Bücher aus dem Neuen Testament.';
-	@override String get wholeScopeDescription => 'Liest jedes Buch des Alten und Neuen Testaments.';
+	@override String get oldScopeDescription => 'Liest Bücher aus dem Alten Testament';
+	@override String get newScopeDescription => 'Liest Bücher aus dem Neuen Testament';
+	@override String get wholeScopeDescription => 'Liest jedes Buch des Alten und Neuen Testaments';
 	@override String get focused => 'Fokussiert';
 	@override String get comprehensive => 'Vollständig';
 	@override String get focusedDescription => 'Deckt einen bestimmten Teil oder eine Sammlung innerhalb seines Umfangs ab.';
@@ -3985,8 +3991,8 @@ extension on TranslationsDe {
 			'themeSettings.previewAnnotationNote' => 'Jesus sucht den auf, der ausgestoßen wurde.',
 			'biblePlans.startABiblePlan' => 'Leseplan starten',
 			'biblePlans.includedPlans' => 'Enthaltene Pläne',
-			'biblePlans.includedPlansDescription' => 'Pläne, die in Lux enthalten sind.',
-			'biblePlans.customPlansDescription' => 'Pläne, die du erstellt hast.',
+			'biblePlans.includedPlansDescription' => 'Pläne, die in Lux enthalten sind',
+			'biblePlans.customPlansDescription' => 'Pläne, die du erstellt hast',
 			'biblePlans.createCustomPlan' => 'Eigenen Plan erstellen',
 			'biblePlans.creationMethodQuestion' => 'Wie möchtest du deinen Plan erstellen?',
 			'biblePlans.createWithAi' => 'Mit KI erstellen',
@@ -4084,7 +4090,13 @@ extension on TranslationsDe {
 			'biblePlans.deletePlanQuestion' => 'Diesen Plan löschen?',
 			'biblePlans.deletePlanConfirmation' => ({required Object name}) => 'Möchtest du „${name}“ wirklich löschen?',
 			'biblePlans.mixed' => 'Gemischt',
-			'biblePlans.mixedScopeDescription' => 'Liest ausgewählte Bücher aus beiden Testamenten.',
+			'biblePlans.mixedScopeDescription' => 'Liest ausgewählte Bücher aus beiden Testamenten',
+			'biblePlans.monthDuration' => 'Bis zu einem Monat',
+			'biblePlans.monthsDuration' => 'Einige Monate',
+			'biblePlans.yearDuration' => 'Etwa ein Jahr',
+			'biblePlans.monthDurationDescription' => '31 Tage oder weniger',
+			'biblePlans.monthsDurationDescription' => '32 bis 180 Tage',
+			'biblePlans.yearDurationDescription' => 'Mehr als 180 Tage',
 			'biblePlans.aboutThisPlan' => 'Über diesen Plan',
 			'biblePlans.dailyReadingStructure' => 'Tägliche Lesungen',
 			'biblePlans.whatsCovered' => 'Was du liest',
@@ -4400,9 +4412,9 @@ extension on TranslationsDe {
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Lies im Laufe eines Jahres das Neue Testament zusammen mit Psalmen und Sprüchen.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Lies an fünf Tagen pro Woche ein Kapitel aus dem Neuen Testament, gefolgt von zwei Tagen zum Wiederholen und Nachdenken.',
 			'planTypes.fiveDayBibleReadingDescription' => 'Lies die ganze Bibel in einem Jahr, fünf Tage pro Woche, in weitgehend chronologischer Reihenfolge und mit den Evangelien über das Jahr verteilt. Jede Woche endet mit zwei Tagen zum Wiederholen und Nachdenken.',
-			'planTypes.oldScopeDescription' => 'Liest Bücher aus dem Alten Testament.',
-			'planTypes.newScopeDescription' => 'Liest Bücher aus dem Neuen Testament.',
-			'planTypes.wholeScopeDescription' => 'Liest jedes Buch des Alten und Neuen Testaments.',
+			'planTypes.oldScopeDescription' => 'Liest Bücher aus dem Alten Testament',
+			'planTypes.newScopeDescription' => 'Liest Bücher aus dem Neuen Testament',
+			'planTypes.wholeScopeDescription' => 'Liest jedes Buch des Alten und Neuen Testaments',
 			'planTypes.focused' => 'Fokussiert',
 			'planTypes.comprehensive' => 'Vollständig',
 			'planTypes.focusedDescription' => 'Deckt einen bestimmten Teil oder eine Sammlung innerhalb seines Umfangs ab.',
@@ -4448,14 +4460,14 @@ extension on TranslationsDe {
 			'articles.relatedDictionaryEntry' => 'Der vollständige Eintrag im Bibelwörterbuch, mit mehr Hintergrund und Details',
 			'articles.relatedProfile' => 'Ein kürzeres Profil aus den Tyndale Study Notes, mit Stellen zum Weiterstudieren',
 			'articles.relatedTheme' => 'Ein kürzerer Artikel aus den Tyndale Study Notes, mit Stellen zum Weiterstudieren',
+			_ => null,
+		} ?? switch (path) {
 			'articles.usingTranslation' => ({required Object translation}) => 'Stellen aus ${translation}',
 			'articles.onlinePassagesExplanation' => 'Da deine gewählte Übersetzung nur online verfügbar ist, werden Stellen zum Weiterstudieren mit der zuletzt verwendeten Studienbibel angezeigt, um Leistung und Kosten zu sparen. Überall sonst in der App wird deine gewählte Übersetzung verwendet.',
 			'maps.searchHint' => 'Nach einer Karte suchen',
 			'maps.noMatchingMaps' => 'Keine passenden Karten',
 			'creeds.creeds' => 'Glaubensbekenntnisse',
 			'creeds.confessions' => 'Bekenntnisschriften',
-			_ => null,
-		} ?? switch (path) {
 			'creeds.catechisms' => 'Katechismen',
 			'creeds.creedsDescription' => 'Kurze Zusammenfassungen des Kerns des Glaubens, oft gemeinsam gesprochen',
 			'creeds.confessionsDescription' => 'Ausführliche Darlegungen dessen, was eine Kirche glaubt, nach Themen geordnet',

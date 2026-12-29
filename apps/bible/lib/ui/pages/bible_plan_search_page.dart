@@ -42,6 +42,9 @@ class BiblePlanSearchPage extends HookConsumerWidget implements StyledRoute<Stri
     final scopeState = useState<BiblePlanScope?>(null);
     final scope = scopeState.value;
 
+    final durationState = useState<BiblePlanDuration?>(null);
+    final duration = durationState.value;
+
     final sourceState = useState<BiblePlanSearchSource?>(null);
     final source = sourceState.value;
 
@@ -53,7 +56,8 @@ class BiblePlanSearchPage extends HookConsumerWidget implements StyledRoute<Stri
               source == null ||
               (source == .custom ? customPlanById.containsKey(planId) : !customPlanById.containsKey(planId)),
         )
-        .where((planId, plan) => scope == null || plan.scope == scope);
+        .where((planId, plan) => scope == null || plan.scope == scope)
+        .where((planId, plan) => duration == null || plan.duration == duration);
 
     final promotedAdventPlan =
         BiblePlanSeason.advent.isPromotedOn(now) && !user.hasStartedPlan(BiblePlanType.advent.name)
@@ -214,61 +218,32 @@ class BiblePlanSearchPage extends HookConsumerWidget implements StyledRoute<Stri
               child: Row(
                 spacing: 8,
                 children: [
-                  StyledPillButton.md(
-                    colorBuilder: scope == null ? null : .surfacePrimaryInverted,
-                    leading: Symbols.book_6.toIcon(),
-                    label: (scope?.title() ?? t.labels.scope).toText(),
-                    trailing: Symbols.keyboard_arrow_down.toIcon(),
-                    onPressed: () async {
-                      final newScope = await context.showStyledSheet(
-                        (context, _) => StyledSelectionSheet<BiblePlanScope>(
-                          title: t.labels.scope.toText(),
-                          options: BiblePlanScope.values,
-                          optionMapper: (scope) =>
-                              StyledSelectOption(title: scope.title().toText(), subtitle: scope.description().toText()),
-                          initialOption: scope,
-                          trailing: scope == null
-                              ? null
-                              : StyledCircleButton.md(
-                                  child: Symbols.delete.toIcon(),
-                                  onPressed: () {
-                                    scopeState.value = null;
-                                    context.pop();
-                                  },
-                                ),
-                        ),
-                      );
-                      if (newScope != null) scopeState.value = newScope;
-                    },
+                  _BiblePlanFilterButton(
+                    label: t.labels.scope,
+                    icon: Symbols.book_6,
+                    options: BiblePlanScope.values,
+                    selectedOption: scope,
+                    titleMapper: (scope) => scope.title(),
+                    descriptionMapper: (scope) => scope.description(),
+                    onChanged: (scope) => scopeState.value = scope,
                   ),
-                  StyledPillButton.md(
-                    colorBuilder: source == null ? null : .surfacePrimaryInverted,
-                    leading: Symbols.source.toIcon(),
-                    label: (source?.title() ?? t.labels.source).toText(),
-                    trailing: Symbols.keyboard_arrow_down.toIcon(),
-                    onPressed: () async {
-                      final newSource = await context.showStyledSheet(
-                        (context, _) => StyledSelectionSheet<BiblePlanSearchSource>(
-                          title: t.labels.source.toText(),
-                          options: BiblePlanSearchSource.values,
-                          optionMapper: (source) => StyledSelectOption(
-                            title: source.title().toText(),
-                            subtitle: source.description().toText(),
-                          ),
-                          initialOption: source,
-                          trailing: source == null
-                              ? null
-                              : StyledCircleButton.md(
-                                  child: Symbols.delete.toIcon(),
-                                  onPressed: () {
-                                    sourceState.value = null;
-                                    context.pop();
-                                  },
-                                ),
-                        ),
-                      );
-                      if (newSource != null) sourceState.value = newSource;
-                    },
+                  _BiblePlanFilterButton(
+                    label: t.labels.duration,
+                    icon: Symbols.calendar_month,
+                    options: BiblePlanDuration.values,
+                    selectedOption: duration,
+                    titleMapper: (duration) => duration.title(),
+                    descriptionMapper: (duration) => duration.description(),
+                    onChanged: (duration) => durationState.value = duration,
+                  ),
+                  _BiblePlanFilterButton(
+                    label: t.labels.source,
+                    icon: Symbols.source,
+                    options: BiblePlanSearchSource.values,
+                    selectedOption: source,
+                    titleMapper: (source) => source.title(),
+                    descriptionMapper: (source) => source.description(),
+                    onChanged: (source) => sourceState.value = source,
                   ),
                 ],
               ),
@@ -334,4 +309,57 @@ extension BiblePlanSearchSourceExtension on BiblePlanSearchSource {
     .included => t.biblePlans.includedPlansDescription,
     .custom => t.biblePlans.customPlansDescription,
   };
+}
+
+class _BiblePlanFilterButton<T extends Object> extends StatelessWidget {
+  final String label;
+  final IconData icon;
+  final List<T> options;
+  final T? selectedOption;
+  final String Function(T) titleMapper;
+  final String Function(T) descriptionMapper;
+  final Function(T?) onChanged;
+
+  const _BiblePlanFilterButton({
+    required this.label,
+    required this.icon,
+    required this.options,
+    required this.selectedOption,
+    required this.titleMapper,
+    required this.descriptionMapper,
+    required this.onChanged,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final selectedOption = this.selectedOption;
+
+    return StyledPillButton.md(
+      colorBuilder: selectedOption == null ? null : .surfacePrimaryInverted,
+      leading: icon.toIcon(),
+      label: (selectedOption == null ? label : titleMapper(selectedOption)).toText(),
+      trailing: Symbols.keyboard_arrow_down.toIcon(),
+      onPressed: () async {
+        final newOption = await context.showStyledSheet(
+          (context, _) => StyledSelectionSheet<T>(
+            title: label.toText(),
+            options: options,
+            optionMapper: (option) =>
+                StyledSelectOption(title: titleMapper(option).toText(), subtitle: descriptionMapper(option).toText()),
+            initialOption: selectedOption,
+            trailing: selectedOption == null
+                ? null
+                : StyledCircleButton.md(
+                    child: Symbols.delete.toIcon(),
+                    onPressed: () {
+                      onChanged(null);
+                      context.pop();
+                    },
+                  ),
+          ),
+        );
+        if (newOption != null) onChanged(newOption);
+      },
+    );
+  }
 }

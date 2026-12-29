@@ -621,6 +621,32 @@ extension BiblePlanScopeExtension on BiblePlan {
   }
 }
 
+enum BiblePlanDuration {
+  month,
+  months,
+  year;
+
+  String title() => switch (this) {
+    month => t.biblePlans.monthDuration,
+    months => t.biblePlans.monthsDuration,
+    year => t.biblePlans.yearDuration,
+  };
+
+  String description() => switch (this) {
+    month => t.biblePlans.monthDurationDescription,
+    months => t.biblePlans.monthsDurationDescription,
+    year => t.biblePlans.yearDurationDescription,
+  };
+}
+
+extension BiblePlanDurationExtension on BiblePlan {
+  BiblePlanDuration get duration => switch (dayCount) {
+    <= 31 => .month,
+    <= 180 => .months,
+    _ => .year,
+  };
+}
+
 class BiblePlanSource {
   final String name;
   final String link;

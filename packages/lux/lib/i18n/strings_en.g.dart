@@ -2079,11 +2079,11 @@ class Translations$biblePlans$en {
 	/// en: 'Included Plans'
 	String get includedPlans => 'Included Plans';
 
-	/// en: 'Plans included with Lux.'
-	String get includedPlansDescription => 'Plans included with Lux.';
+	/// en: 'Plans included with Lux'
+	String get includedPlansDescription => 'Plans included with Lux';
 
-	/// en: 'Plans you've created.'
-	String get customPlansDescription => 'Plans you\'ve created.';
+	/// en: 'Plans you've created'
+	String get customPlansDescription => 'Plans you\'ve created';
 
 	/// en: 'Create Custom Plan'
 	String get createCustomPlan => 'Create Custom Plan';
@@ -2340,8 +2340,26 @@ class Translations$biblePlans$en {
 	/// en: 'Mixed'
 	String get mixed => 'Mixed';
 
-	/// en: 'Reads from selected books in both Testaments.'
-	String get mixedScopeDescription => 'Reads from selected books in both Testaments.';
+	/// en: 'Reads from selected books in both Testaments'
+	String get mixedScopeDescription => 'Reads from selected books in both Testaments';
+
+	/// en: 'Up to a Month'
+	String get monthDuration => 'Up to a Month';
+
+	/// en: 'A Few Months'
+	String get monthsDuration => 'A Few Months';
+
+	/// en: 'About a Year'
+	String get yearDuration => 'About a Year';
+
+	/// en: '31 days or fewer'
+	String get monthDurationDescription => '31 days or fewer';
+
+	/// en: '32 to 180 days'
+	String get monthsDurationDescription => '32 to 180 days';
+
+	/// en: 'More than 180 days'
+	String get yearDurationDescription => 'More than 180 days';
 
 	/// en: 'About This Plan'
 	String get aboutThisPlan => 'About This Plan';
@@ -3275,14 +3293,14 @@ class Translations$planTypes$en {
 	/// en: 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.'
 	String get fiveDayBibleReadingDescription => 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.';
 
-	/// en: 'Reads from books in the Old Testament.'
-	String get oldScopeDescription => 'Reads from books in the Old Testament.';
+	/// en: 'Reads from books in the Old Testament'
+	String get oldScopeDescription => 'Reads from books in the Old Testament';
 
-	/// en: 'Reads from books in the New Testament.'
-	String get newScopeDescription => 'Reads from books in the New Testament.';
+	/// en: 'Reads from books in the New Testament'
+	String get newScopeDescription => 'Reads from books in the New Testament';
 
-	/// en: 'Reads every book in the Old and New Testaments.'
-	String get wholeScopeDescription => 'Reads every book in the Old and New Testaments.';
+	/// en: 'Reads every book in the Old and New Testaments'
+	String get wholeScopeDescription => 'Reads every book in the Old and New Testaments';
 
 	/// en: 'Focused'
 	String get focused => 'Focused';
@@ -6762,8 +6780,8 @@ extension on Translations {
 			'themeSettings.previewAnnotationNote' => 'Jesus seeks out the one who was cast out.',
 			'biblePlans.startABiblePlan' => 'Start A Bible Plan',
 			'biblePlans.includedPlans' => 'Included Plans',
-			'biblePlans.includedPlansDescription' => 'Plans included with Lux.',
-			'biblePlans.customPlansDescription' => 'Plans you\'ve created.',
+			'biblePlans.includedPlansDescription' => 'Plans included with Lux',
+			'biblePlans.customPlansDescription' => 'Plans you\'ve created',
 			'biblePlans.createCustomPlan' => 'Create Custom Plan',
 			'biblePlans.creationMethodQuestion' => 'How would you like to create your plan?',
 			'biblePlans.createWithAi' => 'Create with AI',
@@ -6861,7 +6879,13 @@ extension on Translations {
 			'biblePlans.deletePlanQuestion' => 'Delete This Plan?',
 			'biblePlans.deletePlanConfirmation' => ({required Object name}) => 'Are you sure you want to delete "${name}"?',
 			'biblePlans.mixed' => 'Mixed',
-			'biblePlans.mixedScopeDescription' => 'Reads from selected books in both Testaments.',
+			'biblePlans.mixedScopeDescription' => 'Reads from selected books in both Testaments',
+			'biblePlans.monthDuration' => 'Up to a Month',
+			'biblePlans.monthsDuration' => 'A Few Months',
+			'biblePlans.yearDuration' => 'About a Year',
+			'biblePlans.monthDurationDescription' => '31 days or fewer',
+			'biblePlans.monthsDurationDescription' => '32 to 180 days',
+			'biblePlans.yearDurationDescription' => 'More than 180 days',
 			'biblePlans.aboutThisPlan' => 'About This Plan',
 			'biblePlans.dailyReadingStructure' => 'Daily Reading Structure',
 			'biblePlans.whatsCovered' => 'What\'s Covered',
@@ -7177,9 +7201,9 @@ extension on Translations {
 			'planTypes.newTestamentPsalmsProverbsDescription' => 'Read the New Testament alongside Psalms and Proverbs over the course of a year.',
 			'planTypes.fiveByFiveByFiveDescription' => 'Read one New Testament chapter a day, five days a week, followed by two days to review and reflect.',
 			'planTypes.fiveDayBibleReadingDescription' => 'Read the whole Bible in a year, five days a week, in roughly chronological order with the Gospels spread through the year. Each week ends with two days to review and reflect.',
-			'planTypes.oldScopeDescription' => 'Reads from books in the Old Testament.',
-			'planTypes.newScopeDescription' => 'Reads from books in the New Testament.',
-			'planTypes.wholeScopeDescription' => 'Reads every book in the Old and New Testaments.',
+			'planTypes.oldScopeDescription' => 'Reads from books in the Old Testament',
+			'planTypes.newScopeDescription' => 'Reads from books in the New Testament',
+			'planTypes.wholeScopeDescription' => 'Reads every book in the Old and New Testaments',
 			'planTypes.focused' => 'Focused',
 			'planTypes.comprehensive' => 'Comprehensive',
 			'planTypes.focusedDescription' => 'Covers a specific section or collection within its scope.',
@@ -7225,14 +7249,14 @@ extension on Translations {
 			'articles.relatedDictionaryEntry' => 'The full Bible Dictionary entry, with more background and detail',
 			'articles.relatedProfile' => 'A shorter profile from Tyndale Study Notes, with passages for further study',
 			'articles.relatedTheme' => 'A shorter article from Tyndale Study Notes, with passages for further study',
+			_ => null,
+		} ?? switch (path) {
 			'articles.usingTranslation' => ({required Object translation}) => 'Using ${translation} for passages',
 			'articles.onlinePassagesExplanation' => 'Because your selected translation is only available online, passages for further study are shown using the latest Study Bible you used to save on performance and costs. Your selected translation is used everywhere else in the app.',
 			'maps.searchHint' => 'Search for a map',
 			'maps.noMatchingMaps' => 'No matching maps',
 			'creeds.creeds' => 'Creeds',
 			'creeds.confessions' => 'Confessions',
-			_ => null,
-		} ?? switch (path) {
 			'creeds.catechisms' => 'Catechisms',
 			'creeds.creedsDescription' => 'Short summaries of the core beliefs of the faith, often recited together',
 			'creeds.confessionsDescription' => 'Detailed statements of what a church believes, organized by topic',
