@@ -8,13 +8,41 @@ import 'package:lux_content_tools/repository_paths.dart';
 final planIds = appAssetDirectory(
   'bible_plans',
   app: .bible,
-).listSync().map((file) => file.uri.pathSegments.last.replaceAll('.json', ''));
+).listSync().map((file) => file.uri.pathSegments.last.replaceAll('.json', '')).whereNot(replacedPlanIds.contains);
+
+// BiblePlanType.isReplaced in the app, which this script can't import without Flutter.
+final replacedPlanIds = {
+  'equipping_godly_women_through_the_bible',
+  'esv_through_the_bible',
+  'esv_every_day_in_word',
+  'esv_literary_study_bible',
+  'heartlight_nt_psalms_proverbs',
+  'esv_gospels_and_epistles',
+  'esv_pentateuch_and_history_of_israel',
+  'esv_chronicles_and_prophets',
+  'esv_psalms_and_wisdom_literature',
+};
 
 // BiblePlanColor in the app, which picks a plan's color from its name in the same way.
 final planColors = ['red', 'orange', 'yellow', 'green', 'blue', 'violet'];
 
-// Lux wrote Advent, and the other publishers' terms allow sharing the whole schedule. The rest only get their first week.
-final fullSchedulePlanIds = {'advent', 'five_day_bible_reading', 'mcheyne', 'navigators_5x5x5_nt'};
+// Lux made its own plans, and the other publishers' terms allow sharing the whole schedule. The rest only get their first week.
+final fullSchedulePlanIds = {
+  'advent',
+  'five_day_bible_reading',
+  'mcheyne',
+  'navigators_5x5x5_nt',
+  'cover_to_cover',
+  'old_and_new_testament_in_a_year',
+  'whole_bible_in_four_parts',
+  'new_testament_with_psalms_and_proverbs',
+  'old_testament_in_a_year',
+  'new_testament_in_90_days',
+  'gospels_in_30_days',
+  'psalms_in_30_days',
+  'proverbs_in_31_days',
+  'new_testament_in_a_year',
+};
 
 void main() => planIds.forEach((planId) {
   final plan =

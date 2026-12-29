@@ -63,6 +63,8 @@ more space. Build new pages from the shared pieces before adding styles.
   `tools/content/bin/generate_website_plans_json.dart`. To add a page, run it, then add an entry to
   `lib/plans.ts`. Leave out `category` to keep a seasonal plan off `/plans`. Plans only get their
   first week unless the script lists them as shareable in full, so check the publisher's terms before adding one there.
+- `next.config.mjs` redirects plans the app no longer lists (`BiblePlanType.isReplaced`) to the plan that took over.
+  Deploy plan changes once the app version that has them is out, since each page tells readers to find the plan in Lux.
 - `public/media/iphone-frame.webp` — Xcode's iPhone 15 Pro Simulator bezel for `PhoneFrame`,
   rendered with `swift scripts/render-iphone-frame.swift public/media/iphone-frame.webp` (needs
   Xcode and `cwebp`). If the screen rect it prints changes, update `PhoneFrame` to match.

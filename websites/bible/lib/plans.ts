@@ -2,18 +2,19 @@ import advent from '@/data/plans/advent.json';
 import five_day_bible_reading from '@/data/plans/five_day_bible_reading.json';
 import mcheyne from '@/data/plans/mcheyne.json';
 import one_year_chronological from '@/data/plans/one_year_chronological.json';
-import equipping_godly_women_through_the_bible from '@/data/plans/equipping_godly_women_through_the_bible.json';
-import esv_through_the_bible from '@/data/plans/esv_through_the_bible.json';
 import heartlight_ot_and_nt from '@/data/plans/heartlight_ot_and_nt.json';
-import esv_every_day_in_word from '@/data/plans/esv_every_day_in_word.json';
-import esv_literary_study_bible from '@/data/plans/esv_literary_study_bible.json';
 import heartlight_different_topics from '@/data/plans/heartlight_different_topics.json';
 import navigators_5x5x5_nt from '@/data/plans/navigators_5x5x5_nt.json';
-import heartlight_nt_psalms_proverbs from '@/data/plans/heartlight_nt_psalms_proverbs.json';
-import esv_gospels_and_epistles from '@/data/plans/esv_gospels_and_epistles.json';
-import esv_pentateuch_and_history_of_israel from '@/data/plans/esv_pentateuch_and_history_of_israel.json';
-import esv_chronicles_and_prophets from '@/data/plans/esv_chronicles_and_prophets.json';
-import esv_psalms_and_wisdom_literature from '@/data/plans/esv_psalms_and_wisdom_literature.json';
+import cover_to_cover from '@/data/plans/cover_to_cover.json';
+import old_and_new_testament_in_a_year from '@/data/plans/old_and_new_testament_in_a_year.json';
+import whole_bible_in_four_parts from '@/data/plans/whole_bible_in_four_parts.json';
+import new_testament_with_psalms_and_proverbs from '@/data/plans/new_testament_with_psalms_and_proverbs.json';
+import new_testament_in_90_days from '@/data/plans/new_testament_in_90_days.json';
+import gospels_in_30_days from '@/data/plans/gospels_in_30_days.json';
+import new_testament_in_a_year from '@/data/plans/new_testament_in_a_year.json';
+import old_testament_in_a_year from '@/data/plans/old_testament_in_a_year.json';
+import psalms_in_30_days from '@/data/plans/psalms_in_30_days.json';
+import proverbs_in_31_days from '@/data/plans/proverbs_in_31_days.json';
 import { Campaign } from '@/lib/campaign';
 import { formatPassage, parsePassage } from '@/lib/passage';
 import { site } from '@/lib/site';
@@ -68,6 +69,47 @@ const fiveDayPlan: Plan = {
 };
 
 export const plans: Plan[] = [
+  {
+    id: 'cover_to_cover',
+    slug: 'cover-to-cover',
+    name: 'Cover to Cover',
+    pageTitle: 'Cover to Cover Bible Reading Plan',
+    category: 'wholeBible',
+    description: 'Read the whole Bible in a year, from Genesis to Revelation.',
+    tags: ['Whole Bible', '365 days', 'One book at a time'],
+    source: { author: 'Lux' },
+    color: cover_to_cover.color as PlanColor,
+    details: cover_to_cover,
+    days: cover_to_cover.days,
+  },
+  {
+    id: 'old_and_new_testament_in_a_year',
+    slug: 'old-and-new-testament-in-a-year',
+    name: 'Old and New Testament in a Year',
+    pageTitle: 'Old and New Testament in a Year Reading Plan',
+    category: 'wholeBible',
+    description:
+      'Read the whole Bible in a year, with a reading from each Testament every day.',
+    tags: ['Whole Bible', '365 days', '2 readings a day'],
+    source: { author: 'Lux' },
+    color: old_and_new_testament_in_a_year.color as PlanColor,
+    details: old_and_new_testament_in_a_year,
+    days: old_and_new_testament_in_a_year.days,
+  },
+  {
+    id: 'whole_bible_in_four_parts',
+    slug: 'whole-bible-in-four-parts',
+    name: 'Whole Bible in Four Parts',
+    pageTitle: 'Whole Bible in Four Parts Reading Plan',
+    category: 'wholeBible',
+    description:
+      'Read the whole Bible in a year, with four readings a day from the Old Testament, Psalms, the Gospels and Acts, and the letters and Revelation.',
+    tags: ['Whole Bible', '365 days', '4 readings a day'],
+    source: { author: 'Lux' },
+    color: whole_bible_in_four_parts.color as PlanColor,
+    details: whole_bible_in_four_parts,
+    days: whole_bible_in_four_parts.days,
+  },
   fiveDayPlan,
   {
     id: 'mcheyne',
@@ -101,40 +143,6 @@ export const plans: Plan[] = [
     days: one_year_chronological.days,
   },
   {
-    id: 'equipping_godly_women_through_the_bible',
-    slug: 'through-the-bible',
-    name: 'Through the Bible',
-    pageTitle: 'Through the Bible in a Year Reading Plan',
-    category: 'wholeBible',
-    description:
-      'Read straight through the whole Bible in a year, from Genesis to Revelation.',
-    tags: ['Whole Bible', '365 days', 'Cover to cover'],
-    source: {
-      author: 'Equipping Godly Women',
-      url: 'https://equippinggodlywomen.com/faith/read-the-bible-in-a-year/',
-    },
-    color: equipping_godly_women_through_the_bible.color as PlanColor,
-    details: equipping_godly_women_through_the_bible,
-    days: equipping_godly_women_through_the_bible.days,
-  },
-  {
-    id: 'esv_through_the_bible',
-    slug: 'old-and-new-testament',
-    name: 'Old and New Testament',
-    pageTitle: 'Old and New Testament Bible Reading Plan',
-    category: 'wholeBible',
-    description:
-      'Read the whole Bible in a year, with the Old and New Testaments side by side.',
-    tags: ['Whole Bible', '365 days', 'Both testaments'],
-    source: {
-      author: 'Crossway',
-      url: 'https://www.esv.org/learn-more/reading-plans/',
-    },
-    color: esv_through_the_bible.color as PlanColor,
-    details: esv_through_the_bible,
-    days: esv_through_the_bible.days,
-  },
-  {
     id: 'heartlight_ot_and_nt',
     slug: 'historically-blended',
     name: 'Historically Blended',
@@ -152,40 +160,6 @@ export const plans: Plan[] = [
     days: heartlight_ot_and_nt.days,
   },
   {
-    id: 'esv_every_day_in_word',
-    slug: 'every-day-in-the-word',
-    name: 'Every Day In the Word',
-    pageTitle: 'Every Day in the Word Bible Reading Plan',
-    category: 'wholeBible',
-    description:
-      'Four readings a day: Old Testament, New Testament, a psalm, and a few verses of Proverbs.',
-    tags: ['Whole Bible', '365 days', '4 readings a day'],
-    source: {
-      author: 'Crossway',
-      url: 'https://www.esv.org/learn-more/reading-plans/',
-    },
-    color: esv_every_day_in_word.color as PlanColor,
-    details: esv_every_day_in_word,
-    days: esv_every_day_in_word.days,
-  },
-  {
-    id: 'esv_literary_study_bible',
-    slug: 'literary-study',
-    name: 'Literary Study',
-    pageTitle: 'Literary Study Bible Reading Plan',
-    category: 'wholeBible',
-    description:
-      'Read the whole Bible in a year through four daily readings, each from a different kind of writing.',
-    tags: ['Whole Bible', '365 days', '4 readings a day'],
-    source: {
-      author: 'Crossway',
-      url: 'https://www.esv.org/learn-more/reading-plans/',
-    },
-    color: esv_literary_study_bible.color as PlanColor,
-    details: esv_literary_study_bible,
-    days: esv_literary_study_bible.days,
-  },
-  {
     id: 'heartlight_different_topics',
     slug: 'different-topics',
     name: 'Different Topics',
@@ -201,6 +175,34 @@ export const plans: Plan[] = [
     color: heartlight_different_topics.color as PlanColor,
     details: heartlight_different_topics,
     days: heartlight_different_topics.days,
+  },
+  {
+    id: 'new_testament_with_psalms_and_proverbs',
+    slug: 'new-testament-with-psalms-and-proverbs',
+    name: 'New Testament with Psalms and Proverbs',
+    pageTitle: 'New Testament with Psalms and Proverbs Reading Plan',
+    category: 'newTestament',
+    description:
+      'Read the New Testament in a year, with a psalm or part of Proverbs each day.',
+    tags: ['New Testament and wisdom', '365 days', 'Short readings'],
+    source: { author: 'Lux' },
+    color: new_testament_with_psalms_and_proverbs.color as PlanColor,
+    details: new_testament_with_psalms_and_proverbs,
+    days: new_testament_with_psalms_and_proverbs.days,
+  },
+  {
+    id: 'new_testament_in_a_year',
+    slug: 'new-testament-in-a-year',
+    name: 'New Testament in a Year',
+    pageTitle: 'New Testament in a Year Reading Plan',
+    category: 'newTestament',
+    description:
+      'Read the New Testament in a year, from Matthew to Revelation.',
+    tags: ['New Testament', '365 days', '1 chapter or less a day'],
+    source: { author: 'Lux' },
+    color: new_testament_in_a_year.color as PlanColor,
+    details: new_testament_in_a_year,
+    days: new_testament_in_a_year.days,
   },
   {
     id: 'navigators_5x5x5_nt',
@@ -222,89 +224,69 @@ export const plans: Plan[] = [
     days: navigators_5x5x5_nt.days,
   },
   {
-    id: 'heartlight_nt_psalms_proverbs',
-    slug: 'new-testament-psalms-proverbs',
-    name: 'New Testament, Psalms & Proverbs',
-    pageTitle: 'New Testament, Psalms, and Proverbs Reading Plan',
+    id: 'new_testament_in_90_days',
+    slug: 'new-testament-in-90-days',
+    name: 'New Testament in 90 Days',
+    pageTitle: 'New Testament in 90 Days Reading Plan',
     category: 'newTestament',
-    description:
-      'Read the New Testament in a year, with Psalms and Proverbs mixed in each week.',
-    tags: ['New Testament and wisdom', '365 days', 'Short readings'],
-    source: {
-      author: 'Heartlight',
-      url: 'https://www.heartlight.org/devotionals/reading_plans/ntpp/',
-    },
-    color: heartlight_nt_psalms_proverbs.color as PlanColor,
-    details: heartlight_nt_psalms_proverbs,
-    days: heartlight_nt_psalms_proverbs.days,
+    description: 'Read the whole New Testament in about three months.',
+    tags: ['New Testament', '90 days', 'About 3 chapters a day'],
+    source: { author: 'Lux' },
+    color: new_testament_in_90_days.color as PlanColor,
+    details: new_testament_in_90_days,
+    days: new_testament_in_90_days.days,
   },
   {
-    id: 'esv_gospels_and_epistles',
-    slug: 'gospel-and-epistles',
-    name: 'Gospel and Epistles',
-    pageTitle: 'Gospel and Epistles Reading Plan',
+    id: 'gospels_in_30_days',
+    slug: 'gospels-in-30-days',
+    name: 'Gospels in 30 Days',
+    pageTitle: 'Gospels in 30 Days Reading Plan',
     category: 'newTestament',
-    description:
-      'Spend a year in the New Testament with short daily readings from the Gospels, Acts, the letters, and Revelation.',
-    tags: ['New Testament', '365 days', 'Short readings'],
-    source: {
-      author: 'Crossway',
-      url: 'https://www.esv.org/learn-more/reading-plans/',
-    },
-    color: esv_gospels_and_epistles.color as PlanColor,
-    details: esv_gospels_and_epistles,
-    days: esv_gospels_and_epistles.days,
+    description: 'Read Matthew, Mark, Luke, and John in a month.',
+    tags: ['New Testament', '30 days', 'About 3 chapters a day'],
+    source: { author: 'Lux' },
+    color: gospels_in_30_days.color as PlanColor,
+    details: gospels_in_30_days,
+    days: gospels_in_30_days.days,
   },
   {
-    id: 'esv_pentateuch_and_history_of_israel',
-    slug: 'pentateuch-and-history-of-israel',
-    name: 'Pentateuch and History of Israel',
-    pageTitle: 'Pentateuch and History of Israel Reading Plan',
+    id: 'old_testament_in_a_year',
+    slug: 'old-testament-in-a-year',
+    name: 'Old Testament in a Year',
+    pageTitle: 'Old Testament in a Year Reading Plan',
     category: 'oldTestament',
-    description:
-      'Follow Israel’s story in a year, from creation through the kings and into exile.',
-    tags: ['Old Testament', '365 days', 'About a chapter a day'],
-    source: {
-      author: 'Crossway',
-      url: 'https://www.esv.org/learn-more/reading-plans/',
-    },
-    color: esv_pentateuch_and_history_of_israel.color as PlanColor,
-    details: esv_pentateuch_and_history_of_israel,
-    days: esv_pentateuch_and_history_of_israel.days,
+    description: 'Read the Old Testament in a year, from Genesis to Malachi.',
+    tags: ['Old Testament', '365 days', '2-3 chapters a day'],
+    source: { author: 'Lux' },
+    color: old_testament_in_a_year.color as PlanColor,
+    details: old_testament_in_a_year,
+    days: old_testament_in_a_year.days,
   },
   {
-    id: 'esv_chronicles_and_prophets',
-    slug: 'chronicles-and-prophets',
-    name: 'Chronicles and Prophets',
-    pageTitle: 'Chronicles and Prophets Reading Plan',
+    id: 'psalms_in_30_days',
+    slug: 'psalms-in-30-days',
+    name: 'Psalms in 30 Days',
+    pageTitle: 'Psalms in 30 Days Reading Plan',
     category: 'oldTestament',
-    description:
-      'Spend a year with the Old Testament prophets, starting with the history behind them.',
-    tags: ['Old Testament', '365 days', 'About a chapter a day'],
-    source: {
-      author: 'Crossway',
-      url: 'https://www.esv.org/learn-more/reading-plans/',
-    },
-    color: esv_chronicles_and_prophets.color as PlanColor,
-    details: esv_chronicles_and_prophets,
-    days: esv_chronicles_and_prophets.days,
+    description: 'Read all 150 psalms in a month.',
+    tags: ['Old Testament', '30 days', 'About 5 psalms a day'],
+    source: { author: 'Lux' },
+    color: psalms_in_30_days.color as PlanColor,
+    details: psalms_in_30_days,
+    days: psalms_in_30_days.days,
   },
   {
-    id: 'esv_psalms_and_wisdom_literature',
-    slug: 'psalms-and-wisdom-literature',
-    name: 'Psalms and Wisdom Literature',
-    pageTitle: 'Psalms and Wisdom Literature Reading Plan',
+    id: 'proverbs_in_31_days',
+    slug: 'proverbs-in-31-days',
+    name: 'Proverbs in 31 Days',
+    pageTitle: 'Proverbs in 31 Days Reading Plan',
     category: 'oldTestament',
-    description:
-      'A year of short daily readings in Psalms, Proverbs, Ecclesiastes, and the Song of Solomon.',
-    tags: ['Old Testament', '365 days', 'Very short readings'],
-    source: {
-      author: 'Crossway',
-      url: 'https://www.esv.org/learn-more/reading-plans/',
-    },
-    color: esv_psalms_and_wisdom_literature.color as PlanColor,
-    details: esv_psalms_and_wisdom_literature,
-    days: esv_psalms_and_wisdom_literature.days,
+    description: 'Read a chapter of Proverbs each day for a month.',
+    tags: ['Old Testament', '31 days', '1 chapter a day'],
+    source: { author: 'Lux' },
+    color: proverbs_in_31_days.color as PlanColor,
+    details: proverbs_in_31_days,
+    days: proverbs_in_31_days.days,
   },
   {
     id: 'advent',
