@@ -2753,23 +2753,23 @@ class Translations$whatsNew$en {
 	/// en: 'Share them with us and others using Lux on Discord.'
 	String get discordInvitation => 'Share them with us and others using Lux on Discord.';
 
-	/// en: 'Ten New Bible Plans'
-	String get newPlansTitle => 'Ten New Bible Plans';
+	/// en: 'Keep A Copy Of Your Data'
+	String get exportDataTitle => 'Keep A Copy Of Your Data';
 
-	/// en: 'Read the whole Bible, the Old Testament, or the New Testament in a year with new plans made by Lux.'
-	String get newPlansDescription => 'Read the whole Bible, the Old Testament, or the New Testament in a year with new plans made by Lux.';
+	/// en: 'Export your notes, highlights, plans, and settings to back them up or move to another device. Find it under Your Data in More.'
+	String get exportDataDescription => 'Export your notes, highlights, plans, and settings to back them up or move to another device. Find it under Your Data in More.';
 
-	/// en: 'Finish In A Month Or Three'
-	String get shortPlansTitle => 'Finish In A Month Or Three';
+	/// en: 'Share Plans With A Link'
+	String get planLinksTitle => 'Share Plans With A Link';
 
-	/// en: 'Read the Gospels, Psalms, or Proverbs in a month, or the New Testament in 90 days.'
-	String get shortPlansDescription => 'Read the Gospels, Psalms, or Proverbs in a month, or the New Testament in 90 days.';
+	/// en: 'Send someone an included plan, and it opens in Lux or on the web.'
+	String get planLinksDescription => 'Send someone an included plan, and it opens in Lux or on the web.';
 
-	/// en: 'Find A Plan That Fits'
-	String get planDurationTitle => 'Find A Plan That Fits';
+	/// en: 'Find The Right Plan'
+	String get aboutPlansTitle => 'Find The Right Plan';
 
-	/// en: 'Filter plans by how long they take, from up to a month to about a year.'
-	String get planDurationDescription => 'Filter plans by how long they take, from up to a month to about a year.';
+	/// en: 'Choose from ten new plans, filter by duration, and see how a plan's readings are arranged before you start.'
+	String get aboutPlansDescription => 'Choose from ten new plans, filter by duration, and see how a plan\'s readings are arranged before you start.';
 }
 
 // Path: analyticsNotice
@@ -7012,12 +7012,12 @@ extension on Translations {
 			'whatsNew.rate' => 'Rate',
 			'whatsNew.haveIdeas' => 'Have feedback or ideas?',
 			'whatsNew.discordInvitation' => 'Share them with us and others using Lux on Discord.',
-			'whatsNew.newPlansTitle' => 'Ten New Bible Plans',
-			'whatsNew.newPlansDescription' => 'Read the whole Bible, the Old Testament, or the New Testament in a year with new plans made by Lux.',
-			'whatsNew.shortPlansTitle' => 'Finish In A Month Or Three',
-			'whatsNew.shortPlansDescription' => 'Read the Gospels, Psalms, or Proverbs in a month, or the New Testament in 90 days.',
-			'whatsNew.planDurationTitle' => 'Find A Plan That Fits',
-			'whatsNew.planDurationDescription' => 'Filter plans by how long they take, from up to a month to about a year.',
+			'whatsNew.exportDataTitle' => 'Keep A Copy Of Your Data',
+			'whatsNew.exportDataDescription' => 'Export your notes, highlights, plans, and settings to back them up or move to another device. Find it under Your Data in More.',
+			'whatsNew.planLinksTitle' => 'Share Plans With A Link',
+			'whatsNew.planLinksDescription' => 'Send someone an included plan, and it opens in Lux or on the web.',
+			'whatsNew.aboutPlansTitle' => 'Find The Right Plan',
+			'whatsNew.aboutPlansDescription' => 'Choose from ten new plans, filter by duration, and see how a plan\'s readings are arranged before you start.',
 			'analyticsNotice.title' => 'A Note About Anonymous Analytics',
 			'analyticsNotice.description' => 'Lux now uses anonymous analytics and crash reports to understand which features are used and improve reliability.\n\nThese reports never include your notes, Bible plan names or reading details, search terms, or other private content, and they are not linked to an account.\n\nBy continuing to use Lux, you agree to this information being sent.',
 			'renamedBiblePlansNotice.title' => 'Bible Plans Have Updated',

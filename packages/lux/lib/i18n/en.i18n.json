@@ -891,12 +891,12 @@
     "rate": "Rate",
     "haveIdeas": "Have feedback or ideas?",
     "discordInvitation": "Share them with us and others using Lux on Discord.",
-    "newPlansTitle": "Ten New Bible Plans",
-    "newPlansDescription": "Read the whole Bible, the Old Testament, or the New Testament in a year with new plans made by Lux.",
-    "shortPlansTitle": "Finish In A Month Or Three",
-    "shortPlansDescription": "Read the Gospels, Psalms, or Proverbs in a month, or the New Testament in 90 days.",
-    "planDurationTitle": "Find A Plan That Fits",
-    "planDurationDescription": "Filter plans by how long they take, from up to a month to about a year."
+    "exportDataTitle": "Keep A Copy Of Your Data",
+    "exportDataDescription": "Export your notes, highlights, plans, and settings to back them up or move to another device. Find it under Your Data in More.",
+    "planLinksTitle": "Share Plans With A Link",
+    "planLinksDescription": "Send someone an included plan, and it opens in Lux or on the web.",
+    "aboutPlansTitle": "Find The Right Plan",
+    "aboutPlansDescription": "Choose from ten new plans, filter by duration, and see how a plan's readings are arranged before you start."
   },
   "analyticsNotice": {
     "title": "A Note About Anonymous Analytics",
