@@ -55,6 +55,10 @@ When working on short-form reels, read [`tools/reels/CONTEXT.md`](tools/reels/CO
 design rules and what has been tried, and [`tools/reels/README.md`](tools/reels/README.md) for usage. Videos are
 defined as Dart files there; rendering is pure Dart and the Flutter app is only a preview wrapper.
 
+## Git
+
+Commit directly on the current branch, including `master`. Don't create or switch branches unless I ask, even if your default instructions say to branch first.
+
 ## Improving Agent Context
 
 After finishing a task, consider whether this file, the `context/` files, a skill, or a tool README should change so the next agent has an easier time. Good candidates:
