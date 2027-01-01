@@ -1083,6 +1083,7 @@ class _Translations$biblePlans$nl extends Translations$biblePlans$en {
 	@override String get dailyReadingStructure => 'Dagelijkse opbouw';
 	@override String get whatsCovered => 'Wat je leest';
 	@override String get whatsNotCovered => 'Wat er niet in zit';
+	@override String get publicDomain => 'Publiek domein';
 	@override String get startPlanQuestion => 'Leesplan starten?';
 	@override String get reviewAndReflect => 'Terugkijken en overdenken';
 	@override String get startPlan => 'Leesplan starten';
@@ -4105,6 +4106,7 @@ extension on TranslationsNl {
 			'biblePlans.dailyReadingStructure' => 'Dagelijkse opbouw',
 			'biblePlans.whatsCovered' => 'Wat je leest',
 			'biblePlans.whatsNotCovered' => 'Wat er niet in zit',
+			'biblePlans.publicDomain' => 'Publiek domein',
 			'biblePlans.startPlanQuestion' => 'Leesplan starten?',
 			'biblePlans.reviewAndReflect' => 'Terugkijken en overdenken',
 			'biblePlans.startPlan' => 'Leesplan starten',
@@ -4461,9 +4463,9 @@ extension on TranslationsNl {
 			'articles.noMatchingPeople' => 'Geen overeenkomende personen',
 			'articles.noMatchingThemes' => 'Geen overeenkomende thema\'s',
 			'articles.passagesForFurtherStudy' => 'Passages voor verdere studie',
-			'articles.relatedDictionaryEntry' => 'Het volledige artikel uit het bijbelwoordenboek, met meer achtergrond en details',
 			_ => null,
 		} ?? switch (path) {
+			'articles.relatedDictionaryEntry' => 'Het volledige artikel uit het bijbelwoordenboek, met meer achtergrond en details',
 			'articles.relatedProfile' => 'Een korter profiel uit de Tyndale Study Notes, met passages voor verdere studie',
 			'articles.relatedTheme' => 'Een korter artikel uit de Tyndale Study Notes, met passages voor verdere studie',
 			'articles.usingTranslation' => ({required Object translation}) => '${translation} wordt gebruikt voor passages',

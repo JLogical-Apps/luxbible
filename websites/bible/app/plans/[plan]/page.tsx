@@ -158,7 +158,8 @@ export default function PlanPage({ params }: Props) {
             <PlanSchedule weeks={weeks} />
             {hasPlanFile(plan) && (
               <p className="mt-6 text-sm text-foreground-muted">
-                Want to change this plan or share it with a group?{' '}
+                This plan is in the public domain. Want to change it or share it
+                with a group?{' '}
                 <a
                   href={getPlanFileHref(plan)}
                   className="text-foreground-soft underline"
@@ -179,6 +180,15 @@ export default function PlanPage({ params }: Props) {
 
         <p className="mt-8 text-sm text-foreground-muted">
           {plan.name} is by {plan.source.author}. {plan.source.terms}{' '}
+          {plan.source.termsUrl && (
+            <a
+              href={plan.source.termsUrl}
+              target="_blank"
+              className="text-foreground-soft underline"
+            >
+              Read the CC0 terms
+            </a>
+          )}
           {plan.source.url && (
             <a
               href={plan.source.url}

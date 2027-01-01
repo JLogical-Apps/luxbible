@@ -2373,6 +2373,9 @@ class Translations$biblePlans$en {
 	/// en: 'What's Not Covered'
 	String get whatsNotCovered => 'What\'s Not Covered';
 
+	/// en: 'Public domain'
+	String get publicDomain => 'Public domain';
+
 	/// en: 'Start Plan?'
 	String get startPlanQuestion => 'Start Plan?';
 
@@ -6890,6 +6893,7 @@ extension on Translations {
 			'biblePlans.dailyReadingStructure' => 'Daily Reading Structure',
 			'biblePlans.whatsCovered' => 'What\'s Covered',
 			'biblePlans.whatsNotCovered' => 'What\'s Not Covered',
+			'biblePlans.publicDomain' => 'Public domain',
 			'biblePlans.startPlanQuestion' => 'Start Plan?',
 			'biblePlans.reviewAndReflect' => 'Review & Reflect',
 			'biblePlans.startPlan' => 'Start Plan',
@@ -7248,9 +7252,9 @@ extension on Translations {
 			'articles.passagesForFurtherStudy' => 'Passages for Further Study',
 			'articles.relatedDictionaryEntry' => 'The full Bible Dictionary entry, with more background and detail',
 			'articles.relatedProfile' => 'A shorter profile from Tyndale Study Notes, with passages for further study',
-			'articles.relatedTheme' => 'A shorter article from Tyndale Study Notes, with passages for further study',
 			_ => null,
 		} ?? switch (path) {
+			'articles.relatedTheme' => 'A shorter article from Tyndale Study Notes, with passages for further study',
 			'articles.usingTranslation' => ({required Object translation}) => 'Using ${translation} for passages',
 			'articles.onlinePassagesExplanation' => 'Because your selected translation is only available online, passages for further study are shown using the latest Study Bible you used to save on performance and costs. Your selected translation is used everywhere else in the app.',
 			'maps.searchHint' => 'Search for a map',

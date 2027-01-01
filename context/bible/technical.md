@@ -72,5 +72,7 @@ User data lives only on the device, so a decoding mistake loses it for good.
   localized versions are left out for now.
 - The Tyndale dictionary's pictures are missing because the open release only has their captions.
 - Lux's own plan schedules come from its own rules, never from adjusting a publisher's plan, so they can be shared in
-  full. The plans they replaced are hidden, but stay bundled because progress is stored against a plan's ID and days.
+  full. They're dedicated to the public domain under CC0, which can't be revoked, and so are Advent's study notes and
+  reflection questions. The plans they replaced are hidden, but stay bundled because progress is stored against a
+  plan's ID and days.
 - The Advent plan's 27 days only fit 2026. Another year needs its own plan and season.

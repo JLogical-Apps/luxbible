@@ -1081,6 +1081,7 @@ class _Translations$biblePlans$de extends Translations$biblePlans$en {
 	@override String get dailyReadingStructure => 'Tägliche Lesungen';
 	@override String get whatsCovered => 'Was du liest';
 	@override String get whatsNotCovered => 'Was nicht enthalten ist';
+	@override String get publicDomain => 'Gemeinfrei';
 	@override String get startPlanQuestion => 'Plan starten?';
 	@override String get reviewAndReflect => 'Wiederholen & nachdenken';
 	@override String get startPlan => 'Plan starten';
@@ -4101,6 +4102,7 @@ extension on TranslationsDe {
 			'biblePlans.dailyReadingStructure' => 'Tägliche Lesungen',
 			'biblePlans.whatsCovered' => 'Was du liest',
 			'biblePlans.whatsNotCovered' => 'Was nicht enthalten ist',
+			'biblePlans.publicDomain' => 'Gemeinfrei',
 			'biblePlans.startPlanQuestion' => 'Plan starten?',
 			'biblePlans.reviewAndReflect' => 'Wiederholen & nachdenken',
 			'biblePlans.startPlan' => 'Plan starten',
@@ -4459,9 +4461,9 @@ extension on TranslationsDe {
 			'articles.passagesForFurtherStudy' => 'Stellen zum Weiterstudieren',
 			'articles.relatedDictionaryEntry' => 'Der vollständige Eintrag im Bibelwörterbuch, mit mehr Hintergrund und Details',
 			'articles.relatedProfile' => 'Ein kürzeres Profil aus den Tyndale Study Notes, mit Stellen zum Weiterstudieren',
-			'articles.relatedTheme' => 'Ein kürzerer Artikel aus den Tyndale Study Notes, mit Stellen zum Weiterstudieren',
 			_ => null,
 		} ?? switch (path) {
+			'articles.relatedTheme' => 'Ein kürzerer Artikel aus den Tyndale Study Notes, mit Stellen zum Weiterstudieren',
 			'articles.usingTranslation' => ({required Object translation}) => 'Stellen aus ${translation}',
 			'articles.onlinePassagesExplanation' => 'Da deine gewählte Übersetzung nur online verfügbar ist, werden Stellen zum Weiterstudieren mit der zuletzt verwendeten Studienbibel angezeigt, um Leistung und Kosten zu sparen. Überall sonst in der App wird deine gewählte Übersetzung verwendet.',
 			'maps.searchHint' => 'Nach einer Karte suchen',

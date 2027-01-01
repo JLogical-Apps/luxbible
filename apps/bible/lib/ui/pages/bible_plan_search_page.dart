@@ -126,11 +126,11 @@ class BiblePlanSearchPage extends HookConsumerWidget implements StyledRoute<Stri
                   title: t.labels.duration.toText(),
                   subtitle: t.biblePlans.dayCount(count: plan.dayCount).toText(),
                 ),
-                if (BiblePlanType.getById(planId)?.source case final source?)
+                if (BiblePlanType.getById(planId) case BiblePlanType(:final source?, :final isCuratedByLux))
                   StyledListItem(
                     leading: Symbols.source.toIcon(),
                     title: t.labels.source.toText(),
-                    subtitle: source.name.toText(),
+                    subtitle: [source.name, if (isCuratedByLux) t.biblePlans.publicDomain].join(' • ').toText(),
                     trailing: Symbols.arrow_outward.toIcon(),
                     onPressed: () => launchUrl(Uri.parse(source.link)),
                   ),

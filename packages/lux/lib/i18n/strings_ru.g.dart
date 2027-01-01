@@ -1093,6 +1093,7 @@ class _Translations$biblePlans$ru extends Translations$biblePlans$en {
 	@override String get dailyReadingStructure => 'Чтение на каждый день';
 	@override String get whatsCovered => 'Что вы прочитаете';
 	@override String get whatsNotCovered => 'Что не входит в план';
+	@override String get publicDomain => 'Общественное достояние';
 	@override String get startPlanQuestion => 'Начать план?';
 	@override String get reviewAndReflect => 'Обзор и размышление';
 	@override String get startPlan => 'Начать план';
@@ -4135,6 +4136,7 @@ extension on TranslationsRu {
 			'biblePlans.dailyReadingStructure' => 'Чтение на каждый день',
 			'biblePlans.whatsCovered' => 'Что вы прочитаете',
 			'biblePlans.whatsNotCovered' => 'Что не входит в план',
+			'biblePlans.publicDomain' => 'Общественное достояние',
 			'biblePlans.startPlanQuestion' => 'Начать план?',
 			'biblePlans.reviewAndReflect' => 'Обзор и размышление',
 			'biblePlans.startPlan' => 'Начать план',
@@ -4491,9 +4493,9 @@ extension on TranslationsRu {
 			'articles.noMatchingPeople' => 'Нет подходящих людей',
 			'articles.noMatchingThemes' => 'Нет подходящих тем',
 			'articles.passagesForFurtherStudy' => 'Отрывки для дальнейшего изучения',
-			'articles.relatedDictionaryEntry' => 'Полная статья из библейского словаря, с более подробным контекстом',
 			_ => null,
 		} ?? switch (path) {
+			'articles.relatedDictionaryEntry' => 'Полная статья из библейского словаря, с более подробным контекстом',
 			'articles.relatedProfile' => 'Краткий очерк из Tyndale Study Notes, с отрывками для дальнейшего изучения',
 			'articles.relatedTheme' => 'Краткая статья из Tyndale Study Notes, с отрывками для дальнейшего изучения',
 			'articles.usingTranslation' => ({required Object translation}) => 'Использование ${translation} для отрывков',

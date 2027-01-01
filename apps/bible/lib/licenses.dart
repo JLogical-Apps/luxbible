@@ -419,12 +419,14 @@ Source: https://bibleproject.com''',
     yield const LicenseEntryWithLineBreaks(
       ['Bible Reading Plans'],
       '''
-Reading plan schedules (daily passage references only; no Bible text is included).
+Reading plan schedules (daily passage references only, except for Advent's study notes and reflection questions; no Bible text is included).
 
-Compiled from the open-source "readingplans" project by Kyle Hornberg, licensed under the MIT License, itself derived from devkardia/bibleplan.
+Schedules from other publishers were compiled from the open-source "readingplans" project by Kyle Hornberg, licensed under the MIT License, itself derived from devkardia/bibleplan.
 https://github.com/khornberg/readingplans
 
-The individual plans remain the work of their original publishers:
+Made by Lux: Cover to Cover; Old and New Testament in a Year; Whole Bible in Four Parts; New Testament with Psalms and Proverbs; New Testament in a Year; Old Testament in a Year; New Testament in 90 Days; Gospels in 30 Days; Psalms in 30 Days; Proverbs in 31 Days; Advent. Lux has dedicated these plans to the public domain under CC0 1.0 Universal, including Advent's study notes and reflection questions. They may be copied, changed, shared, and sold without permission or credit. The dedication does not cover Bible text, the Lux name, or the resources that Advent's notes link to. https://creativecommons.org/publicdomain/zero/1.0/
+
+The other plans remain the work of their original publishers:
 
 M'Cheyne — Robert Murray M'Cheyne (1813-1843). Public domain.
 
@@ -440,7 +442,7 @@ Five Day Bible Reading: The Five Day Bible Reading Schedule by Mark Roberts, Low
 
 5x5x5 New Testament Bible Reading Plan: Copyright © 2005 by The Navigators. All Rights Reserved. Adapted from the Discipleship Journal 5x5x5 Bible Reading Plan. Permission is granted to reprint unlimited copies for non-commercial use. All copyright information must be retained. https://www.navigators.org/resource/bible-reading-plans/
 
-Only the daily passage references are used; the Scripture text is provided under the Bible translation licenses.''',
+Only the daily passage references are used from other publishers' plans; the Scripture text is provided under the Bible translation licenses.''',
     );
 
     yield const LicenseEntryWithLineBreaks(

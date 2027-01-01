@@ -29,6 +29,13 @@ export type PlanColor =
   | 'blue'
   | 'violet';
 
+type PlanSource = {
+  author: string;
+  url?: string;
+  terms?: string;
+  termsUrl?: string;
+};
+
 export type Plan = {
   // The plan's ID in the app. Links into Lux use it because versions up to 1.13.0 don't know the slugs.
   id: string;
@@ -43,9 +50,16 @@ export type Plan = {
   tags: string[];
   // From the app's translations, so both say the same thing.
   details: { dailyReading: string; coverage: string; omissions?: string };
-  source: { author: string; url?: string; terms?: string };
+  source: PlanSource;
   // Only the first week when the publisher's terms don't allow sharing the whole schedule.
   days: { passages: string[] }[];
+};
+
+const luxPublicDomainSource: PlanSource = {
+  author: 'Lux',
+  terms:
+    'Lux has dedicated this plan to the public domain under CC0. You can copy, change, share, or sell it, with no permission or credit needed.',
+  termsUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
 };
 
 const fiveDayPlan: Plan = {
@@ -77,7 +91,7 @@ export const plans: Plan[] = [
     category: 'wholeBible',
     description: 'Read the whole Bible in a year, from Genesis to Revelation.',
     tags: ['Whole Bible', '365 days', 'One book at a time'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: cover_to_cover.color as PlanColor,
     details: cover_to_cover,
     days: cover_to_cover.days,
@@ -91,7 +105,7 @@ export const plans: Plan[] = [
     description:
       'Read the whole Bible in a year, with a reading from each Testament every day.',
     tags: ['Whole Bible', '365 days', '2 readings a day'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: old_and_new_testament_in_a_year.color as PlanColor,
     details: old_and_new_testament_in_a_year,
     days: old_and_new_testament_in_a_year.days,
@@ -105,7 +119,7 @@ export const plans: Plan[] = [
     description:
       'Read the whole Bible in a year, with four readings a day from the Old Testament, Psalms, the Gospels and Acts, and the letters and Revelation.',
     tags: ['Whole Bible', '365 days', '4 readings a day'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: whole_bible_in_four_parts.color as PlanColor,
     details: whole_bible_in_four_parts,
     days: whole_bible_in_four_parts.days,
@@ -185,7 +199,7 @@ export const plans: Plan[] = [
     description:
       'Read the New Testament in a year, with a psalm or part of Proverbs each day.',
     tags: ['New Testament and wisdom', '365 days', 'Short readings'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: new_testament_with_psalms_and_proverbs.color as PlanColor,
     details: new_testament_with_psalms_and_proverbs,
     days: new_testament_with_psalms_and_proverbs.days,
@@ -199,7 +213,7 @@ export const plans: Plan[] = [
     description:
       'Read the New Testament in a year, from Matthew to Revelation.',
     tags: ['New Testament', '365 days', '1 chapter or less a day'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: new_testament_in_a_year.color as PlanColor,
     details: new_testament_in_a_year,
     days: new_testament_in_a_year.days,
@@ -231,7 +245,7 @@ export const plans: Plan[] = [
     category: 'newTestament',
     description: 'Read the whole New Testament in about three months.',
     tags: ['New Testament', '90 days', 'About 3 chapters a day'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: new_testament_in_90_days.color as PlanColor,
     details: new_testament_in_90_days,
     days: new_testament_in_90_days.days,
@@ -244,7 +258,7 @@ export const plans: Plan[] = [
     category: 'newTestament',
     description: 'Read Matthew, Mark, Luke, and John in a month.',
     tags: ['New Testament', '30 days', 'About 3 chapters a day'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: gospels_in_30_days.color as PlanColor,
     details: gospels_in_30_days,
     days: gospels_in_30_days.days,
@@ -257,7 +271,7 @@ export const plans: Plan[] = [
     category: 'oldTestament',
     description: 'Read the Old Testament in a year, from Genesis to Malachi.',
     tags: ['Old Testament', '365 days', '2-3 chapters a day'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: old_testament_in_a_year.color as PlanColor,
     details: old_testament_in_a_year,
     days: old_testament_in_a_year.days,
@@ -270,7 +284,7 @@ export const plans: Plan[] = [
     category: 'oldTestament',
     description: 'Read all 150 psalms in a month.',
     tags: ['Old Testament', '30 days', 'About 5 psalms a day'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: psalms_in_30_days.color as PlanColor,
     details: psalms_in_30_days,
     days: psalms_in_30_days.days,
@@ -283,7 +297,7 @@ export const plans: Plan[] = [
     category: 'oldTestament',
     description: 'Read a chapter of Proverbs each day for a month.',
     tags: ['Old Testament', '31 days', '1 chapter a day'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: proverbs_in_31_days.color as PlanColor,
     details: proverbs_in_31_days,
     days: proverbs_in_31_days.days,
@@ -296,7 +310,7 @@ export const plans: Plan[] = [
     description:
       'Read toward Christmas with daily passages and study notes, following the people who waited for and welcomed Jesus.',
     tags: ['Christmas season', '27 days', 'Study notes'],
-    source: { author: 'Lux' },
+    source: luxPublicDomainSource,
     color: advent.color as PlanColor,
     details: advent,
     days: advent.days,
