@@ -103,46 +103,47 @@ class NotebooksPage extends HookConsumerWidget implements StyledRoute<VerseSelec
     }
   }
 
-  void showNotebookMenu(BuildContext context, {required Notebook? notebook}) => context.showStyledSheet((context, ref) {
-    final isVisible = ref.watch(userProvider).isNotebookVisible(notebook?.id);
-    return StyledSheet(
-      title: (notebook?.name ?? t.common.defaultLabel).toText(),
-      children: [
-        StyledListItem(
-          title: (isVisible ? t.common.hide : t.common.show).toText(),
-          subtitle: (isVisible ? t.notebookUi.hideDescription : t.notebookUi.showDescription).toText(),
-          leading: (isVisible ? Symbols.visibility_off : Symbols.visibility).toIcon(),
-          onPressed: () {
-            context.pop();
-            ref.updateUser((user) => user.withNotebookVisible(notebook?.id, isVisible: !isVisible));
-          },
-        ),
-        if (notebook != null)
-          StyledListItem(
-            title: t.common.edit.toText(),
-            leading: Symbols.edit.toIcon(),
-            onPressed: () async {
-              context.pop();
-              final edited = await NotebookSheet.show(context, initialNotebook: notebook);
-              if (edited != null) {
-                ref.updateUser((user) => user.withUpdatedNotebook(edited));
-              }
-            },
-          ),
-        NotebookShareListItem(notebook: notebook),
-        NotebookDownloadListItem(notebook: notebook),
-        if (notebook != null)
-          StyledListItem(
-            title: t.common.delete.toText(),
-            leading: Icon(Symbols.delete, color: context.colors.contentCritical),
-            onPressed: () {
-              context.pop();
-              showDeleteDialog(context, notebook: notebook);
-            },
-          ),
-      ],
-    );
-  });
+  void showNotebookMenu(BuildContext context, {required Notebook? notebook}) =>
+      context.showStyledSheet((sheetContext, sheetRef) {
+        final isVisible = sheetRef.watch(userProvider).isNotebookVisible(notebook?.id);
+        return StyledSheet(
+          title: (notebook?.name ?? t.common.defaultLabel).toText(),
+          children: [
+            StyledListItem(
+              title: (isVisible ? t.common.hide : t.common.show).toText(),
+              subtitle: (isVisible ? t.notebookUi.hideDescription : t.notebookUi.showDescription).toText(),
+              leading: (isVisible ? Symbols.visibility_off : Symbols.visibility).toIcon(),
+              onPressed: () {
+                sheetContext.pop();
+                ref.updateUser((user) => user.withNotebookVisible(notebook?.id, isVisible: !isVisible));
+              },
+            ),
+            if (notebook != null)
+              StyledListItem(
+                title: t.common.edit.toText(),
+                leading: Symbols.edit.toIcon(),
+                onPressed: () async {
+                  sheetContext.pop();
+                  final edited = await NotebookSheet.show(context, initialNotebook: notebook);
+                  if (edited != null) {
+                    ref.updateUser((user) => user.withUpdatedNotebook(edited));
+                  }
+                },
+              ),
+            NotebookShareListItem(notebook: notebook),
+            NotebookDownloadListItem(notebook: notebook),
+            if (notebook != null)
+              StyledListItem(
+                title: t.common.delete.toText(),
+                leading: Icon(Symbols.delete, color: context.colors.contentCritical),
+                onPressed: () {
+                  sheetContext.pop();
+                  showDeleteDialog(context, notebook: notebook);
+                },
+              ),
+          ],
+        );
+      });
 
   void showPageMenu(BuildContext context) => context.showStyledSheet(
     (sheetContext, _) => StyledSheet(
